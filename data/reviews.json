@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "그림꽃집 전체 리뷰 아카이브",
-  "generated_at": "2026-12-14T01:34:27+09:00",
+  "generated_at": "2026-12-14T05:40:00+09:00",
   "source_note": "네이버 플레이스 방문자 리뷰(GraphQL visitorReviews, after 커서 페이지네이션) + 솜씨당 작가 홈 후기(야탑/죽전/일산 클래스). 네이버 블로그·카페 리뷰는 별도 영역이라 제외.",
   "total": 463
  },
@@ -11168,7 +11168,8 @@
    "item": "퍼스널컬러 진단 예약",
    "has_media": true,
    "review_id": "6a140ac9e4d6c010bca0f47a",
-   "place_id": "2049073246"
+   "place_id": "2049073246",
+   "capture": "captures/naver-2049073246-46.webp"
   },
   {
    "id": "naver-2049073246-47",
@@ -11189,7 +11190,8 @@
    "item": "퍼스널컬러 진단 예약",
    "has_media": true,
    "review_id": "6a1181efe764328e1ceefc28",
-   "place_id": "2049073246"
+   "place_id": "2049073246",
+   "capture": "captures/naver-2049073246-47.webp"
   },
   {
    "id": "naver-2049073246-48",
@@ -11210,7 +11212,8 @@
    "item": "퍼스널컬러 진단 예약",
    "has_media": true,
    "review_id": "6a0b0037e1e9e1bff7c37531",
-   "place_id": "2049073246"
+   "place_id": "2049073246",
+   "capture": "captures/naver-2049073246-48.webp"
   },
   {
    "id": "naver-2049073246-49",
@@ -11231,7 +11234,8 @@
    "item": "퍼스널컬러 진단 예약",
    "has_media": true,
    "review_id": "6a0ae7d55df1b442e22b4b53",
-   "place_id": "2049073246"
+   "place_id": "2049073246",
+   "capture": "captures/naver-2049073246-49.webp"
   },
   {
    "id": "naver-2049073246-50",
@@ -11252,7 +11256,8 @@
    "item": "퍼스널컬러 진단 예약",
    "has_media": true,
    "review_id": "6a09ba689d73443ced6d104d",
-   "place_id": "2049073246"
+   "place_id": "2049073246",
+   "capture": "captures/naver-2049073246-50.webp"
   },
   {
    "id": "naver-2049073246-51",
@@ -11273,7 +11278,8 @@
    "item": "퍼스널컬러 진단 예약",
    "has_media": true,
    "review_id": "69fdf20f37ac7380f2284281",
-   "place_id": "2049073246"
+   "place_id": "2049073246",
+   "capture": "captures/naver-2049073246-51.webp"
   },
   {
    "id": "naver-2049073246-52",
@@ -11294,7 +11300,8 @@
    "item": "퍼스널컬러 진단 예약",
    "has_media": true,
    "review_id": "69fc05b29865420250f328d5",
-   "place_id": "2049073246"
+   "place_id": "2049073246",
+   "capture": "captures/naver-2049073246-52.webp"
   },
   {
    "id": "naver-2049073246-53",
@@ -11315,7 +11322,8 @@
    "item": "퍼스널컬러 진단 예약",
    "has_media": true,
    "review_id": "69f873228efdc83fd1290109",
-   "place_id": "2049073246"
+   "place_id": "2049073246",
+   "capture": "captures/naver-2049073246-53.webp"
   },
   {
    "id": "naver-2049073246-54",
@@ -11336,7 +11344,8 @@
    "item": "퍼스널컬러 진단 예약",
    "has_media": true,
    "review_id": "69f348e43a9a5b9e051c65fa",
-   "place_id": "2049073246"
+   "place_id": "2049073246",
+   "capture": "captures/naver-2049073246-54.webp"
   },
   {
    "id": "naver-2049073246-55",
@@ -11357,7 +11366,8 @@
    "item": "퍼스널컬러 진단 예약",
    "has_media": true,
    "review_id": "69f0c1d206b3e9d3baedd5ce",
-   "place_id": "2049073246"
+   "place_id": "2049073246",
+   "capture": "captures/naver-2049073246-55.webp"
   },
   {
    "id": "naver-2049073246-56",
@@ -11378,7 +11388,8 @@
    "item": "퍼스널컬러 진단 예약",
    "has_media": true,
    "review_id": "69ec8dc36c751bf0336cfe6a",
-   "place_id": "2049073246"
+   "place_id": "2049073246",
+   "capture": "captures/naver-2049073246-56.webp"
   },
   {
    "id": "naver-2049073246-57",
@@ -11399,7 +11410,8 @@
    "item": "퍼스널컬러 진단 예약",
    "has_media": true,
    "review_id": "69e9935a1ebd5ab24f98bc66",
-   "place_id": "2049073246"
+   "place_id": "2049073246",
+   "capture": "captures/naver-2049073246-57.webp"
   },
   {
    "id": "naver-2049073246-58",
@@ -11420,7 +11432,8 @@
    "item": "퍼스널컬러 진단 예약",
    "has_media": true,
    "review_id": "69e6f1b5434d6b029820a2a5",
-   "place_id": "2049073246"
+   "place_id": "2049073246",
+   "capture": "captures/naver-2049073246-58.webp"
   },
   {
    "id": "naver-2049073246-59",
@@ -11441,7 +11454,8 @@
    "item": "퍼스널컬러 진단 예약",
    "has_media": true,
    "review_id": "69e4b7d02a707d96f98f654b",
-   "place_id": "2049073246"
+   "place_id": "2049073246",
+   "capture": "captures/naver-2049073246-59.webp"
   },
   {
    "id": "naver-2049073246-60",
@@ -11462,7 +11476,8 @@
    "item": "퍼스널컬러 진단 예약",
    "has_media": true,
    "review_id": "69de4820cf4885f1a81aa1e8",
-   "place_id": "2049073246"
+   "place_id": "2049073246",
+   "capture": "captures/naver-2049073246-60.webp"
   },
   {
    "id": "naver-2049073246-61",
@@ -11483,7 +11498,8 @@
    "item": "퍼스널컬러 진단 예약",
    "has_media": true,
    "review_id": "69ddb0826d8bc65da9a7962e",
-   "place_id": "2049073246"
+   "place_id": "2049073246",
+   "capture": "captures/naver-2049073246-61.webp"
   },
   {
    "id": "naver-2049073246-62",
@@ -11504,7 +11520,8 @@
    "item": "퍼스널컬러 진단 예약",
    "has_media": true,
    "review_id": "69d7891cd4c1acf52b86ab89",
-   "place_id": "2049073246"
+   "place_id": "2049073246",
+   "capture": "captures/naver-2049073246-62.webp"
   },
   {
    "id": "naver-2049073246-63",
@@ -11525,7 +11542,8 @@
    "item": "퍼스널컬러 진단 예약",
    "has_media": true,
    "review_id": "69d4c316b69d7c9d825b7022",
-   "place_id": "2049073246"
+   "place_id": "2049073246",
+   "capture": "captures/naver-2049073246-63.webp"
   },
   {
    "id": "naver-2049073246-64",
@@ -11546,7 +11564,8 @@
    "item": "퍼스널컬러 진단 예약",
    "has_media": true,
    "review_id": "69da61a29c48ac2b26d37865",
-   "place_id": "2049073246"
+   "place_id": "2049073246",
+   "capture": "captures/naver-2049073246-64.webp"
   },
   {
    "id": "naver-2049073246-65",
@@ -11567,7 +11586,8 @@
    "item": "퍼스널컬러 진단 예약",
    "has_media": true,
    "review_id": "69d623cdd8a3d74de1f5d25c",
-   "place_id": "2049073246"
+   "place_id": "2049073246",
+   "capture": "captures/naver-2049073246-65.webp"
   },
   {
    "id": "naver-2049073246-66",
@@ -11588,7 +11608,8 @@
    "item": "퍼스널컬러 진단 예약",
    "has_media": true,
    "review_id": "69ce2a1acaa22df0f97fb9f7",
-   "place_id": "2049073246"
+   "place_id": "2049073246",
+   "capture": "captures/naver-2049073246-66.webp"
   },
   {
    "id": "naver-2049073246-67",
@@ -11609,7 +11630,8 @@
    "item": "퍼스널컬러 진단 예약",
    "has_media": true,
    "review_id": "69c90afd4e865991b9e8184d",
-   "place_id": "2049073246"
+   "place_id": "2049073246",
+   "capture": "captures/naver-2049073246-67.webp"
   },
   {
    "id": "naver-2049073246-68",
@@ -11630,7 +11652,8 @@
    "item": "퍼스널컬러 진단 예약",
    "has_media": true,
    "review_id": "69c73bf5f20a699d327a0c78",
-   "place_id": "2049073246"
+   "place_id": "2049073246",
+   "capture": "captures/naver-2049073246-68.webp"
   },
   {
    "id": "naver-2049073246-69",
@@ -11651,7 +11674,8 @@
    "item": "퍼스널컬러 진단 예약",
    "has_media": false,
    "review_id": "69c543a4e2fd3b39bc5c9aa1",
-   "place_id": "2049073246"
+   "place_id": "2049073246",
+   "capture": "captures/naver-2049073246-69.webp"
   },
   {
    "id": "naver-2023820168-1",
