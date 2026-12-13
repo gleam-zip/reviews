@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "그림꽃집 전체 리뷰 아카이브",
-  "generated_at": "2026-12-14T06:20:00+09:00",
+  "generated_at": "2026-12-14T17:10:00+09:00",
   "source_note": "네이버 플레이스 방문자 리뷰(GraphQL visitorReviews, after 커서 페이지네이션) + 솜씨당 작가 홈 후기(야탑/죽전/일산 클래스). 네이버 블로그·카페 리뷰는 별도 영역이라 제외.",
   "total": 463
  },
@@ -3697,7 +3697,8 @@
    "item": "그림/미술융합 원데이클래스",
    "has_media": true,
    "review_id": "66d97e7308184cbcc591429f",
-   "place_id": "1448715024"
+   "place_id": "1448715024",
+   "capture": "captures/naver-1448715024-76.webp"
   },
   {
    "id": "naver-1448715024-77",
@@ -3724,7 +3725,8 @@
    "item": "그림/미술융합 원데이클래스",
    "has_media": true,
    "review_id": "66d9445ee3c2d5b5ff8fbfeb",
-   "place_id": "1448715024"
+   "place_id": "1448715024",
+   "capture": "captures/naver-1448715024-77.webp"
   },
   {
    "id": "naver-1448715024-78",
@@ -3751,7 +3753,8 @@
    "item": "그림/미술융합 원데이클래스",
    "has_media": true,
    "review_id": "66d93e1466892ec14d48f97e",
-   "place_id": "1448715024"
+   "place_id": "1448715024",
+   "capture": "captures/naver-1448715024-78.webp"
   },
   {
    "id": "naver-1448715024-79",
@@ -3778,7 +3781,8 @@
    "item": "그림/미술융합 원데이클래스",
    "has_media": true,
    "review_id": "66d85c76ca3ff06e8e24707b",
-   "place_id": "1448715024"
+   "place_id": "1448715024",
+   "capture": "captures/naver-1448715024-79.webp"
   },
   {
    "id": "naver-1448715024-80",
@@ -3805,7 +3809,8 @@
    "item": "그림/미술융합 원데이클래스",
    "has_media": true,
    "review_id": "66d2e223ba568a6831fbdeba",
-   "place_id": "1448715024"
+   "place_id": "1448715024",
+   "capture": "captures/naver-1448715024-80.webp"
   },
   {
    "id": "naver-1448715024-81",
@@ -3832,7 +3837,8 @@
    "item": "그림/미술융합 원데이클래스",
    "has_media": true,
    "review_id": "66c589f11412da182639d30d",
-   "place_id": "1448715024"
+   "place_id": "1448715024",
+   "capture": "captures/naver-1448715024-81.webp"
   },
   {
    "id": "naver-1448715024-82",
@@ -3859,7 +3865,8 @@
    "item": "그림/미술융합 원데이클래스",
    "has_media": true,
    "review_id": "66bda1f5f6131c589033f001",
-   "place_id": "1448715024"
+   "place_id": "1448715024",
+   "capture": "captures/naver-1448715024-82.webp"
   },
   {
    "id": "naver-1448715024-83",
@@ -3884,7 +3891,8 @@
    "item": "그림/미술융합 원데이클래스",
    "has_media": true,
    "review_id": "66bd961846187c89c2f1c384",
-   "place_id": "1448715024"
+   "place_id": "1448715024",
+   "capture": "captures/naver-1448715024-83.webp"
   },
   {
    "id": "naver-1448715024-84",
@@ -3911,7 +3919,8 @@
    "item": "그림/미술융합 원데이클래스",
    "has_media": true,
    "review_id": "66bca7f239ef0328e0fcc17f",
-   "place_id": "1448715024"
+   "place_id": "1448715024",
+   "capture": "captures/naver-1448715024-84.webp"
   },
   {
    "id": "naver-1448715024-85",
@@ -3938,7 +3947,8 @@
    "item": "그림/미술융합 원데이클래스",
    "has_media": true,
    "review_id": "66bca679801aa57d4043631a",
-   "place_id": "1448715024"
+   "place_id": "1448715024",
+   "capture": "captures/naver-1448715024-85.webp"
   },
   {
    "id": "naver-1448715024-86",
@@ -3963,7 +3973,8 @@
    "item": "그림/미술융합 원데이클래스",
    "has_media": true,
    "review_id": "66bafd23bf994319f394c44a",
-   "place_id": "1448715024"
+   "place_id": "1448715024",
+   "capture": "captures/naver-1448715024-86.webp"
   },
   {
    "id": "naver-1448715024-87",
@@ -3990,7 +4001,8 @@
    "item": "그림/미술융합 원데이클래스",
    "has_media": true,
    "review_id": "66b46416c5188cbf59bcfb26",
-   "place_id": "1448715024"
+   "place_id": "1448715024",
+   "capture": "captures/naver-1448715024-87.webp"
   },
   {
    "id": "naver-1448715024-88",
@@ -4017,7 +4029,8 @@
    "item": "그림/미술융합 원데이클래스",
    "has_media": true,
    "review_id": "66adf70f14198a262586e97b",
-   "place_id": "1448715024"
+   "place_id": "1448715024",
+   "capture": "captures/naver-1448715024-88.webp"
   },
   {
    "id": "naver-1448715024-89",
@@ -4044,7 +4057,8 @@
    "item": "그림/미술융합 원데이클래스",
    "has_media": true,
    "review_id": "66addfc9e4d7ffc6032de70b",
-   "place_id": "1448715024"
+   "place_id": "1448715024",
+   "capture": "captures/naver-1448715024-89.webp"
   },
   {
    "id": "naver-1448715024-90",
@@ -4068,7 +4082,8 @@
    "item": "그림/미술융합 원데이클래스",
    "has_media": true,
    "review_id": "66878eca619eb26c65a82d8d",
-   "place_id": "1448715024"
+   "place_id": "1448715024",
+   "capture": "captures/naver-1448715024-90.webp"
   },
   {
    "id": "naver-1448715024-91",
@@ -4095,7 +4110,8 @@
    "item": "그림/미술융합 원데이클래스",
    "has_media": true,
    "review_id": "66853fda84bee9658cc551af",
-   "place_id": "1448715024"
+   "place_id": "1448715024",
+   "capture": "captures/naver-1448715024-91.webp"
   },
   {
    "id": "naver-1448715024-92",
@@ -4122,7 +4138,8 @@
    "item": "그림/미술융합 원데이클래스",
    "has_media": true,
    "review_id": "667fa590fdb988965bf84e3b",
-   "place_id": "1448715024"
+   "place_id": "1448715024",
+   "capture": "captures/naver-1448715024-92.webp"
   },
   {
    "id": "naver-1448715024-93",
@@ -4149,7 +4166,8 @@
    "item": "그림/미술융합 원데이클래스",
    "has_media": true,
    "review_id": "667ced841aacdeb77688b459",
-   "place_id": "1448715024"
+   "place_id": "1448715024",
+   "capture": "captures/naver-1448715024-93.webp"
   },
   {
    "id": "naver-1448715024-94",
@@ -4176,7 +4194,8 @@
    "item": "그림/미술융합 원데이클래스",
    "has_media": true,
    "review_id": "66766f7ecda206e5dbd514aa",
-   "place_id": "1448715024"
+   "place_id": "1448715024",
+   "capture": "captures/naver-1448715024-94.webp"
   },
   {
    "id": "naver-1448715024-95",
@@ -4203,7 +4222,8 @@
    "item": "그림/미술융합 원데이클래스",
    "has_media": true,
    "review_id": "66766df4dddc008e835b72c3",
-   "place_id": "1448715024"
+   "place_id": "1448715024",
+   "capture": "captures/naver-1448715024-95.webp"
   },
   {
    "id": "naver-1448715024-96",
@@ -4230,7 +4250,8 @@
    "item": "그림 정규클래스 (개인별 맞춤)",
    "has_media": true,
    "review_id": "668548fee085b07c910dd203",
-   "place_id": "1448715024"
+   "place_id": "1448715024",
+   "capture": "captures/naver-1448715024-96.webp"
   },
   {
    "id": "naver-1448715024-97",
@@ -4257,7 +4278,8 @@
    "item": "그림 정규클래스 (개인별 맞춤)",
    "has_media": true,
    "review_id": "667429590141fbb6ed529ab0",
-   "place_id": "1448715024"
+   "place_id": "1448715024",
+   "capture": "captures/naver-1448715024-97.webp"
   },
   {
    "id": "naver-1448715024-98",
@@ -4284,7 +4306,8 @@
    "item": "그림/미술융합 원데이클래스",
    "has_media": true,
    "review_id": "6646ce2f05cd35a816f8f742",
-   "place_id": "1448715024"
+   "place_id": "1448715024",
+   "capture": "captures/naver-1448715024-98.webp"
   },
   {
    "id": "naver-1448715024-99",
@@ -4311,7 +4334,8 @@
    "item": "그림/미술융합 원데이클래스",
    "has_media": true,
    "review_id": "663f2d06ea3895847ddf8f48",
-   "place_id": "1448715024"
+   "place_id": "1448715024",
+   "capture": "captures/naver-1448715024-99.webp"
   },
   {
    "id": "naver-1448715024-100",
@@ -4338,7 +4362,8 @@
    "item": "그림/미술융합 원데이클래스",
    "has_media": true,
    "review_id": "663f09586ef39da237ea6c48",
-   "place_id": "1448715024"
+   "place_id": "1448715024",
+   "capture": "captures/naver-1448715024-100.webp"
   },
   {
    "id": "naver-1448715024-101",
@@ -4365,7 +4390,8 @@
    "item": "그림/미술융합 원데이클래스",
    "has_media": true,
    "review_id": "663880c2838455de50b891b0",
-   "place_id": "1448715024"
+   "place_id": "1448715024",
+   "capture": "captures/naver-1448715024-101.webp"
   },
   {
    "id": "naver-1448715024-102",
@@ -4390,7 +4416,8 @@
    "item": "그림/미술융합 원데이클래스",
    "has_media": true,
    "review_id": "66387dd71a9bed37cbe2668c",
-   "place_id": "1448715024"
+   "place_id": "1448715024",
+   "capture": "captures/naver-1448715024-102.webp"
   },
   {
    "id": "naver-1448715024-103",
@@ -4417,7 +4444,8 @@
    "item": "그림/미술융합 원데이클래스",
    "has_media": true,
    "review_id": "662f2d5e1a63b661c6e53808",
-   "place_id": "1448715024"
+   "place_id": "1448715024",
+   "capture": "captures/naver-1448715024-103.webp"
   },
   {
    "id": "naver-1448715024-104",
@@ -4444,7 +4472,8 @@
    "item": "그림 정규클래스 (개인별 맞춤)",
    "has_media": true,
    "review_id": "665abde5792500683148da8b",
-   "place_id": "1448715024"
+   "place_id": "1448715024",
+   "capture": "captures/naver-1448715024-104.webp"
   },
   {
    "id": "naver-1448715024-105",
@@ -4471,7 +4500,8 @@
    "item": "그림/미술융합 원데이클래스",
    "has_media": true,
    "review_id": "662a20f8dee8256257fbecd2",
-   "place_id": "1448715024"
+   "place_id": "1448715024",
+   "capture": "captures/naver-1448715024-105.webp"
   },
   {
    "id": "naver-1448715024-106",
@@ -4498,7 +4528,8 @@
    "item": "그림/미술융합 원데이클래스",
    "has_media": true,
    "review_id": "662756800b3187f39e4b9999",
-   "place_id": "1448715024"
+   "place_id": "1448715024",
+   "capture": "captures/naver-1448715024-106.webp"
   },
   {
    "id": "naver-1448715024-107",
@@ -4525,7 +4556,8 @@
    "item": "그림/미술융합 원데이클래스",
    "has_media": true,
    "review_id": "6610eee4037c387bf178cb3d",
-   "place_id": "1448715024"
+   "place_id": "1448715024",
+   "capture": "captures/naver-1448715024-107.webp"
   },
   {
    "id": "naver-1448715024-108",
@@ -4549,7 +4581,8 @@
    "item": "그림/미술융합 원데이클래스",
    "has_media": true,
    "review_id": "660a53407b064bb9269a2ee0",
-   "place_id": "1448715024"
+   "place_id": "1448715024",
+   "capture": "captures/naver-1448715024-108.webp"
   },
   {
    "id": "naver-1448715024-109",
@@ -4574,7 +4607,8 @@
    "item": "그림/미술융합 원데이클래스",
    "has_media": true,
    "review_id": "66052bb6d476f6c37d75555c",
-   "place_id": "1448715024"
+   "place_id": "1448715024",
+   "capture": "captures/naver-1448715024-109.webp"
   },
   {
    "id": "naver-1448715024-110",
@@ -4601,7 +4635,8 @@
    "item": "그림/미술융합 원데이클래스",
    "has_media": true,
    "review_id": "660560f56d1af673a4738e7c",
-   "place_id": "1448715024"
+   "place_id": "1448715024",
+   "capture": "captures/naver-1448715024-110.webp"
   },
   {
    "id": "naver-1448715024-111",
@@ -4627,7 +4662,8 @@
    "item": "그림/미술융합 원데이클래스",
    "has_media": true,
    "review_id": "65fe700532860a20b97e97be",
-   "place_id": "1448715024"
+   "place_id": "1448715024",
+   "capture": "captures/naver-1448715024-111.webp"
   },
   {
    "id": "naver-1448715024-112",
@@ -4654,7 +4690,8 @@
    "item": "그림/미술융합 원데이클래스",
    "has_media": true,
    "review_id": "65f2921136cac36772321b20",
-   "place_id": "1448715024"
+   "place_id": "1448715024",
+   "capture": "captures/naver-1448715024-112.webp"
   },
   {
    "id": "naver-1448715024-113",
@@ -4681,7 +4718,8 @@
    "item": "그림/미술융합 원데이클래스",
    "has_media": true,
    "review_id": "65ead10c9e33f2c61d4786bc",
-   "place_id": "1448715024"
+   "place_id": "1448715024",
+   "capture": "captures/naver-1448715024-113.webp"
   },
   {
    "id": "naver-1448715024-114",
@@ -4708,7 +4746,8 @@
    "item": "그림/미술융합 원데이클래스",
    "has_media": true,
    "review_id": "65e6c28113758c1aa0be21f3",
-   "place_id": "1448715024"
+   "place_id": "1448715024",
+   "capture": "captures/naver-1448715024-114.webp"
   },
   {
    "id": "naver-1448715024-115",
@@ -4735,7 +4774,8 @@
    "item": "그림/미술융합 원데이클래스",
    "has_media": true,
    "review_id": "65e18f2a8c4706181f3a570b",
-   "place_id": "1448715024"
+   "place_id": "1448715024",
+   "capture": "captures/naver-1448715024-115.webp"
   },
   {
    "id": "naver-1448715024-116",
@@ -4762,7 +4802,8 @@
    "item": "그림/미술융합 원데이클래스",
    "has_media": true,
    "review_id": "65d822558b0f51682e713150",
-   "place_id": "1448715024"
+   "place_id": "1448715024",
+   "capture": "captures/naver-1448715024-116.webp"
   },
   {
    "id": "naver-1448715024-117",
@@ -4789,7 +4830,8 @@
    "item": "그림/미술융합 원데이클래스",
    "has_media": true,
    "review_id": "65d6eb6f2017e398bc41f5b2",
-   "place_id": "1448715024"
+   "place_id": "1448715024",
+   "capture": "captures/naver-1448715024-117.webp"
   },
   {
    "id": "naver-1448715024-118",
@@ -4816,7 +4858,8 @@
    "item": "그림/미술융합 원데이클래스",
    "has_media": true,
    "review_id": "65d04aa5f6e6f325ffb0ea4f",
-   "place_id": "1448715024"
+   "place_id": "1448715024",
+   "capture": "captures/naver-1448715024-118.webp"
   },
   {
    "id": "naver-1448715024-119",
@@ -4843,7 +4886,8 @@
    "item": "그림/미술융합 원데이클래스",
    "has_media": true,
    "review_id": "65d04a3cba00c666c2d085e0",
-   "place_id": "1448715024"
+   "place_id": "1448715024",
+   "capture": "captures/naver-1448715024-119.webp"
   },
   {
    "id": "naver-1448715024-120",
@@ -4870,7 +4914,8 @@
    "item": "그림/미술융합 원데이클래스",
    "has_media": true,
    "review_id": "65d0492351a6c3d5075abd1a",
-   "place_id": "1448715024"
+   "place_id": "1448715024",
+   "capture": "captures/naver-1448715024-120.webp"
   },
   {
    "id": "naver-1448715024-121",
@@ -4897,7 +4942,8 @@
    "item": "그림/미술융합 원데이클래스",
    "has_media": true,
    "review_id": "65cf40fb73354b9766b9d1a8",
-   "place_id": "1448715024"
+   "place_id": "1448715024",
+   "capture": "captures/naver-1448715024-121.webp"
   },
   {
    "id": "naver-1448715024-122",
@@ -4924,7 +4970,8 @@
    "item": "그림/미술융합 원데이클래스",
    "has_media": true,
    "review_id": "65cf27b395b3feb9514a859b",
-   "place_id": "1448715024"
+   "place_id": "1448715024",
+   "capture": "captures/naver-1448715024-122.webp"
   },
   {
    "id": "naver-1448715024-123",
@@ -4951,7 +4998,8 @@
    "item": "그림/미술융합 원데이클래스",
    "has_media": true,
    "review_id": "65cf21b1acc3b99615be59e9",
-   "place_id": "1448715024"
+   "place_id": "1448715024",
+   "capture": "captures/naver-1448715024-123.webp"
   },
   {
    "id": "naver-1448715024-124",
@@ -4978,7 +5026,8 @@
    "item": "그림/미술융합 원데이클래스",
    "has_media": true,
    "review_id": "65ccb7e9161f1cd2ba87257c",
-   "place_id": "1448715024"
+   "place_id": "1448715024",
+   "capture": "captures/naver-1448715024-124.webp"
   },
   {
    "id": "naver-1448715024-125",
@@ -5005,7 +5054,8 @@
    "item": "큰 그림 투데이클래스",
    "has_media": true,
    "review_id": "65e6c8b1cd293fa961e279d1",
-   "place_id": "1448715024"
+   "place_id": "1448715024",
+   "capture": "captures/naver-1448715024-125.webp"
   },
   {
    "id": "naver-1448715024-126",
