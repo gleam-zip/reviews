@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "그림꽃집 전체 리뷰 아카이브",
-  "generated_at": "2026-12-14T05:40:00+09:00",
+  "generated_at": "2026-12-14T06:20:00+09:00",
   "source_note": "네이버 플레이스 방문자 리뷰(GraphQL visitorReviews, after 커서 페이지네이션) + 솜씨당 작가 홈 후기(야탑/죽전/일산 클래스). 네이버 블로그·카페 리뷰는 별도 영역이라 제외.",
   "total": 463
  },
@@ -1495,7 +1495,8 @@
    "item": "원데이 [분당/아탑] 오일파스텔 캔버스 그림 원데이클래스 / 음료제공",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-2.webp"
   },
   {
    "id": "sssd-3",
@@ -1516,7 +1517,8 @@
    "item": "원데이 [분당/아탑] 오일파스텔 캔버스 그림 원데이클래스 / 음료제공",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-3.webp"
   },
   {
    "id": "sssd-4",
@@ -1537,7 +1539,8 @@
    "item": "원데이 [분당/야탑] 아크릴화 원데이클래스 / 음료제공",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-4.webp"
   },
   {
    "id": "sssd-5",
@@ -1558,7 +1561,8 @@
    "item": "원데이 [분당/야탑] 아크릴화 원데이클래스 / 음료제공",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-5.webp"
   },
   {
    "id": "sssd-6",
@@ -1579,7 +1583,8 @@
    "item": "원데이 [분당/야탑] 아크릴화 원데이클래스 / 음료제공",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-6.webp"
   },
   {
    "id": "sssd-8",
@@ -1600,7 +1605,8 @@
    "item": "원데이 [분당/야탑] 백드롭페인팅 나이프화 원데이클래스 / 음료제공",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-8.webp"
   },
   {
    "id": "naver-1448715024-1",
@@ -8939,7 +8945,8 @@
    "item": "원데이 [수지/죽전] 자유로운 백드롭페인팅 원데이클래스 / 음료 제공",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-1.webp"
   },
   {
    "id": "sssd-7",
@@ -8960,7 +8967,8 @@
    "item": "원데이 [수지/죽전] 아크릴화 원데이클래스로 힐링하기/ 음료 제공",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-7.webp"
   },
   {
    "id": "sssd-9",
@@ -8981,7 +8989,8 @@
    "item": "원데이 [수지/죽전] 아크릴화 원데이클래스로 힐링하기/ 음료 제공",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-9.webp"
   },
   {
    "id": "sssd-10",
@@ -9002,7 +9011,8 @@
    "item": "원데이 [수지/죽전] 캔버스에 그리는 오일파스텔화 / 음료 제공",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-10.webp"
   },
   {
    "id": "sssd-11",
@@ -9023,7 +9033,8 @@
    "item": "원데이 [수지/죽전] 아크릴화 원데이클래스로 힐링하기/ 음료 제공",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-11.webp"
   },
   {
    "id": "sssd-12",
@@ -9044,7 +9055,8 @@
    "item": "원데이 [수지/죽전] 아크릴화 원데이클래스로 힐링하기/ 음료 제공",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-12.webp"
   },
   {
    "id": "sssd-13",
@@ -9065,7 +9077,8 @@
    "item": "원데이 [일산/고양] 캔버스에 그리는 오일파스텔화 / 음료 무제한",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-13.webp"
   },
   {
    "id": "sssd-14",
@@ -9086,7 +9099,8 @@
    "item": "원데이 [일산/고양] 캔버스에 그리는 오일파스텔화 / 음료 무제한",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-14.webp"
   },
   {
    "id": "sssd-15",
@@ -9107,7 +9121,8 @@
    "item": "원데이 [일산/고양] 아크릴화 원데이클래스로 힐링하기/ 음료무제한",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-15.webp"
   },
   {
    "id": "sssd-16",
@@ -9128,7 +9143,8 @@
    "item": "원데이 [일산] 미니 캔버스 아크릴화 원데이클래스 /음료제공",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-16.webp"
   },
   {
    "id": "sssd-17",
@@ -9149,7 +9165,8 @@
    "item": "원데이 [일산/고양] 자유로운 백드롭페인팅 원데이클래스 / 음료무제한",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-17.webp"
   },
   {
    "id": "sssd-18",
@@ -9170,7 +9187,8 @@
    "item": "원데이 [일산] 미니 캔버스 오일파스텔화 원데이클래스/ 음료무제한",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-18.webp"
   },
   {
    "id": "sssd-19",
@@ -9191,7 +9209,8 @@
    "item": "원데이 [일산] 미니 캔버스 오일파스텔화 원데이클래스/ 음료무제한",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-19.webp"
   },
   {
    "id": "sssd-20",
@@ -9212,7 +9231,8 @@
    "item": "원데이 [일산/고양] 캔버스에 그리는 오일파스텔화 / 음료 무제한",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-20.webp"
   },
   {
    "id": "sssd-21",
@@ -9233,7 +9253,8 @@
    "item": "원데이 [일산/고양] 아크릴화 원데이클래스로 힐링하기/ 음료무제한",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-21.webp"
   },
   {
    "id": "sssd-22",
@@ -9254,7 +9275,8 @@
    "item": "원데이 [일산/고양] 아크릴화 원데이클래스로 힐링하기/ 음료무제한",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-22.webp"
   },
   {
    "id": "sssd-23",
@@ -9275,7 +9297,8 @@
    "item": "원데이 [일산/고양] 캔버스에 그리는 오일파스텔화 / 음료 무제한",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-23.webp"
   },
   {
    "id": "sssd-24",
@@ -9296,7 +9319,8 @@
    "item": "원데이 [일산/고양] 아크릴화 원데이클래스로 힐링하기/ 음료무제한",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-24.webp"
   },
   {
    "id": "sssd-25",
@@ -9317,7 +9341,8 @@
    "item": "원데이 [일산] 미니 캔버스 오일파스텔화 원데이클래스/ 음료무제한",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-25.webp"
   },
   {
    "id": "sssd-26",
@@ -9338,7 +9363,8 @@
    "item": "원데이 [일산/고양] 자유로운 백드롭페인팅 원데이클래스 / 음료무제한",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-26.webp"
   },
   {
    "id": "sssd-27",
@@ -9359,7 +9385,8 @@
    "item": "원데이 [일산] 미니 캔버스 아크릴화 원데이클래스 /음료제공",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-27.webp"
   },
   {
    "id": "sssd-28",
@@ -9380,7 +9407,8 @@
    "item": "원데이 [일산/고양] 아크릴화 원데이클래스로 힐링하기/ 음료무제한",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-28.webp"
   },
   {
    "id": "sssd-29",
@@ -9401,7 +9429,8 @@
    "item": "원데이 [일산/고양] 아크릴화 원데이클래스로 힐링하기/ 음료무제한",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-29.webp"
   },
   {
    "id": "sssd-30",
@@ -9422,7 +9451,8 @@
    "item": "원데이 [일산/고양] 아크릴화 원데이클래스로 힐링하기/ 음료무제한",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-30.webp"
   },
   {
    "id": "sssd-31",
@@ -9443,7 +9473,8 @@
    "item": "원데이 [일산/고양] 캔버스에 그리는 오일파스텔화 / 음료 무제한",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-31.webp"
   },
   {
    "id": "sssd-32",
@@ -9464,7 +9495,8 @@
    "item": "원데이 [일산] 미니 캔버스 오일파스텔화 원데이클래스/ 음료무제한",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-32.webp"
   },
   {
    "id": "sssd-33",
@@ -9485,7 +9517,8 @@
    "item": "원데이 [일산/고양] 아크릴화 원데이클래스로 힐링하기/ 음료무제한",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-33.webp"
   },
   {
    "id": "sssd-34",
@@ -9506,7 +9539,8 @@
    "item": "원데이 [일산/고양] 아크릴화 원데이클래스로 힐링하기/ 음료무제한",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-34.webp"
   },
   {
    "id": "sssd-35",
@@ -9527,7 +9561,8 @@
    "item": "원데이 [일산/고양] 아크릴화 원데이클래스로 힐링하기/ 음료무제한",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-35.webp"
   },
   {
    "id": "sssd-36",
@@ -9548,7 +9583,8 @@
    "item": "원데이 [일산] BIG미니 캔버스 오일파스텔화 원데이클래스/ 음료무제한",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-36.webp"
   },
   {
    "id": "sssd-37",
@@ -9569,7 +9605,8 @@
    "item": "원데이 [일산/고양] 캔버스에 그리는 오일파스텔화 / 음료 무제한",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-37.webp"
   },
   {
    "id": "sssd-38",
@@ -9590,7 +9627,8 @@
    "item": "원데이 [일산/고양] 캔버스에 그리는 오일파스텔화 / 음료 무제한",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-38.webp"
   },
   {
    "id": "sssd-39",
@@ -9611,7 +9649,8 @@
    "item": "원데이 [일산/고양] 캔버스에 그리는 오일파스텔화 / 음료 무제한",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-39.webp"
   },
   {
    "id": "sssd-40",
@@ -9632,7 +9671,8 @@
    "item": "원데이 [일산/고양] 아크릴화 원데이클래스로 힐링하기/ 음료무제한",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-40.webp"
   },
   {
    "id": "sssd-41",
@@ -9653,7 +9693,8 @@
    "item": "원데이 [일산] BIG미니 캔버스 오일파스텔화 원데이클래스/ 음료무제한",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-41.webp"
   },
   {
    "id": "sssd-42",
@@ -9674,7 +9715,8 @@
    "item": "원데이 [일산/고양] 아크릴화 원데이클래스로 힐링하기/ 음료무제한",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-42.webp"
   },
   {
    "id": "sssd-43",
@@ -9695,7 +9737,8 @@
    "item": "원데이 [일산/고양] 아크릴화 원데이클래스로 힐링하기/ 음료무제한",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-43.webp"
   },
   {
    "id": "sssd-44",
@@ -9716,7 +9759,8 @@
    "item": "원데이 [일산/고양] 자유로운 백드롭페인팅 원데이클래스 / 음료무제한",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-44.webp"
   },
   {
    "id": "sssd-45",
@@ -9737,7 +9781,8 @@
    "item": "원데이 [일산/고양] 아크릴화 원데이클래스로 힐링하기/ 음료무제한",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-45.webp"
   },
   {
    "id": "sssd-46",
@@ -9758,7 +9803,8 @@
    "item": "원데이 [일산/고양] 아크릴화 원데이클래스로 힐링하기/ 음료무제한",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-46.webp"
   },
   {
    "id": "sssd-47",
@@ -9779,7 +9825,8 @@
    "item": "원데이 [일산/고양] 자유로운 백드롭페인팅 원데이클래스 / 음료무제한",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-47.webp"
   },
   {
    "id": "sssd-48",
@@ -9800,7 +9847,8 @@
    "item": "원데이 [일산/고양] 자유로운 백드롭페인팅 원데이클래스 / 음료무제한",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-48.webp"
   },
   {
    "id": "sssd-49",
@@ -9821,7 +9869,8 @@
    "item": "원데이 [일산/고양] 자유로운 백드롭페인팅 원데이클래스 / 음료무제한",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-49.webp"
   },
   {
    "id": "sssd-50",
@@ -9842,7 +9891,8 @@
    "item": "원데이 [일산/고양] 캔버스에 그리는 오일파스텔화 / 음료 무제한",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-50.webp"
   },
   {
    "id": "sssd-51",
@@ -9863,7 +9913,8 @@
    "item": "원데이 [일산/고양] 캔버스에 그리는 오일파스텔화 / 음료 무제한",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-51.webp"
   },
   {
    "id": "sssd-52",
@@ -9884,7 +9935,8 @@
    "item": "원데이 [일산/고양] 캔버스에 그리는 오일파스텔화 / 음료 무제한",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-52.webp"
   },
   {
    "id": "sssd-53",
@@ -9905,7 +9957,8 @@
    "item": "원데이 [일산/고양] 자유로운 백드롭페인팅 원데이클래스 / 음료무제한",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-53.webp"
   },
   {
    "id": "sssd-54",
@@ -9926,7 +9979,8 @@
    "item": "원데이 [일산/고양] 아크릴화 원데이클래스로 힐링하기/ 음료무제한",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-54.webp"
   },
   {
    "id": "sssd-55",
@@ -9947,7 +10001,8 @@
    "item": "원데이 [일산/고양] 아크릴화 원데이클래스로 힐링하기/ 음료무제한",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-55.webp"
   },
   {
    "id": "sssd-56",
@@ -9968,7 +10023,8 @@
    "item": "원데이 [일산/고양] 자유로운 백드롭페인팅 원데이클래스 / 음료무제한",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-56.webp"
   },
   {
    "id": "sssd-57",
@@ -9989,7 +10045,8 @@
    "item": "원데이 [일산/고양] 아크릴화 원데이클래스로 힐링하기/ 음료무제한",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-57.webp"
   },
   {
    "id": "sssd-58",
@@ -10010,7 +10067,8 @@
    "item": "원데이 [일산/고양] 자유로운 백드롭페인팅 원데이클래스 / 음료무제한",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-58.webp"
   },
   {
    "id": "sssd-59",
@@ -10031,7 +10089,8 @@
    "item": "원데이 [일산] 아크릴로 그려내는 나만의 작품/원데이클래스/음료제공",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-59.webp"
   },
   {
    "id": "sssd-60",
@@ -10052,7 +10111,8 @@
    "item": "원데이 [일산] 자유롭고 멋있는 백드롭페인팅 / 원데이클래스 / 음료제공",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-60.webp"
   },
   {
    "id": "sssd-61",
@@ -10073,7 +10133,8 @@
    "item": "원데이 [일산] 아크릴로 그려내는 나만의 작품/원데이클래스/음료제공",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-61.webp"
   },
   {
    "id": "sssd-62",
@@ -10094,7 +10155,8 @@
    "item": "원데이 [일산] 아크릴로 그려내는 나만의 작품/원데이클래스/음료제공",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-62.webp"
   },
   {
    "id": "sssd-63",
@@ -10115,7 +10177,8 @@
    "item": "원데이 [일산] 아크릴로 그려내는 나만의 작품/원데이클래스/음료제공",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-63.webp"
   },
   {
    "id": "sssd-64",
@@ -10136,7 +10199,8 @@
    "item": "원데이 [일산] 아크릴로 그려내는 나만의 작품/원데이클래스/음료제공",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-64.webp"
   },
   {
    "id": "sssd-65",
@@ -10157,7 +10221,8 @@
    "item": "원데이 [일산] 미니 캔버스에 그리는 나만의 꽃 /음료제공",
    "has_media": null,
    "review_id": null,
-   "place_id": null
+   "place_id": null,
+   "capture": "captures/sssd-65.webp"
   },
   {
    "id": "naver-2049073246-1",
