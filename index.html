@@ -559,7 +559,9 @@
           : '';
 
         if (r.capture) {
-          const reviewUrl = r.place_id ? `https://m.place.naver.com/place/${escapeHtml(r.place_id)}/review/visitor` : '';
+          const reviewUrl = r.place_id
+            ? `https://m.place.naver.com/place/${escapeHtml(r.place_id)}/review/visitor`
+            : (r.platform === '솜씨당' ? 'https://www.sssd.co.kr/m/author/home/TjIwMDM0NjIyMjQ=' : '');
           return `
           <article class="card">
             <div class="card-head">
@@ -574,7 +576,7 @@
               </div>
             </div>
             <a class="capture-wrap" href="${reviewUrl || '#'}" target="_blank" rel="noopener">
-              <img class="capture-img" src="${escapeHtml(r.capture)}" loading="lazy" alt="네이버 플레이스 실제 리뷰 화면 캡처 - ${escapeHtml(r.author || '방문자')}" width="472" />
+              <img class="capture-img" src="${escapeHtml(r.capture)}" loading="lazy" alt="${escapeHtml(r.platform)} 실제 리뷰 화면 캡처 - ${escapeHtml(r.author || '방문자')}" width="472" />
             </a>
 
           </article>`;
