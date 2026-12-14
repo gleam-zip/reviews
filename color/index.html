@@ -92,7 +92,7 @@
 
     .stats-row {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
+      grid-template-columns: repeat(3, 1fr);
       gap: 10px;
       margin-bottom: 22px;
     }
@@ -400,7 +400,10 @@
     }
 
     @media (max-width: 640px) {
-      .stats-row { grid-template-columns: repeat(2, 1fr); }
+      .stats-row { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+      .stat-box { padding: 10px 6px; }
+      .stat-num { font-size: 16px; }
+      .stat-label { font-size: 11px; }
       .hero { padding: 24px 16px; }
       .card { padding: 16px; }
     }
@@ -410,9 +413,9 @@
   <div class="wrap">
     <header class="hero">
       <div class="brand-tag">그림꽃집 · 분당 야탑점 &amp; 용인 죽전점</div>
-      <h1>그림꽃집 퍼스널컬러 고객 후기 모음</h1>
+      <h1>그림꽃집 퍼스널컬러<br>고객 후기 모음</h1>
       <div class="hero-sub">(네이버 방문자 후기 등)</div>
-      <p>100% 이아 원장 직강<br>1:1 정밀 퍼스널컬러 진단을 경험하신 고객님들의 실제 후기</p>
+      <p>100% 이아 원장 직강<br>1:1 정밀 퍼스널컬러 진단</p>
 
       <div class="stats-row">
         <div class="stat-box">
