@@ -558,7 +558,7 @@
             : '';
           const platBadge = r.platform === '네이버 플레이스'
             ? `<span class="badge ${platClass}">네이버 플레이스</span>`
-            : `<span class="badge badge-platform">클래스 후기</span>`;
+            : `<span class="badge badge-platform">타 플랫폼</span>`;
           const captureEl = reviewUrl
             ? `<a class="capture-wrap" href="${reviewUrl}" target="_blank" rel="noopener"><img class="capture-img" src="${escapeHtml(r.capture)}" loading="lazy" alt="실제 리뷰 화면 캡처 - ${escapeHtml(r.author || '방문자')}" width="472" /></a>`
             : `<div class="capture-wrap"><img class="capture-img" src="${escapeHtml(r.capture)}" loading="lazy" alt="실제 리뷰 화면 캡처 - ${escapeHtml(r.author || '방문자')}" width="472" /></div>`;
