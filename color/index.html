@@ -420,12 +420,8 @@
           <div class="stat-label">퍼스널컬러 후기</div>
         </div>
         <div class="stat-box">
-          <div class="stat-num" id="stat-yatap">-</div>
-          <div class="stat-label">야탑점</div>
-        </div>
-        <div class="stat-box">
-          <div class="stat-num" id="stat-jukjeon">-</div>
-          <div class="stat-label">죽전점</div>
+          <div class="stat-num" id="stat-replied">-</div>
+          <div class="stat-label">답글 완료</div>
         </div>
         <div class="stat-box">
           <div class="stat-num" id="stat-updated">-</div>
@@ -440,14 +436,6 @@
     </header>
 
     <section class="controls" aria-label="후기 필터 및 검색">
-      <div class="filter-groups">
-        <div class="filter-group" data-filter="branch">
-          <span class="filter-title">지점</span>
-          <button class="chip active" data-val="all">전체</button>
-          <button class="chip" data-val="야탑">야탑점</button>
-          <button class="chip" data-val="죽전">죽전점</button>
-        </div>
-      </div>
       <div class="search-row">
         <input id="searchInput" class="search-input" type="search" placeholder="예: 퍼스널컬러, 진단, 립, 컬러, 1:1..." />
         <select id="sortSelect" class="sort-select" aria-label="정렬">
@@ -482,8 +470,6 @@
 
     const state = {
       category: '퍼스널컬러',
-      branch: 'all',
-      platform: 'all',
       query: '',
       sort: 'newest'
     };
@@ -500,10 +486,8 @@
       const q = state.query.trim().toLowerCase();
       filtered = allReviews.filter(r => {
         if (state.category !== 'all' && r.category !== state.category) return false;
-        if (state.branch !== 'all' && r.branch !== state.branch) return false;
-        if (state.platform !== 'all' && r.platform !== state.platform) return false;
         if (q) {
-          const hay = [r.text, r.author, r.reply, (r.keywords || []).join(' '), r.branch, r.category].join(' ').toLowerCase();
+          const hay = [r.text, r.author, r.reply, (r.keywords || []).join(' '), r.category].join(' ').toLowerCase();
           if (!hay.includes(q)) return false;
         }
         return true;
@@ -549,10 +533,6 @@
             <p class="reply-text">${escapeHtml(r.reply)}</p>
           </div>` : '';
 
-        const branchBadge = (r.branch === '야탑' || r.branch === '죽전')
-          ? `<span class="badge badge-branch">${escapeHtml(r.branch)}점</span>`
-          : '';
-
         if (r.capture) {
           const reviewUrl = r.place_id
             ? `https://m.place.naver.com/place/${escapeHtml(r.place_id)}/review/visitor`
@@ -567,8 +547,6 @@
           <article class="card">
             <div class="card-head">
               <div class="badges">
-                <span class="badge ${catClass}">${escapeHtml(r.category)}</span>
-                ${branchBadge}
                 ${platBadge}
               </div>
               <div class="author-line">
@@ -619,8 +597,7 @@
 
         const mine = allReviews.filter(r => r.category === '퍼스널컬러');
         document.getElementById('stat-total').textContent = mine.length.toLocaleString() + '건';
-        document.getElementById('stat-yatap').textContent = mine.filter(r => r.branch === '야탑').length.toLocaleString() + '건';
-        document.getElementById('stat-jukjeon').textContent = mine.filter(r => r.branch === '죽전').length.toLocaleString() + '건';
+        document.getElementById('stat-replied').textContent = mine.filter(r => r.reply).length.toLocaleString() + '건';
         document.getElementById('stat-updated').textContent = updatedAt;
 
         applyFilters();
