@@ -503,6 +503,28 @@
         .replace(/"/g, '&quot;');
     }
 
+    // ?category=미술 · ?category=퍼스널컬러 · ?category=art · ?category=color
+    // ?type=art · ?type=color 로 들어오면 해당 분야 탭이 기본 선택된다.
+    function categoryFromQuery() {
+      const params = new URLSearchParams(location.search);
+      const raw = (params.get('category') || params.get('type') || '')
+        .trim().toLowerCase().replace(/[\s_-]/g, '');
+      if (!raw) return null;
+      if (['art', '미술', '미술공방', '그림', '그림꽃집미술공방'].includes(raw)) return '미술';
+      if (['color', 'colour', '퍼스널컬러', '퍼컬', 'personalcolor', 'personalcolour'].includes(raw)) return '퍼스널컬러';
+      return null;
+    }
+
+    function syncCategoryUrl(val) {
+      try {
+        const url = new URL(location.href);
+        url.searchParams.delete('type');
+        if (val === 'all') url.searchParams.delete('category');
+        else url.searchParams.set('category', val);
+        history.replaceState(null, '', url);
+      } catch (e) { /* file:// 등에서는 주소만 그대로 둔다 */ }
+    }
+
     function applyFilters() {
       const q = state.query.trim().toLowerCase();
       filtered = allReviews.filter(r => {
@@ -629,6 +651,14 @@
         document.getElementById('stat-color').textContent = allReviews.filter(r => r.category === '퍼스널컬러').length.toLocaleString() + '건';
         document.getElementById('stat-updated').textContent = updatedAt;
 
+        const presetCategory = categoryFromQuery();
+        if (presetCategory) {
+          state.category = presetCategory;
+          document.querySelectorAll('[data-filter="category"] .chip').forEach(c => {
+            c.classList.toggle('active', c.dataset.val === presetCategory);
+          });
+        }
+
         applyFilters();
       } catch (e) {
         document.getElementById('reviewList').innerHTML = `<div class="empty">후기를 불러오는 중 문제가 생겼어요. 잠시 후 새로고침해 주세요.</div>`;
@@ -643,6 +673,7 @@
         group.querySelectorAll('.chip').forEach(c => c.classList.remove('active'));
         btn.classList.add('active');
         state[key] = btn.dataset.val;
+        if (key === 'category') syncCategoryUrl(btn.dataset.val);
         applyFilters();
       });
     });
