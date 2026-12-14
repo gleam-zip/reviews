@@ -403,7 +403,7 @@
   <div class="wrap">
     <header class="hero">
       <div class="brand-tag">그림꽃집 · 분당 야탑점 &amp; 용인 죽전점</div>
-      <h1>고객 후기 모음<br><span style="font-size: 0.58em; font-weight: 500; color: var(--text-sub);">(네이버, 솜씨당 등)</span></h1>
+      <h1>고객 후기 모음<br><span style="font-size: 0.58em; font-weight: 500; color: var(--text-sub);">(네이버 방문자 후기 등)</span></h1>
       <p>100% 이아 원장이 수업한<br>그림꽃집 미술공방 · 퍼스널컬러 후기</p>
 
       <div class="stats-row">
@@ -446,12 +446,6 @@
           <button class="chip active" data-val="all">전체</button>
           <button class="chip" data-val="야탑">야탑점</button>
           <button class="chip" data-val="죽전">죽전점</button>
-        </div>
-        <div class="filter-group" data-filter="platform">
-          <span class="filter-title">출처</span>
-          <button class="chip active" data-val="all">전체</button>
-          <button class="chip" data-val="네이버 플레이스">네이버</button>
-          <button class="chip" data-val="솜씨당">솜씨당</button>
         </div>
       </div>
       <div class="search-row">
@@ -561,23 +555,27 @@
         if (r.capture) {
           const reviewUrl = r.place_id
             ? `https://m.place.naver.com/place/${escapeHtml(r.place_id)}/review/visitor`
-            : (r.platform === '솜씨당' ? 'https://www.sssd.co.kr/m/author/home/TjIwMDM0NjIyMjQ=' : '');
+            : '';
+          const platBadge = r.platform === '네이버 플레이스'
+            ? `<span class="badge ${platClass}">네이버 플레이스</span>`
+            : `<span class="badge badge-platform">클래스 후기</span>`;
+          const captureEl = reviewUrl
+            ? `<a class="capture-wrap" href="${reviewUrl}" target="_blank" rel="noopener"><img class="capture-img" src="${escapeHtml(r.capture)}" loading="lazy" alt="실제 리뷰 화면 캡처 - ${escapeHtml(r.author || '방문자')}" width="472" /></a>`
+            : `<div class="capture-wrap"><img class="capture-img" src="${escapeHtml(r.capture)}" loading="lazy" alt="실제 리뷰 화면 캡처 - ${escapeHtml(r.author || '방문자')}" width="472" /></div>`;
           return `
           <article class="card">
             <div class="card-head">
               <div class="badges">
                 <span class="badge ${catClass}">${escapeHtml(r.category)}</span>
                 ${branchBadge}
-                <span class="badge ${platClass}">${escapeHtml(r.platform)}</span>
+                ${platBadge}
               </div>
               <div class="author-line">
                 <span class="author-name">${escapeHtml(r.author || '방문자')}</span>
                 <span>${escapeHtml(r.date || '')}${visit}</span>
               </div>
             </div>
-            <a class="capture-wrap" href="${reviewUrl || '#'}" target="_blank" rel="noopener">
-              <img class="capture-img" src="${escapeHtml(r.capture)}" loading="lazy" alt="${escapeHtml(r.platform)} 실제 리뷰 화면 캡처 - ${escapeHtml(r.author || '방문자')}" width="472" />
-            </a>
+            ${captureEl}
 
           </article>`;
         }
