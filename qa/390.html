@@ -31,10 +31,20 @@
       var d = f.contentDocument;
       var st = d.createElement('style');
       // 모바일처럼 스크롤바 폭을 빼지 않는다 (데스크톱 스크롤바로 15px 손실 방지)
-      st.textContent = 'html{scrollbar-width:none;}html::-webkit-scrollbar,body::-webkit-scrollbar{width:0;height:0;}';
+      st.textContent = 'html{scrollbar-width:none;}html::-webkit-scrollbar,body::-webkit-scrollbar{width:0;height:0;}html{scroll-behavior:auto !important;}body{scroll-behavior:auto !important;}';
       d.head.appendChild(st);
-      f.contentWindow.scrollTo(0, y);
     } catch (e) {}
+    // 후기 데이터가 다 그려진 뒤에 이동해야 위치가 밀리지 않는다
+    var tries = 0;
+    (function go() {
+      var txt = '';
+      try { txt = f.contentDocument.getElementById('resultCount').textContent; } catch (e) {}
+      if (txt.indexOf('건의 후기') !== -1 || tries++ > 60) {
+        try { f.contentWindow.scrollTo(0, y); } catch (e) {}
+        return;
+      }
+      setTimeout(go, 250);
+    })();
   });
 
   // 진단값: 부모 창에서 window.qaDiag() 로 읽는다
