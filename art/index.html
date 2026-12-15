@@ -120,7 +120,8 @@
 
     // 후기 본문 길이(공백 제외 글자 수) — 긴 글 순 정렬에 쓴다
     function bodyLength(r) {
-      return String(r.text || r.content || '').replace(/\s+/g, '').length;
+      const s = String(r.text || r.content || '').replace(/\s+/g, '');
+      return Array.from(s).length;   // 이모지도 한 글자로 센다
     }
 
     function escapeHtml(str) {
