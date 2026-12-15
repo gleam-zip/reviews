@@ -243,7 +243,9 @@
         + '<span>' + escapeHtml(r.date || '') + visit + '</span></div>'
         + '</div>';
 
-      const reply = (r.id === 'ably-1' && r.reply)
+      // 답글 박스: 캡처 안에 이미 사장님 답글이 보이는 후기는 중복되므로 그리지 않는다.
+      // 데이터에 show_reply: true 를 준 카드(타 플랫폼이라 답글이 없던 할메이❤️, 캡처에 답글이 없는 서리31 등)만 박스를 단다.
+      const reply = (r.reply && (r.show_reply === true || r.id === 'ably-1'))
         ? '<div class="reply"><div class="reply-title">이아 원장님 답글</div>'
           + '<p class="reply-text">' + escapeHtml(r.reply) + '</p></div>'
         : '';
