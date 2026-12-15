@@ -85,8 +85,8 @@
         <div class="search-row">
           <input id="searchInput" class="search-input" type="search" placeholder="예: 원데이, 커플, 친절, 아크릴, 립..." aria-label="후기 검색" />
           <select id="sortSelect" class="sort-select" aria-label="정렬">
-            <option value="newest">최신순</option>
-            <option value="replied">원장님 답글 포함 우선</option>
+            <option value="newest" selected>최신순</option>
+            <option value="longest">긴 글 순</option>
           </select>
         </div>
       </section>
@@ -135,6 +135,11 @@
       sort: 'newest'
     };
 
+    // 후기 본문 길이(공백 제외 글자 수) — 긴 글 순 정렬에 쓴다
+    function bodyLength(r) {
+      return String(r.text || r.content || '').replace(/\s+/g, '').length;
+    }
+
     function escapeHtml(str) {
       return String(str || '')
         .replace(/&/g, '&amp;')
@@ -180,12 +185,15 @@
       });
 
       filtered.sort((a, b) => {
-        if (state.sort === 'replied') {
-          const ar = a.reply ? 1 : 0;
-          const br = b.reply ? 1 : 0;
-          if (ar !== br) return br - ar;
+        if (state.sort === 'longest') {
+          const al = bodyLength(a);
+          const bl = bodyLength(b);
+          if (!al !== !bl) return al ? -1 : 1;   // 본문이 없는 카드는 맨 뒤로
+          if (al !== bl) return bl - al;         // 긴 글부터
         }
-        return String(b.date || '').localeCompare(String(a.date || ''));
+        // 동률이거나 최신순일 때는 날짜 내림차순(같으면 id 순으로 고정)
+        return String(b.date || '').localeCompare(String(a.date || ''))
+          || String(a.id || '').localeCompare(String(b.id || ''));
       });
 
       shown = PAGE_SIZE;
