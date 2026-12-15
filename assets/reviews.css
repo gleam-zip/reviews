@@ -214,6 +214,11 @@ img { max-width: 100%; }
 }
 .chip:hover { border-color: var(--ink); }
 .chip.active { background: var(--ink); border-color: var(--ink); color: #fff; }
+.chip:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+
+/* 수업·재료별 필터 (미술공방 후기 페이지) */
+.material-group { width: 100%; }
+.material-group .chip { letter-spacing: -0.01em; }
 
 .search-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
 .search-input {
@@ -457,6 +462,9 @@ img { max-width: 100%; }
   .crossnav .shell { padding-top: 13px; padding-bottom: 13px; gap: 2px 14px; }
   .crossnav a { font-size: 12px; }
   .controls { padding-top: 24px; }
+  .material-group { gap: 6px; }
+  .material-group .filter-title { flex: 1 0 100%; margin: 0 0 1px; }
+  .material-group .chip { padding: 8px 12px; font-size: 12px; }
   .card-top { padding: 12px 13px 11px; }
   .who { max-width: 54%; }
   .reply { padding: 13px 13px 15px; }

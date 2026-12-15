@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../assets/reviews.css?v=20261215c" />
+  <link rel="stylesheet" href="../assets/reviews.css?v=20261215d" />
 </head>
 <body>
   <header class="site-head">
@@ -64,7 +64,17 @@
 
     <div class="shell">
       <section class="controls" aria-label="후기 필터 및 검색">
-
+        <div class="filter-groups">
+          <div class="filter-group material-group" data-filter="material" role="group" aria-label="수업·재료별 후기 보기">
+            <span class="filter-title">수업·재료</span>
+            <button class="chip active" type="button" data-val="all" aria-pressed="true">전체</button>
+            <button class="chip" type="button" data-val="정규클래스" aria-pressed="false">정규클래스</button>
+            <button class="chip" type="button" data-val="오일파스텔" aria-pressed="false">오일파스텔</button>
+            <button class="chip" type="button" data-val="아크릴화" aria-pressed="false">아크릴화</button>
+            <button class="chip" type="button" data-val="백드롭페인팅" aria-pressed="false">백드롭페인팅</button>
+            <button class="chip" type="button" data-val="드로잉·색연필" aria-pressed="false">드로잉·색연필</button>
+          </div>
+        </div>
         <div class="search-row">
           <input id="searchInput" class="search-input" type="search" placeholder="예: 원데이, 커플, 친절, 아크릴, 캔버스..." aria-label="후기 검색" />
           <select id="sortSelect" class="sort-select" aria-label="정렬">
@@ -105,6 +115,13 @@
       dataPath: '../data/reviews.json',
       fixedCategory: '미술',   // null 이면 전체
       hasCategoryFilter: false,
+      materials: {
+        '정규클래스': ['정규', '정규반', '정규클래스', '월4회', '월 4회'],
+        '오일파스텔': ['오일파스텔', '오일 파스텔', '파스텔'],
+        '아크릴화': ['아크릴'],
+        '백드롭페인팅': ['백드롭', '나이프'],
+        '드로잉·색연필': ['드로잉', '색연필', '소묘', '연필']
+      },            // 재료 필터 { 라벨: [키워드...] } (없으면 null)
       statTotalFrom: '미술'   // 'all' | '미술' | '퍼스널컬러'
     };
     const PAGE_SIZE = 15;
@@ -114,9 +131,16 @@
 
     const state = {
       category: CFG.fixedCategory || 'all',
+      material: 'all',
       query: '',
       sort: 'newest'
-    };
+    };   
+
+    // 재료 필터가 훑는 글자 — 본문 · 상품명 · 키워드 · 태그
+    function haystack(r) {
+      const tags = Array.isArray(r.tags) ? r.tags : (r.tags ? [String(r.tags)] : []);
+      return [r.text, r.content, r.item, (r.keywords || []).join(' '), tags.join(' ')].join(' ').toLowerCase();
+    }
 
     // 후기 본문 길이(공백 제외 글자 수) — 긴 글 순 정렬에 쓴다
     function bodyLength(r) {
@@ -143,6 +167,21 @@
       return null;
     }
 
+    function materialFromQuery() {
+      const raw = (new URLSearchParams(location.search).get('material') || '').trim();
+      if (!raw || !CFG.materials) return null;
+      return Object.prototype.hasOwnProperty.call(CFG.materials, raw) ? raw : null;
+    }
+
+    function syncMaterialUrl(val) {
+      try {
+        const url = new URL(location.href);
+        if (val === 'all') url.searchParams.delete('material');
+        else url.searchParams.set('material', val);
+        history.replaceState(null, '', url);
+      } catch (e) { /* file:// 등에서는 주소만 그대로 둔다 */ }
+    }
+
     function syncCategoryUrl(val) {
       try {
         const url = new URL(location.href);
@@ -160,6 +199,11 @@
           if (r.category !== CFG.fixedCategory) return false;
         } else if (state.category !== 'all' && r.category !== state.category) {
           return false;
+        }
+        if (state.material !== 'all' && CFG.materials) {
+          const keys = CFG.materials[state.material] || [];
+          const hay = haystack(r);
+          if (!keys.some(k => hay.indexOf(k.toLowerCase()) !== -1)) return false;
         }
         if (q) {
           const hay = [r.text, r.author, r.reply, (r.keywords || []).join(' '), r.category].join(' ').toLowerCase();
@@ -237,7 +281,10 @@
       const loadWrap = document.getElementById('loadMoreWrap');
 
       countEl.innerHTML = '총 <strong>' + filtered.length.toLocaleString() + '</strong>건의 후기';
-      hintEl.textContent = state.query.trim() ? '‘' + state.query.trim() + '’ 검색 결과' : '';
+      const hints = [];
+      if (state.material !== 'all') hints.push(state.material + ' 후기');
+      if (state.query.trim()) hints.push('‘' + state.query.trim() + '’ 검색 결과');
+      hintEl.textContent = hints.join(' · ');
 
       if (!filtered.length) {
         list.innerHTML = '<div class="empty">조건에 맞는 후기가 아직 없어요. 검색어를 지우거나 필터를 초기화해 보세요.</div>';
@@ -286,19 +333,37 @@
               c.classList.toggle('active', c.dataset.val === preset);
             });
           }
-          document.querySelectorAll('.filter-group').forEach(group => {
-            const key = group.dataset.filter;
-            group.addEventListener('click', e => {
-              const btn = e.target.closest('.chip');
-              if (!btn) return;
-              group.querySelectorAll('.chip').forEach(c => c.classList.remove('active'));
-              btn.classList.add('active');
-              state[key] = btn.dataset.val;
-              if (key === 'category') syncCategoryUrl(btn.dataset.val);
-              applyFilters();
-            });
-          });
         }
+
+        if (CFG.materials) {
+          const presetMaterial = materialFromQuery();
+          if (presetMaterial) {
+            state.material = presetMaterial;
+            document.querySelectorAll('[data-filter="material"] .chip').forEach(c => {
+              const on = c.dataset.val === presetMaterial;
+              c.classList.toggle('active', on);
+              c.setAttribute('aria-pressed', on ? 'true' : 'false');
+            });
+          }
+        }
+
+        document.querySelectorAll('.filter-group').forEach(group => {
+          const key = group.dataset.filter;
+          group.addEventListener('click', e => {
+            const btn = e.target.closest('.chip');
+            if (!btn) return;
+            group.querySelectorAll('.chip').forEach(c => {
+              c.classList.remove('active');
+              c.setAttribute('aria-pressed', 'false');
+            });
+            btn.classList.add('active');
+            btn.setAttribute('aria-pressed', 'true');
+            state[key] = btn.dataset.val;
+            if (key === 'category') syncCategoryUrl(btn.dataset.val);
+            if (key === 'material') syncMaterialUrl(btn.dataset.val);
+            applyFilters();
+          });
+        });
 
         document.getElementById('searchInput').addEventListener('input', e => {
           state.query = e.target.value;
