@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "그림꽃집 전체 리뷰 아카이브",
-  "generated_at": "2026-12-15T12:54:12+09:00",
-  "source_note": "네이버 플레이스 방문자 리뷰(GraphQL visitorReviews, after 커서 페이지네이션) + 솜씨당 작가 홈 후기(야탑/죽전/일산 클래스) + 인스타그램 보관 스토리에서 복원한 삭제 후기 11건. 네이버 블로그·카페 리뷰는 별도 영역이라 제외.",
-  "total": 494,
-  "total_reviews": 494
+  "generated_at": "2026-12-15T13:25:23+09:00",
+  "source_note": "네이버 플레이스 방문자 리뷰(GraphQL visitorReviews, after 커서 페이지네이션) + 솜씨당 작가 홈 후기(야탑/죽전/일산 클래스) + 인스타그램 보관 스토리에서 복원한 삭제 후기 12건. 네이버 블로그·카페 리뷰는 별도 영역이라 제외.",
+  "total": 495,
+  "total_reviews": 495
  },
  "stats": {
   "야탑/미술/네이버 플레이스": {
@@ -131,21 +131,21 @@
    "date_to": "2025-04-26"
   },
   "죽전/미술/네이버 플레이스": {
-   "count": 280,
+   "count": 281,
    "with_reply": 114,
-   "with_text": 279,
+   "with_text": 280,
    "keyword_top": [
     [
      "친절해요",
-     221
+     222
     ],
     [
      "초보자에게도 적합해요",
-     215
+     216
     ],
     [
      "맞춤 수업을 잘해줘요",
-     135
+     136
     ],
     [
      "원데이 클래스가 알차요",
@@ -157,11 +157,11 @@
     ],
     [
      "수업 시간이 충분해요",
-     93
+     94
     ],
     [
      "설명이 자세해요",
-     74
+     75
     ],
     [
      "프라이빗해요",
@@ -265,9 +265,9 @@
    "date_from": "2023-12-30",
    "date_to": "2023-12-30"
   },
-  "total": 494,
+  "total": 495,
   "color": 99,
-  "art": 395
+  "art": 396
  },
  "reviews": [
   {
@@ -6724,6 +6724,37 @@
    "capture": "captures/naver-1448715024-72.webp",
    "capture_w": 480,
    "capture_h": 718
+  },
+  {
+   "id": "naver-arch-nay",
+   "branch": "죽전",
+   "category": "미술",
+   "platform": "네이버 플레이스",
+   "author": "nay****",
+   "date": "2024-10-10",
+   "date_label": "24.10.10.목",
+   "text": "미술 동호인데 넘 맘에들게 나와서 기분이 좋았고\n그림에 집중하니 집중력도 날아가고 너무 힐링되는 시간이었어요\n선생님도 너무 친절하셔용 감사합니다💜",
+   "keywords": [
+    "수업 시간이 충분해요",
+    "초보자에게도 적합해요",
+    "맞춤 수업을 잘해줘요",
+    "설명이 자세해요",
+    "친절해요"
+   ],
+   "tags": null,
+   "reply": null,
+   "reply_date": null,
+   "reply_author": null,
+   "visit_count": 1,
+   "visit_type": "예약",
+   "item": "그림/미술융합 원데이클래스",
+   "has_media": true,
+   "review_id": null,
+   "place_id": null,
+   "capture": "captures/arch-2024-nay.webp",
+   "capture_w": 480,
+   "capture_h": 710,
+   "note": "네이버 플레이스에서 삭제된 후기 — @gleam.zip 인스타그램 보관 스토리 원본에서 확인·전사 (2026-12-15)"
   },
   {
    "id": "naver-1448715024-73",
