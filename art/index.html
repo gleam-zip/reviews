@@ -198,7 +198,9 @@
         : '';
 
       if (r.capture) {
-        const img = '<img src="' + CFG.assetPrefix + escapeHtml(r.capture) + '" loading="lazy" alt="실제 리뷰 화면 캡처 - ' + author + '" />';
+        const cw = r.capture_w || 480;
+        const ch = r.capture_h || 620;
+        const img = '<img src="' + CFG.assetPrefix + escapeHtml(r.capture) + '" width="' + cw + '" height="' + ch + '" loading="lazy" alt="실제 리뷰 화면 캡처 - ' + author + '" />';
         const url = r.place_id
           ? 'https://m.place.naver.com/place/' + encodeURIComponent(r.place_id) + '/review/visitor'
           : '';

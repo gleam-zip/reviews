@@ -213,7 +213,9 @@
    "has_media": true,
    "review_id": "6b1e7c156dcf817f05e6b6c0",
    "place_id": "2088073410",
-   "capture": "captures/naver-2088073410-1.webp"
+   "capture": "captures/naver-2088073410-1.webp",
+   "capture_w": 480,
+   "capture_h": 888
   },
   {
    "id": "naver-1448715024-1",
@@ -241,7 +243,9 @@
    "has_media": true,
    "review_id": "6b164bc94ad25ac1882308f6",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-1.webp"
+   "capture": "captures/naver-1448715024-1.webp",
+   "capture_w": 480,
+   "capture_h": 902
   },
   {
    "id": "naver-1448715024-2",
@@ -269,7 +273,9 @@
    "has_media": true,
    "review_id": "6b14e0b4ae41c67e0d59da98",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-2.webp"
+   "capture": "captures/naver-1448715024-2.webp",
+   "capture_w": 480,
+   "capture_h": 835
   },
   {
    "id": "naver-2049073246-1",
@@ -291,7 +297,9 @@
    "has_media": true,
    "review_id": "6b103032abf6ebf5ced4476a",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-1.webp"
+   "capture": "captures/naver-2049073246-1.webp",
+   "capture_w": 480,
+   "capture_h": 933
   },
   {
    "id": "naver-2049073246-2",
@@ -313,7 +321,9 @@
    "has_media": false,
    "review_id": "6b0f6efac5e8daf6f20e6358",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-2.webp"
+   "capture": "captures/naver-2049073246-2.webp",
+   "capture_w": 480,
+   "capture_h": 721
   },
   {
    "id": "naver-2049073246-3",
@@ -335,7 +345,9 @@
    "has_media": true,
    "review_id": "6b0bcc7ad769b14b22aba6bc",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-3.webp"
+   "capture": "captures/naver-2049073246-3.webp",
+   "capture_w": 480,
+   "capture_h": 1032
   },
   {
    "id": "naver-1448715024-3",
@@ -363,7 +375,9 @@
    "has_media": true,
    "review_id": "6b0b99875fd84add0c85a95a",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-3.webp"
+   "capture": "captures/naver-1448715024-3.webp",
+   "capture_w": 480,
+   "capture_h": 767
   },
   {
    "id": "sssd-pc-1",
@@ -385,7 +399,9 @@
    "has_media": false,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-pc-1.webp"
+   "capture": "captures/sssd-pc-1.webp",
+   "capture_w": 480,
+   "capture_h": 1588
   },
   {
    "id": "naver-2049073246-4",
@@ -407,7 +423,9 @@
    "has_media": false,
    "review_id": "6b080c9a898ea1205e4811ec",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-4.webp"
+   "capture": "captures/naver-2049073246-4.webp",
+   "capture_w": 480,
+   "capture_h": 628
   },
   {
    "id": "naver-2049073246-5",
@@ -429,7 +447,9 @@
    "has_media": true,
    "review_id": "6b07cb48c63d85efea48a632",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-5.webp"
+   "capture": "captures/naver-2049073246-5.webp",
+   "capture_w": 480,
+   "capture_h": 2210
   },
   {
    "id": "sssd-pc-2",
@@ -451,7 +471,9 @@
    "has_media": true,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-pc-2.webp"
+   "capture": "captures/sssd-pc-2.webp",
+   "capture_w": 480,
+   "capture_h": 610
   },
   {
    "id": "naver-2049073246-6",
@@ -473,7 +495,9 @@
    "has_media": true,
    "review_id": "6b028a15287c42f61319514b",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-6.webp"
+   "capture": "captures/naver-2049073246-6.webp",
+   "capture_w": 480,
+   "capture_h": 943
   },
   {
    "id": "naver-1448715024-4",
@@ -501,7 +525,9 @@
    "has_media": true,
    "review_id": "6b02a46ede1f2b702e38216c",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-4.webp"
+   "capture": "captures/naver-1448715024-4.webp",
+   "capture_w": 480,
+   "capture_h": 835
   },
   {
    "id": "naver-2049073246-7",
@@ -523,7 +549,9 @@
    "has_media": false,
    "review_id": "6b015cb01f9e807dcb9906f4",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-7.webp"
+   "capture": "captures/naver-2049073246-7.webp",
+   "capture_w": 480,
+   "capture_h": 621
   },
   {
    "id": "ably-1",
@@ -550,7 +578,9 @@
    "item": "[경기/분당/야탑] 미술 색채 전문가의 퍼스널컬러 진단 (2명/클래스/이용)",
    "has_media": true,
    "place_id": null,
-   "capture": "captures/ably-halmay.webp"
+   "capture": "captures/ably-halmay.webp",
+   "capture_w": 480,
+   "capture_h": 723
   },
   {
    "id": "naver-2088073410-2",
@@ -578,7 +608,9 @@
    "has_media": true,
    "review_id": "6afac34f0d332702e836542b",
    "place_id": "2088073410",
-   "capture": "captures/naver-2088073410-2.webp"
+   "capture": "captures/naver-2088073410-2.webp",
+   "capture_w": 480,
+   "capture_h": 904
   },
   {
    "id": "naver-2049073246-8",
@@ -600,7 +632,9 @@
    "has_media": true,
    "review_id": "6afa7b10ee37d97a15294571",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-8.webp"
+   "capture": "captures/naver-2049073246-8.webp",
+   "capture_w": 480,
+   "capture_h": 850
   },
   {
    "id": "naver-1448715024-5",
@@ -628,7 +662,9 @@
    "has_media": true,
    "review_id": "6af95eab7db4afd93ffd5625",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-5.webp"
+   "capture": "captures/naver-1448715024-5.webp",
+   "capture_w": 480,
+   "capture_h": 813
   },
   {
    "id": "sssd-1",
@@ -650,7 +686,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-1.webp"
+   "capture": "captures/sssd-1.webp",
+   "capture_w": 480,
+   "capture_h": 692
   },
   {
    "id": "naver-2049073246-9",
@@ -672,7 +710,9 @@
    "has_media": true,
    "review_id": "6af58faf77a6c24570c05a29",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-9.webp"
+   "capture": "captures/naver-2049073246-9.webp",
+   "capture_w": 480,
+   "capture_h": 917
   },
   {
    "id": "naver-2049073246-10",
@@ -694,7 +734,9 @@
    "has_media": true,
    "review_id": "6af0505435f7efbdcc35c793",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-10.webp"
+   "capture": "captures/naver-2049073246-10.webp",
+   "capture_w": 480,
+   "capture_h": 1177
   },
   {
    "id": "naver-1448715024-6",
@@ -722,7 +764,9 @@
    "has_media": true,
    "review_id": "6af034c143e64604067c6b47",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-6.webp"
+   "capture": "captures/naver-1448715024-6.webp",
+   "capture_w": 480,
+   "capture_h": 857
   },
   {
    "id": "sssd-2",
@@ -744,7 +788,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-2.webp"
+   "capture": "captures/sssd-2.webp",
+   "capture_w": 480,
+   "capture_h": 610
   },
   {
    "id": "naver-2088073410-3",
@@ -772,7 +818,9 @@
    "has_media": true,
    "review_id": "6ae58954a455e79900baf239",
    "place_id": "2088073410",
-   "capture": "captures/naver-2088073410-3.webp"
+   "capture": "captures/naver-2088073410-3.webp",
+   "capture_w": 480,
+   "capture_h": 940
   },
   {
    "id": "sssd-3",
@@ -794,7 +842,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-3.webp"
+   "capture": "captures/sssd-3.webp",
+   "capture_w": 480,
+   "capture_h": 549
   },
   {
    "id": "naver-1448715024-7",
@@ -820,7 +870,9 @@
    "has_media": true,
    "review_id": "6aeb19ad555e06539a70741c",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-7.webp"
+   "capture": "captures/naver-1448715024-7.webp",
+   "capture_w": 480,
+   "capture_h": 877
   },
   {
    "id": "naver-1448715024-8",
@@ -848,7 +900,9 @@
    "has_media": true,
    "review_id": "6addecdef95d76badfc667f3",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-8.webp"
+   "capture": "captures/naver-1448715024-8.webp",
+   "capture_w": 480,
+   "capture_h": 877
   },
   {
    "id": "naver-2049073246-11",
@@ -870,7 +924,9 @@
    "has_media": true,
    "review_id": "6adc6c46a8a00e8763750cd0",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-11.webp"
+   "capture": "captures/naver-2049073246-11.webp",
+   "capture_w": 480,
+   "capture_h": 1165
   },
   {
    "id": "naver-1448715024-9",
@@ -894,7 +950,9 @@
    "has_media": true,
    "review_id": "6adaf2d9393a435861ca9e82",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-9.webp"
+   "capture": "captures/naver-1448715024-9.webp",
+   "capture_w": 480,
+   "capture_h": 923
   },
   {
    "id": "sssd-pc-3",
@@ -916,7 +974,9 @@
    "has_media": true,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-pc-3.webp"
+   "capture": "captures/sssd-pc-3.webp",
+   "capture_w": 480,
+   "capture_h": 757
   },
   {
    "id": "naver-1448715024-10",
@@ -944,7 +1004,9 @@
    "has_media": true,
    "review_id": "6ad4486c6a1932230d8c9acb",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-10.webp"
+   "capture": "captures/naver-1448715024-10.webp",
+   "capture_w": 480,
+   "capture_h": 877
   },
   {
    "id": "naver-1448715024-11",
@@ -972,7 +1034,9 @@
    "has_media": true,
    "review_id": "6ad1a20ca0345b0cf044c6bd",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-11.webp"
+   "capture": "captures/naver-1448715024-11.webp",
+   "capture_w": 480,
+   "capture_h": 981
   },
   {
    "id": "naver-2049073246-12",
@@ -994,7 +1058,9 @@
    "has_media": true,
    "review_id": "6acb2cc0714457a9b41bff60",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-12.webp"
+   "capture": "captures/naver-2049073246-12.webp",
+   "capture_w": 480,
+   "capture_h": 943
   },
   {
    "id": "naver-1448715024-12",
@@ -1022,7 +1088,9 @@
    "has_media": true,
    "review_id": "6acaf3886f626a9d2eeb012e",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-12.webp"
+   "capture": "captures/naver-1448715024-12.webp",
+   "capture_w": 480,
+   "capture_h": 877
   },
   {
    "id": "naver-2049073246-13",
@@ -1044,7 +1112,9 @@
    "has_media": true,
    "review_id": "6ac7471d80c2cbcfbc8ab1a7",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-13.webp"
+   "capture": "captures/naver-2049073246-13.webp",
+   "capture_w": 480,
+   "capture_h": 967
   },
   {
    "id": "naver-2049073246-14",
@@ -1066,7 +1136,9 @@
    "has_media": true,
    "review_id": "6ac4c0223a24162bea8d02d5",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-14.webp"
+   "capture": "captures/naver-2049073246-14.webp",
+   "capture_w": 480,
+   "capture_h": 943
   },
   {
    "id": "naver-2049073246-15",
@@ -1088,7 +1160,9 @@
    "has_media": true,
    "review_id": "6ac34f8234c9b5b6de5ebb29",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-15.webp"
+   "capture": "captures/naver-2049073246-15.webp",
+   "capture_w": 480,
+   "capture_h": 873
   },
   {
    "id": "naver-2049073246-16",
@@ -1110,7 +1184,9 @@
    "has_media": true,
    "review_id": "6ac2604fa89a7ea0ec4390e9",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-16.webp"
+   "capture": "captures/naver-2049073246-16.webp",
+   "capture_w": 480,
+   "capture_h": 965
   },
   {
    "id": "sssd-4",
@@ -1132,7 +1208,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-4.webp"
+   "capture": "captures/sssd-4.webp",
+   "capture_w": 480,
+   "capture_h": 549
   },
   {
    "id": "naver-1448715024-13",
@@ -1160,7 +1238,9 @@
    "has_media": true,
    "review_id": "6ac1bd0379980434b52126aa",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-13.webp"
+   "capture": "captures/naver-1448715024-13.webp",
+   "capture_w": 480,
+   "capture_h": 891
   },
   {
    "id": "naver-2049073246-17",
@@ -1182,7 +1262,9 @@
    "has_media": true,
    "review_id": "6ab9def4dd7650230195f137",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-17.webp"
+   "capture": "captures/naver-2049073246-17.webp",
+   "capture_w": 480,
+   "capture_h": 845
   },
   {
    "id": "naver-2049073246-18",
@@ -1204,7 +1286,9 @@
    "has_media": true,
    "review_id": "6aba8df9b76f5ea4707d01b3",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-18.webp"
+   "capture": "captures/naver-2049073246-18.webp",
+   "capture_w": 480,
+   "capture_h": 1235
   },
   {
    "id": "naver-2049073246-19",
@@ -1226,7 +1310,9 @@
    "has_media": true,
    "review_id": "6ab9074642b90809d35584f4",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-19.webp"
+   "capture": "captures/naver-2049073246-19.webp",
+   "capture_w": 480,
+   "capture_h": 947
   },
   {
    "id": "naver-1448715024-14",
@@ -1254,7 +1340,9 @@
    "has_media": true,
    "review_id": "6ab76066724cd29b8a8b9cca",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-14.webp"
+   "capture": "captures/naver-1448715024-14.webp",
+   "capture_w": 480,
+   "capture_h": 869
   },
   {
    "id": "naver-2023820168-1",
@@ -1276,7 +1364,9 @@
    "has_media": true,
    "review_id": "6ab5d58a19ce430dacf83393",
    "place_id": "2023820168",
-   "capture": "captures/naver-2023820168-1.webp"
+   "capture": "captures/naver-2023820168-1.webp",
+   "capture_w": 480,
+   "capture_h": 836
   },
   {
    "id": "naver-2088073410-4",
@@ -1304,7 +1394,9 @@
    "has_media": true,
    "review_id": "6aafadeed3e7715127b4a6f5",
    "place_id": "2088073410",
-   "capture": "captures/naver-2088073410-4.webp"
+   "capture": "captures/naver-2088073410-4.webp",
+   "capture_w": 480,
+   "capture_h": 948
   },
   {
    "id": "naver-2088073410-5",
@@ -1332,7 +1424,9 @@
    "has_media": true,
    "review_id": "6aae578ea698e2d5e2b3c47d",
    "place_id": "2088073410",
-   "capture": "captures/naver-2088073410-5.webp"
+   "capture": "captures/naver-2088073410-5.webp",
+   "capture_w": 480,
+   "capture_h": 1061
   },
   {
    "id": "naver-2049073246-20",
@@ -1354,7 +1448,9 @@
    "has_media": true,
    "review_id": "6aabac70ba15ee23b54217ba",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-20.webp"
+   "capture": "captures/naver-2049073246-20.webp",
+   "capture_w": 480,
+   "capture_h": 967
   },
   {
    "id": "naver-2049073246-21",
@@ -1376,7 +1472,9 @@
    "has_media": true,
    "review_id": "6aab7a9e6abafda0f7bd78e6",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-21.webp"
+   "capture": "captures/naver-2049073246-21.webp",
+   "capture_w": 480,
+   "capture_h": 781
   },
   {
    "id": "naver-2049073246-22",
@@ -1398,7 +1496,9 @@
    "has_media": true,
    "review_id": "6aa939956e46c8e25769b23c",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-22.webp"
+   "capture": "captures/naver-2049073246-22.webp",
+   "capture_w": 480,
+   "capture_h": 897
   },
   {
    "id": "naver-2088073410-6",
@@ -1426,7 +1526,9 @@
    "has_media": true,
    "review_id": "6aa693ec32663f7d439c4c9c",
    "place_id": "2088073410",
-   "capture": "captures/naver-2088073410-6.webp"
+   "capture": "captures/naver-2088073410-6.webp",
+   "capture_w": 480,
+   "capture_h": 880
   },
   {
    "id": "naver-2049073246-23",
@@ -1448,7 +1550,9 @@
    "has_media": true,
    "review_id": "6aa76a99fec62a0c6e0ce6d1",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-23.webp"
+   "capture": "captures/naver-2049073246-23.webp",
+   "capture_w": 480,
+   "capture_h": 1085
   },
   {
    "id": "naver-2049073246-24",
@@ -1470,7 +1574,9 @@
    "has_media": true,
    "review_id": "6aa7499d43b311d17e9cce92",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-24.webp"
+   "capture": "captures/naver-2049073246-24.webp",
+   "capture_w": 480,
+   "capture_h": 1157
   },
   {
    "id": "naver-1448715024-15",
@@ -1497,7 +1603,9 @@
    "has_media": true,
    "review_id": "6aa4e6aa1f41d570352eb5e7",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-15.webp"
+   "capture": "captures/naver-1448715024-15.webp",
+   "capture_w": 480,
+   "capture_h": 891
   },
   {
    "id": "naver-2049073246-25",
@@ -1519,7 +1627,9 @@
    "has_media": true,
    "review_id": "6a9e258da09d5dc505afa945",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-25.webp"
+   "capture": "captures/naver-2049073246-25.webp",
+   "capture_w": 480,
+   "capture_h": 987
   },
   {
    "id": "naver-2088073410-7",
@@ -1546,7 +1656,9 @@
    "has_media": true,
    "review_id": "6a9d439994b8c6fbc3d14156",
    "place_id": "2088073410",
-   "capture": "captures/naver-2088073410-7.webp"
+   "capture": "captures/naver-2088073410-7.webp",
+   "capture_w": 480,
+   "capture_h": 968
   },
   {
    "id": "naver-1448715024-16",
@@ -1572,7 +1684,9 @@
    "has_media": true,
    "review_id": "6a9baa26e4a88433245af7a1",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-16.webp"
+   "capture": "captures/naver-1448715024-16.webp",
+   "capture_w": 480,
+   "capture_h": 839
   },
   {
    "id": "naver-2088073410-8",
@@ -1600,7 +1714,9 @@
    "has_media": true,
    "review_id": "6a96a6dc810390fc0e9e6028",
    "place_id": "2088073410",
-   "capture": "captures/naver-2088073410-8.webp"
+   "capture": "captures/naver-2088073410-8.webp",
+   "capture_w": 480,
+   "capture_h": 1000
   },
   {
    "id": "naver-2049073246-26",
@@ -1622,7 +1738,9 @@
    "has_media": true,
    "review_id": "6a963b5a1c8a8a48428f7aa3",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-26.webp"
+   "capture": "captures/naver-2049073246-26.webp",
+   "capture_w": 480,
+   "capture_h": 943
   },
   {
    "id": "naver-2088073410-9",
@@ -1650,7 +1768,9 @@
    "has_media": false,
    "review_id": "6a90042cb3b5de038b61b54c",
    "place_id": "2088073410",
-   "capture": "captures/naver-2088073410-9.webp"
+   "capture": "captures/naver-2088073410-9.webp",
+   "capture_w": 480,
+   "capture_h": 617
   },
   {
    "id": "naver-2088073410-10",
@@ -1678,7 +1798,9 @@
    "has_media": false,
    "review_id": "6a90017ef9a7e71035c44af8",
    "place_id": "2088073410",
-   "capture": "captures/naver-2088073410-10.webp"
+   "capture": "captures/naver-2088073410-10.webp",
+   "capture_w": 480,
+   "capture_h": 663
   },
   {
    "id": "naver-2088073410-11",
@@ -1704,7 +1826,9 @@
    "has_media": true,
    "review_id": "6a8fbb600543b7a747c3fd47",
    "place_id": "2088073410",
-   "capture": "captures/naver-2088073410-11.webp"
+   "capture": "captures/naver-2088073410-11.webp",
+   "capture_w": 480,
+   "capture_h": 964
   },
   {
    "id": "naver-1448715024-17",
@@ -1732,7 +1856,9 @@
    "has_media": true,
    "review_id": "6a8c1c0f000c54ae8abf6210",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-17.webp"
+   "capture": "captures/naver-1448715024-17.webp",
+   "capture_w": 480,
+   "capture_h": 827
   },
   {
    "id": "naver-1448715024-18",
@@ -1760,7 +1886,9 @@
    "has_media": true,
    "review_id": "6a893e8ac3706cb280c13702",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-18.webp"
+   "capture": "captures/naver-1448715024-18.webp",
+   "capture_w": 480,
+   "capture_h": 1045
   },
   {
    "id": "sssd-5",
@@ -1782,7 +1910,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-5.webp"
+   "capture": "captures/sssd-5.webp",
+   "capture_w": 480,
+   "capture_h": 631
   },
   {
    "id": "naver-1448715024-19",
@@ -1810,7 +1940,9 @@
    "has_media": true,
    "review_id": "6a76cfd35bd42275d343405f",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-19.webp"
+   "capture": "captures/naver-1448715024-19.webp",
+   "capture_w": 480,
+   "capture_h": 923
   },
   {
    "id": "naver-2088073410-12",
@@ -1838,7 +1970,9 @@
    "has_media": true,
    "review_id": "6a75cd3bb6208a06e6ecc951",
    "place_id": "2088073410",
-   "capture": "captures/naver-2088073410-12.webp"
+   "capture": "captures/naver-2088073410-12.webp",
+   "capture_w": 480,
+   "capture_h": 910
   },
   {
    "id": "naver-2049073246-27",
@@ -1860,7 +1994,9 @@
    "has_media": true,
    "review_id": "6a74948c366e35fd891ddc70",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-27.webp"
+   "capture": "captures/naver-2049073246-27.webp",
+   "capture_w": 480,
+   "capture_h": 851
   },
   {
    "id": "naver-2049073246-28",
@@ -1882,7 +2018,9 @@
    "has_media": true,
    "review_id": "6a7470651ed926ec685a24cf",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-28.webp"
+   "capture": "captures/naver-2049073246-28.webp",
+   "capture_w": 480,
+   "capture_h": 873
   },
   {
    "id": "naver-2088073410-13",
@@ -1910,7 +2048,9 @@
    "has_media": true,
    "review_id": "6a7188cb2e7648b478528f6b",
    "place_id": "2088073410",
-   "capture": "captures/naver-2088073410-13.webp"
+   "capture": "captures/naver-2088073410-13.webp",
+   "capture_w": 480,
+   "capture_h": 929
   },
   {
    "id": "naver-1448715024-20",
@@ -1938,7 +2078,9 @@
    "has_media": true,
    "review_id": "6a70544b8281b8387a8df988",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-20.webp"
+   "capture": "captures/naver-1448715024-20.webp",
+   "capture_w": 480,
+   "capture_h": 999
   },
   {
    "id": "naver-2088073410-14",
@@ -1966,7 +2108,9 @@
    "has_media": true,
    "review_id": "6a6d96ffd99d8195861b5fbf",
    "place_id": "2088073410",
-   "capture": "captures/naver-2088073410-14.webp"
+   "capture": "captures/naver-2088073410-14.webp",
+   "capture_w": 480,
+   "capture_h": 934
   },
   {
    "id": "naver-2049073246-29",
@@ -1988,7 +2132,9 @@
    "has_media": true,
    "review_id": "6a6d7182c013e9a6d4f69017",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-29.webp"
+   "capture": "captures/naver-2049073246-29.webp",
+   "capture_w": 480,
+   "capture_h": 799
   },
   {
    "id": "naver-1448715024-21",
@@ -2016,7 +2162,9 @@
    "has_media": true,
    "review_id": "6a6c2fd8ede58576c10f361f",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-21.webp"
+   "capture": "captures/naver-1448715024-21.webp",
+   "capture_w": 480,
+   "capture_h": 809
   },
   {
    "id": "naver-2049073246-30",
@@ -2038,7 +2186,9 @@
    "has_media": true,
    "review_id": "6a6592e85af78344f88c5dd8",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-30.webp"
+   "capture": "captures/naver-2049073246-30.webp",
+   "capture_w": 480,
+   "capture_h": 899
   },
   {
    "id": "naver-2088073410-15",
@@ -2065,7 +2215,9 @@
    "has_media": true,
    "review_id": "6a69623825b980995b8aac66",
    "place_id": "2088073410",
-   "capture": "captures/naver-2088073410-15.webp"
+   "capture": "captures/naver-2088073410-15.webp",
+   "capture_w": 480,
+   "capture_h": 880
   },
   {
    "id": "sssd-pc-4",
@@ -2087,7 +2239,9 @@
    "has_media": true,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-pc-4.webp"
+   "capture": "captures/sssd-pc-4.webp",
+   "capture_w": 480,
+   "capture_h": 652
   },
   {
    "id": "naver-2049073246-31",
@@ -2109,7 +2263,9 @@
    "has_media": true,
    "review_id": "6a4f67f100d176775f2ce5e3",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-31.webp"
+   "capture": "captures/naver-2049073246-31.webp",
+   "capture_w": 480,
+   "capture_h": 849
   },
   {
    "id": "naver-2088073410-16",
@@ -2137,7 +2293,9 @@
    "has_media": true,
    "review_id": "6a48d52f1789d51a72717946",
    "place_id": "2088073410",
-   "capture": "captures/naver-2088073410-16.webp"
+   "capture": "captures/naver-2088073410-16.webp",
+   "capture_w": 480,
+   "capture_h": 895
   },
   {
    "id": "naver-2049073246-32",
@@ -2159,7 +2317,9 @@
    "has_media": true,
    "review_id": "6a48a0d29ac63e46e2e6441f",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-32.webp"
+   "capture": "captures/naver-2049073246-32.webp",
+   "capture_w": 480,
+   "capture_h": 825
   },
   {
    "id": "naver-2049073246-33",
@@ -2181,7 +2341,9 @@
    "has_media": true,
    "review_id": "6a46382ba0e72cf95a41231e",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-33.webp"
+   "capture": "captures/naver-2049073246-33.webp",
+   "capture_w": 480,
+   "capture_h": 853
   },
   {
    "id": "naver-2049073246-34",
@@ -2203,7 +2365,9 @@
    "has_media": true,
    "review_id": "6a42353a8bcd35760e5dfdaa",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-34.webp"
+   "capture": "captures/naver-2049073246-34.webp",
+   "capture_w": 480,
+   "capture_h": 865
   },
   {
    "id": "naver-2049073246-35",
@@ -2225,7 +2389,9 @@
    "has_media": true,
    "review_id": "6a4222c1a6fdd1ba9e942c5a",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-35.webp"
+   "capture": "captures/naver-2049073246-35.webp",
+   "capture_w": 480,
+   "capture_h": 939
   },
   {
    "id": "sssd-6",
@@ -2247,7 +2413,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-6.webp"
+   "capture": "captures/sssd-6.webp",
+   "capture_w": 480,
+   "capture_h": 716
   },
   {
    "id": "naver-2088073410-17",
@@ -2275,7 +2443,9 @@
    "has_media": true,
    "review_id": "6a3f6eaf17e7bf9dd2a7ce60",
    "place_id": "2088073410",
-   "capture": "captures/naver-2088073410-17.webp"
+   "capture": "captures/naver-2088073410-17.webp",
+   "capture_w": 480,
+   "capture_h": 803
   },
   {
    "id": "naver-2049073246-36",
@@ -2297,7 +2467,9 @@
    "has_media": true,
    "review_id": "6a335aa52c8d64f8e38eb0c6",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-36.webp"
+   "capture": "captures/naver-2049073246-36.webp",
+   "capture_w": 480,
+   "capture_h": 805
   },
   {
    "id": "sssd-7",
@@ -2319,7 +2491,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-7.webp"
+   "capture": "captures/sssd-7.webp",
+   "capture_w": 480,
+   "capture_h": 592
   },
   {
    "id": "naver-2049073246-37",
@@ -2341,7 +2515,9 @@
    "has_media": true,
    "review_id": "6a23c1f09d45eb5a6b8437ea",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-37.webp"
+   "capture": "captures/naver-2049073246-37.webp",
+   "capture_w": 480,
+   "capture_h": 897
   },
   {
    "id": "naver-2049073246-38",
@@ -2363,7 +2539,9 @@
    "has_media": true,
    "review_id": "6a23af656461d973fbaf3a55",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-38.webp"
+   "capture": "captures/naver-2049073246-38.webp",
+   "capture_w": 480,
+   "capture_h": 873
   },
   {
    "id": "naver-1448715024-22",
@@ -2389,7 +2567,9 @@
    "has_media": true,
    "review_id": "6a2248417a86ad4baf86df99",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-22.webp"
+   "capture": "captures/naver-1448715024-22.webp",
+   "capture_w": 480,
+   "capture_h": 889
   },
   {
    "id": "naver-2023820168-2",
@@ -2411,7 +2591,9 @@
    "has_media": true,
    "review_id": "6a22649d9cd8d61fb6de2ac3",
    "place_id": "2023820168",
-   "capture": "captures/naver-2023820168-2.webp"
+   "capture": "captures/naver-2023820168-2.webp",
+   "capture_w": 480,
+   "capture_h": 921
   },
   {
    "id": "naver-2049073246-39",
@@ -2433,7 +2615,9 @@
    "has_media": true,
    "review_id": "6a2126ea8107f9da5f91f37b",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-39.webp"
+   "capture": "captures/naver-2049073246-39.webp",
+   "capture_w": 480,
+   "capture_h": 987
   },
   {
    "id": "naver-2049073246-40",
@@ -2455,7 +2639,9 @@
    "has_media": true,
    "review_id": "6a20eda318e25c421de19c68",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-40.webp"
+   "capture": "captures/naver-2049073246-40.webp",
+   "capture_w": 480,
+   "capture_h": 1057
   },
   {
    "id": "naver-2049073246-41",
@@ -2477,7 +2663,9 @@
    "has_media": true,
    "review_id": "6a1eb2096048b2b42e4a2700",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-41.webp"
+   "capture": "captures/naver-2049073246-41.webp",
+   "capture_w": 480,
+   "capture_h": 845
   },
   {
    "id": "naver-2049073246-42",
@@ -2499,7 +2687,9 @@
    "has_media": true,
    "review_id": "6a1cf522fe4c34246635ae7f",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-42.webp"
+   "capture": "captures/naver-2049073246-42.webp",
+   "capture_w": 480,
+   "capture_h": 889
   },
   {
    "id": "sssd-pc-5",
@@ -2521,7 +2711,9 @@
    "has_media": true,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-pc-5.webp"
+   "capture": "captures/sssd-pc-5.webp",
+   "capture_w": 480,
+   "capture_h": 653
   },
   {
    "id": "naver-2049073246-43",
@@ -2543,7 +2735,9 @@
    "has_media": true,
    "review_id": "6a1a94d0f7394daa21cb9f15",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-43.webp"
+   "capture": "captures/naver-2049073246-43.webp",
+   "capture_w": 480,
+   "capture_h": 881
   },
   {
    "id": "naver-2088073410-18",
@@ -2571,7 +2765,9 @@
    "has_media": true,
    "review_id": "6a198c575fe636804ab18524",
    "place_id": "2088073410",
-   "capture": "captures/naver-2088073410-18.webp"
+   "capture": "captures/naver-2088073410-18.webp",
+   "capture_w": 480,
+   "capture_h": 893
   },
   {
    "id": "naver-2088073410-19",
@@ -2596,7 +2792,9 @@
    "has_media": true,
    "review_id": "6a1593abdc0b87716f27977d",
    "place_id": "2088073410",
-   "capture": "captures/naver-2088073410-19.webp"
+   "capture": "captures/naver-2088073410-19.webp",
+   "capture_w": 480,
+   "capture_h": 815
   },
   {
    "id": "naver-2049073246-44",
@@ -2618,7 +2816,9 @@
    "has_media": true,
    "review_id": "6a155e76b9a0453873c0f1c5",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-44.webp"
+   "capture": "captures/naver-2049073246-44.webp",
+   "capture_w": 480,
+   "capture_h": 1013
   },
   {
    "id": "naver-2049073246-45",
@@ -2640,7 +2840,9 @@
    "has_media": true,
    "review_id": "6a14239d86ac816be06b115f",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-45.webp"
+   "capture": "captures/naver-2049073246-45.webp",
+   "capture_w": 480,
+   "capture_h": 923
   },
   {
    "id": "naver-2049073246-46",
@@ -2662,7 +2864,9 @@
    "has_media": true,
    "review_id": "6a140ac9e4d6c010bca0f47a",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-46.webp"
+   "capture": "captures/naver-2049073246-46.webp",
+   "capture_w": 480,
+   "capture_h": 899
   },
   {
    "id": "naver-2049073246-47",
@@ -2684,7 +2888,9 @@
    "has_media": true,
    "review_id": "6a1181efe764328e1ceefc28",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-47.webp"
+   "capture": "captures/naver-2049073246-47.webp",
+   "capture_w": 480,
+   "capture_h": 943
   },
   {
    "id": "naver-2049073246-48",
@@ -2706,7 +2912,9 @@
    "has_media": true,
    "review_id": "6a0b0037e1e9e1bff7c37531",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-48.webp"
+   "capture": "captures/naver-2049073246-48.webp",
+   "capture_w": 480,
+   "capture_h": 919
   },
   {
    "id": "naver-2049073246-49",
@@ -2728,7 +2936,9 @@
    "has_media": true,
    "review_id": "6a0ae7d55df1b442e22b4b53",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-49.webp"
+   "capture": "captures/naver-2049073246-49.webp",
+   "capture_w": 480,
+   "capture_h": 851
   },
   {
    "id": "naver-2049073246-50",
@@ -2750,7 +2960,9 @@
    "has_media": true,
    "review_id": "6a09ba689d73443ced6d104d",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-50.webp"
+   "capture": "captures/naver-2049073246-50.webp",
+   "capture_w": 480,
+   "capture_h": 897
   },
   {
    "id": "naver-2023820168-3",
@@ -2772,7 +2984,9 @@
    "has_media": true,
    "review_id": "6a0433dab3e0b2a1dd36c478",
    "place_id": "2023820168",
-   "capture": "captures/naver-2023820168-3.webp"
+   "capture": "captures/naver-2023820168-3.webp",
+   "capture_w": 480,
+   "capture_h": 827
   },
   {
    "id": "naver-2088073410-20",
@@ -2800,7 +3014,9 @@
    "has_media": true,
    "review_id": "69fefef0dabfd652afe87a74",
    "place_id": "2088073410",
-   "capture": "captures/naver-2088073410-20.webp"
+   "capture": "captures/naver-2088073410-20.webp",
+   "capture_w": 480,
+   "capture_h": 953
   },
   {
    "id": "naver-1448715024-23",
@@ -2826,7 +3042,9 @@
    "has_media": true,
    "review_id": "69fed481adecdc68204bf9a2",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-23.webp"
+   "capture": "captures/naver-1448715024-23.webp",
+   "capture_w": 480,
+   "capture_h": 899
   },
   {
    "id": "naver-2049073246-51",
@@ -2848,7 +3066,9 @@
    "has_media": true,
    "review_id": "69fdf20f37ac7380f2284281",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-51.webp"
+   "capture": "captures/naver-2049073246-51.webp",
+   "capture_w": 480,
+   "capture_h": 825
   },
   {
    "id": "naver-2049073246-52",
@@ -2870,7 +3090,9 @@
    "has_media": true,
    "review_id": "69fc05b29865420250f328d5",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-52.webp"
+   "capture": "captures/naver-2049073246-52.webp",
+   "capture_w": 480,
+   "capture_h": 851
   },
   {
    "id": "sssd-pc-6",
@@ -2892,7 +3114,9 @@
    "has_media": true,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-pc-6.webp"
+   "capture": "captures/sssd-pc-6.webp",
+   "capture_w": 480,
+   "capture_h": 691
   },
   {
    "id": "sssd-pc-7",
@@ -2914,7 +3138,9 @@
    "has_media": true,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-pc-7.webp"
+   "capture": "captures/sssd-pc-7.webp",
+   "capture_w": 480,
+   "capture_h": 692
   },
   {
    "id": "sssd-pc-8",
@@ -2936,7 +3162,9 @@
    "has_media": true,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-pc-8.webp"
+   "capture": "captures/sssd-pc-8.webp",
+   "capture_w": 480,
+   "capture_h": 654
   },
   {
    "id": "naver-2088073410-21",
@@ -2964,7 +3192,9 @@
    "has_media": true,
    "review_id": "69f5c49dd6cc5bc7938b4ac3",
    "place_id": "2088073410",
-   "capture": "captures/naver-2088073410-21.webp"
+   "capture": "captures/naver-2088073410-21.webp",
+   "capture_w": 480,
+   "capture_h": 963
   },
   {
    "id": "naver-2049073246-53",
@@ -2986,7 +3216,9 @@
    "has_media": true,
    "review_id": "69f873228efdc83fd1290109",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-53.webp"
+   "capture": "captures/naver-2049073246-53.webp",
+   "capture_w": 480,
+   "capture_h": 1109
   },
   {
    "id": "sssd-pc-9",
@@ -3008,7 +3240,9 @@
    "has_media": true,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-pc-9.webp"
+   "capture": "captures/sssd-pc-9.webp",
+   "capture_w": 480,
+   "capture_h": 633
   },
   {
    "id": "naver-2049073246-54",
@@ -3030,7 +3264,9 @@
    "has_media": true,
    "review_id": "69f348e43a9a5b9e051c65fa",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-54.webp"
+   "capture": "captures/naver-2049073246-54.webp",
+   "capture_w": 480,
+   "capture_h": 1031
   },
   {
    "id": "naver-2049073246-55",
@@ -3052,7 +3288,9 @@
    "has_media": true,
    "review_id": "69f0c1d206b3e9d3baedd5ce",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-55.webp"
+   "capture": "captures/naver-2049073246-55.webp",
+   "capture_w": 480,
+   "capture_h": 875
   },
   {
    "id": "naver-2049073246-56",
@@ -3074,7 +3312,9 @@
    "has_media": true,
    "review_id": "69ec8dc36c751bf0336cfe6a",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-56.webp"
+   "capture": "captures/naver-2049073246-56.webp",
+   "capture_w": 480,
+   "capture_h": 853
   },
   {
    "id": "sssd-8",
@@ -3096,7 +3336,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-8.webp"
+   "capture": "captures/sssd-8.webp",
+   "capture_w": 480,
+   "capture_h": 715
   },
   {
    "id": "naver-2049073246-57",
@@ -3118,7 +3360,9 @@
    "has_media": true,
    "review_id": "69e9935a1ebd5ab24f98bc66",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-57.webp"
+   "capture": "captures/naver-2049073246-57.webp",
+   "capture_w": 480,
+   "capture_h": 873
   },
   {
    "id": "sssd-pc-10",
@@ -3140,7 +3384,9 @@
    "has_media": true,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-pc-10.webp"
+   "capture": "captures/sssd-pc-10.webp",
+   "capture_w": 480,
+   "capture_h": 800
   },
   {
    "id": "naver-2049073246-58",
@@ -3162,7 +3408,9 @@
    "has_media": true,
    "review_id": "69e6f1b5434d6b029820a2a5",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-58.webp"
+   "capture": "captures/naver-2049073246-58.webp",
+   "capture_w": 480,
+   "capture_h": 875
   },
   {
    "id": "sssd-pc-11",
@@ -3184,7 +3432,9 @@
    "has_media": true,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-pc-11.webp"
+   "capture": "captures/sssd-pc-11.webp",
+   "capture_w": 480,
+   "capture_h": 904
   },
   {
    "id": "sssd-pc-12",
@@ -3206,7 +3456,9 @@
    "has_media": true,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-pc-12.webp"
+   "capture": "captures/sssd-pc-12.webp",
+   "capture_w": 480,
+   "capture_h": 591
   },
   {
    "id": "naver-2088073410-22",
@@ -3234,7 +3486,9 @@
    "has_media": true,
    "review_id": "69e60dba1e3fa0601b7cf6eb",
    "place_id": "2088073410",
-   "capture": "captures/naver-2088073410-22.webp"
+   "capture": "captures/naver-2088073410-22.webp",
+   "capture_w": 480,
+   "capture_h": 939
   },
   {
    "id": "naver-2088073410-23",
@@ -3262,7 +3516,9 @@
    "has_media": true,
    "review_id": "69e60d8a47eb7afc6ff71761",
    "place_id": "2088073410",
-   "capture": "captures/naver-2088073410-23.webp"
+   "capture": "captures/naver-2088073410-23.webp",
+   "capture_w": 480,
+   "capture_h": 1023
   },
   {
    "id": "naver-2049073246-59",
@@ -3284,7 +3540,9 @@
    "has_media": true,
    "review_id": "69e4b7d02a707d96f98f654b",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-59.webp"
+   "capture": "captures/naver-2049073246-59.webp",
+   "capture_w": 480,
+   "capture_h": 961
   },
   {
    "id": "sssd-pc-13",
@@ -3306,7 +3564,9 @@
    "has_media": true,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-pc-13.webp"
+   "capture": "captures/sssd-pc-13.webp",
+   "capture_w": 480,
+   "capture_h": 654
   },
   {
    "id": "naver-1448715024-24",
@@ -3334,7 +3594,9 @@
    "has_media": false,
    "review_id": "69e4c8fb50dffac90fd401c0",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-24.webp"
+   "capture": "captures/naver-1448715024-24.webp",
+   "capture_w": 480,
+   "capture_h": 914
   },
   {
    "id": "sssd-pc-14",
@@ -3356,7 +3618,9 @@
    "has_media": true,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-pc-14.webp"
+   "capture": "captures/sssd-pc-14.webp",
+   "capture_w": 480,
+   "capture_h": 675
   },
   {
    "id": "sssd-pc-15",
@@ -3378,7 +3642,9 @@
    "has_media": true,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-pc-15.webp"
+   "capture": "captures/sssd-pc-15.webp",
+   "capture_w": 480,
+   "capture_h": 634
   },
   {
    "id": "sssd-pc-16",
@@ -3400,7 +3666,9 @@
    "has_media": true,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-pc-16.webp"
+   "capture": "captures/sssd-pc-16.webp",
+   "capture_w": 480,
+   "capture_h": 570
   },
   {
    "id": "sssd-pc-17",
@@ -3422,7 +3690,9 @@
    "has_media": true,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-pc-17.webp"
+   "capture": "captures/sssd-pc-17.webp",
+   "capture_w": 480,
+   "capture_h": 673
   },
   {
    "id": "naver-2023820168-4",
@@ -3444,7 +3714,9 @@
    "has_media": true,
    "review_id": "69df09280300862e8328966c",
    "place_id": "2023820168",
-   "capture": "captures/naver-2023820168-4.webp"
+   "capture": "captures/naver-2023820168-4.webp",
+   "capture_w": 480,
+   "capture_h": 989
   },
   {
    "id": "naver-2088073410-24",
@@ -3472,7 +3744,9 @@
    "has_media": true,
    "review_id": "69de1ce7a099a0f66f3a6596",
    "place_id": "2088073410",
-   "capture": "captures/naver-2088073410-24.webp"
+   "capture": "captures/naver-2088073410-24.webp",
+   "capture_w": 480,
+   "capture_h": 999
   },
   {
    "id": "naver-2049073246-60",
@@ -3494,7 +3768,9 @@
    "has_media": true,
    "review_id": "69de4820cf4885f1a81aa1e8",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-60.webp"
+   "capture": "captures/naver-2049073246-60.webp",
+   "capture_w": 480,
+   "capture_h": 1221
   },
   {
    "id": "naver-2049073246-61",
@@ -3516,7 +3792,9 @@
    "has_media": true,
    "review_id": "69ddb0826d8bc65da9a7962e",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-61.webp"
+   "capture": "captures/naver-2049073246-61.webp",
+   "capture_w": 480,
+   "capture_h": 981
   },
   {
    "id": "naver-2023820168-5",
@@ -3538,7 +3816,9 @@
    "has_media": true,
    "review_id": "69dce9cb597fb80e172bcb29",
    "place_id": "2023820168",
-   "capture": "captures/naver-2023820168-5.webp"
+   "capture": "captures/naver-2023820168-5.webp",
+   "capture_w": 480,
+   "capture_h": 869
   },
   {
    "id": "naver-2049073246-62",
@@ -3560,7 +3840,9 @@
    "has_media": true,
    "review_id": "69d7891cd4c1acf52b86ab89",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-62.webp"
+   "capture": "captures/naver-2049073246-62.webp",
+   "capture_w": 480,
+   "capture_h": 971
   },
   {
    "id": "naver-2049073246-63",
@@ -3582,7 +3864,9 @@
    "has_media": true,
    "review_id": "69d4c316b69d7c9d825b7022",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-63.webp"
+   "capture": "captures/naver-2049073246-63.webp",
+   "capture_w": 480,
+   "capture_h": 893
   },
   {
    "id": "naver-2049073246-64",
@@ -3604,7 +3888,9 @@
    "has_media": true,
    "review_id": "69da61a29c48ac2b26d37865",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-64.webp"
+   "capture": "captures/naver-2049073246-64.webp",
+   "capture_w": 480,
+   "capture_h": 1011
   },
   {
    "id": "naver-2049073246-65",
@@ -3626,7 +3912,9 @@
    "has_media": true,
    "review_id": "69d623cdd8a3d74de1f5d25c",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-65.webp"
+   "capture": "captures/naver-2049073246-65.webp",
+   "capture_w": 480,
+   "capture_h": 1103
   },
   {
    "id": "naver-2088073410-25",
@@ -3652,7 +3940,9 @@
    "has_media": true,
    "review_id": "69cfb8a7f6e6a3f06d6e3bbb",
    "place_id": "2088073410",
-   "capture": "captures/naver-2088073410-25.webp"
+   "capture": "captures/naver-2088073410-25.webp",
+   "capture_w": 480,
+   "capture_h": 975
   },
   {
    "id": "naver-2088073410-26",
@@ -3679,7 +3969,9 @@
    "has_media": true,
    "review_id": "69cfa5d1103abc3624465b89",
    "place_id": "2088073410",
-   "capture": "captures/naver-2088073410-26.webp"
+   "capture": "captures/naver-2088073410-26.webp",
+   "capture_w": 480,
+   "capture_h": 927
   },
   {
    "id": "naver-2088073410-27",
@@ -3707,7 +3999,9 @@
    "has_media": true,
    "review_id": "69ce669ef4e766d39c10cebb",
    "place_id": "2088073410",
-   "capture": "captures/naver-2088073410-27.webp"
+   "capture": "captures/naver-2088073410-27.webp",
+   "capture_w": 480,
+   "capture_h": 1061
   },
   {
    "id": "naver-2088073410-28",
@@ -3733,7 +4027,9 @@
    "has_media": true,
    "review_id": "69ce645da3370ca7c9a7a9ca",
    "place_id": "2088073410",
-   "capture": "captures/naver-2088073410-28.webp"
+   "capture": "captures/naver-2088073410-28.webp",
+   "capture_w": 480,
+   "capture_h": 1033
   },
   {
    "id": "naver-1448715024-25",
@@ -3760,7 +4056,9 @@
    "has_media": true,
    "review_id": "69ce0084ae65a61957d083d4",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-25.webp"
+   "capture": "captures/naver-1448715024-25.webp",
+   "capture_w": 480,
+   "capture_h": 947
   },
   {
    "id": "naver-2049073246-66",
@@ -3782,7 +4080,9 @@
    "has_media": true,
    "review_id": "69ce2a1acaa22df0f97fb9f7",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-66.webp"
+   "capture": "captures/naver-2049073246-66.webp",
+   "capture_w": 480,
+   "capture_h": 945
   },
   {
    "id": "naver-2049073246-67",
@@ -3804,7 +4104,9 @@
    "has_media": true,
    "review_id": "69c90afd4e865991b9e8184d",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-67.webp"
+   "capture": "captures/naver-2049073246-67.webp",
+   "capture_w": 480,
+   "capture_h": 937
   },
   {
    "id": "naver-2088073410-29",
@@ -3831,7 +4133,9 @@
    "has_media": false,
    "review_id": "69c7a16ddd464dd3b8393b78",
    "place_id": "2088073410",
-   "capture": "captures/naver-2088073410-29.webp"
+   "capture": "captures/naver-2088073410-29.webp",
+   "capture_w": 480,
+   "capture_h": 758
   },
   {
    "id": "naver-2049073246-68",
@@ -3853,7 +4157,9 @@
    "has_media": true,
    "review_id": "69c73bf5f20a699d327a0c78",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-68.webp"
+   "capture": "captures/naver-2049073246-68.webp",
+   "capture_w": 480,
+   "capture_h": 1265
   },
   {
    "id": "naver-1448715024-26",
@@ -3881,7 +4187,9 @@
    "has_media": true,
    "review_id": "69c507614a991ab068d78082",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-26.webp"
+   "capture": "captures/naver-1448715024-26.webp",
+   "capture_w": 480,
+   "capture_h": 937
   },
   {
    "id": "naver-2049073246-69",
@@ -3903,7 +4211,9 @@
    "has_media": false,
    "review_id": "69c543a4e2fd3b39bc5c9aa1",
    "place_id": "2049073246",
-   "capture": "captures/naver-2049073246-69.webp"
+   "capture": "captures/naver-2049073246-69.webp",
+   "capture_w": 480,
+   "capture_h": 534
   },
   {
    "id": "naver-1448715024-27",
@@ -3931,7 +4241,9 @@
    "has_media": true,
    "review_id": "69c2372b4666d7680d51c7cf",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-27.webp"
+   "capture": "captures/naver-1448715024-27.webp",
+   "capture_w": 480,
+   "capture_h": 917
   },
   {
    "id": "naver-2088073410-30",
@@ -3959,7 +4271,9 @@
    "has_media": true,
    "review_id": "69bd471e841a7f8ba6c9df18",
    "place_id": "2088073410",
-   "capture": "captures/naver-2088073410-30.webp"
+   "capture": "captures/naver-2088073410-30.webp",
+   "capture_w": 480,
+   "capture_h": 961
   },
   {
    "id": "naver-1448715024-28",
@@ -3985,7 +4299,9 @@
    "has_media": false,
    "review_id": "69bcd9bccd1a414f79088ec8",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-28.webp"
+   "capture": "captures/naver-1448715024-28.webp",
+   "capture_w": 480,
+   "capture_h": 746
   },
   {
    "id": "naver-2088073410-31",
@@ -4013,7 +4329,9 @@
    "has_media": true,
    "review_id": "69bbf5e7fef1b3df89a034b5",
    "place_id": "2088073410",
-   "capture": "captures/naver-2088073410-31.webp"
+   "capture": "captures/naver-2088073410-31.webp",
+   "capture_w": 480,
+   "capture_h": 947
   },
   {
    "id": "naver-2088073410-32",
@@ -4041,7 +4359,9 @@
    "has_media": true,
    "review_id": "69bbf4fdbf9516c03641d49d",
    "place_id": "2088073410",
-   "capture": "captures/naver-2088073410-32.webp"
+   "capture": "captures/naver-2088073410-32.webp",
+   "capture_w": 480,
+   "capture_h": 973
   },
   {
    "id": "naver-2088073410-33",
@@ -4069,7 +4389,9 @@
    "has_media": true,
    "review_id": "69bb99a9f29c2452fc9b07c0",
    "place_id": "2088073410",
-   "capture": "captures/naver-2088073410-33.webp"
+   "capture": "captures/naver-2088073410-33.webp",
+   "capture_w": 480,
+   "capture_h": 977
   },
   {
    "id": "naver-2088073410-34",
@@ -4097,7 +4419,9 @@
    "has_media": true,
    "review_id": "69b527af093cbfe6492e5b42",
    "place_id": "2088073410",
-   "capture": "captures/naver-2088073410-34.webp"
+   "capture": "captures/naver-2088073410-34.webp",
+   "capture_w": 480,
+   "capture_h": 997
   },
   {
    "id": "naver-2088073410-35",
@@ -4125,7 +4449,9 @@
    "has_media": true,
    "review_id": "69b50d79e4eda63e4bdf25fa",
    "place_id": "2088073410",
-   "capture": "captures/naver-2088073410-35.webp"
+   "capture": "captures/naver-2088073410-35.webp",
+   "capture_w": 480,
+   "capture_h": 927
   },
   {
    "id": "naver-2088073410-36",
@@ -4153,7 +4479,9 @@
    "has_media": true,
    "review_id": "69b4fb67f1fb3dc25fd0bb3d",
    "place_id": "2088073410",
-   "capture": "captures/naver-2088073410-36.webp"
+   "capture": "captures/naver-2088073410-36.webp",
+   "capture_w": 480,
+   "capture_h": 927
   },
   {
    "id": "naver-2088073410-37",
@@ -4181,7 +4509,9 @@
    "has_media": true,
    "review_id": "69b4f966649e73c050dc0223",
    "place_id": "2088073410",
-   "capture": "captures/naver-2088073410-37.webp"
+   "capture": "captures/naver-2088073410-37.webp",
+   "capture_w": 480,
+   "capture_h": 1051
   },
   {
    "id": "naver-1448715024-29",
@@ -4208,7 +4538,9 @@
    "has_media": true,
    "review_id": "69a270e38c4581567960b6bf",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-29.webp"
+   "capture": "captures/naver-1448715024-29.webp",
+   "capture_w": 480,
+   "capture_h": 1159
   },
   {
    "id": "naver-2088073410-38",
@@ -4236,7 +4568,9 @@
    "has_media": false,
    "review_id": "69a244ac04ecf2a20342b3b4",
    "place_id": "2088073410",
-   "capture": "captures/naver-2088073410-38.webp"
+   "capture": "captures/naver-2088073410-38.webp",
+   "capture_w": 480,
+   "capture_h": 800
   },
   {
    "id": "naver-2088073410-39",
@@ -4264,7 +4598,9 @@
    "has_media": true,
    "review_id": "699ad2ef387971346139022e",
    "place_id": "2088073410",
-   "capture": "captures/naver-2088073410-39.webp"
+   "capture": "captures/naver-2088073410-39.webp",
+   "capture_w": 480,
+   "capture_h": 997
   },
   {
    "id": "naver-2088073410-40",
@@ -4291,7 +4627,9 @@
    "has_media": true,
    "review_id": "69996e3c60d6747f267327e2",
    "place_id": "2088073410",
-   "capture": "captures/naver-2088073410-40.webp"
+   "capture": "captures/naver-2088073410-40.webp",
+   "capture_w": 480,
+   "capture_h": 925
   },
   {
    "id": "naver-2088073410-41",
@@ -4319,7 +4657,9 @@
    "has_media": true,
    "review_id": "699a1f03220aa22656d69ff9",
    "place_id": "2088073410",
-   "capture": "captures/naver-2088073410-41.webp"
+   "capture": "captures/naver-2088073410-41.webp",
+   "capture_w": 480,
+   "capture_h": 1283
   },
   {
    "id": "naver-2088073410-42",
@@ -4347,7 +4687,9 @@
    "has_media": true,
    "review_id": "6998495cdb5f7c76343cb827",
    "place_id": "2088073410",
-   "capture": "captures/naver-2088073410-42.webp"
+   "capture": "captures/naver-2088073410-42.webp",
+   "capture_w": 480,
+   "capture_h": 1071
   },
   {
    "id": "naver-2088073410-43",
@@ -4375,7 +4717,9 @@
    "has_media": true,
    "review_id": "699848c6e09bf8e4ee671739",
    "place_id": "2088073410",
-   "capture": "captures/naver-2088073410-43.webp"
+   "capture": "captures/naver-2088073410-43.webp",
+   "capture_w": 480,
+   "capture_h": 935
   },
   {
    "id": "naver-2088073410-44",
@@ -4403,7 +4747,9 @@
    "has_media": true,
    "review_id": "69945da9740a3a407850acc5",
    "place_id": "2088073410",
-   "capture": "captures/naver-2088073410-44.webp"
+   "capture": "captures/naver-2088073410-44.webp",
+   "capture_w": 480,
+   "capture_h": 961
   },
   {
    "id": "naver-2088073410-45",
@@ -4431,7 +4777,9 @@
    "has_media": true,
    "review_id": "699029a8980ee13c63611cf0",
    "place_id": "2088073410",
-   "capture": "captures/naver-2088073410-45.webp"
+   "capture": "captures/naver-2088073410-45.webp",
+   "capture_w": 480,
+   "capture_h": 993
   },
   {
    "id": "naver-2088073410-46",
@@ -4459,7 +4807,9 @@
    "has_media": true,
    "review_id": "69902686f2d993b845348d4b",
    "place_id": "2088073410",
-   "capture": "captures/naver-2088073410-46.webp"
+   "capture": "captures/naver-2088073410-46.webp",
+   "capture_w": 480,
+   "capture_h": 1165
   },
   {
    "id": "naver-2088073410-47",
@@ -4487,7 +4837,9 @@
    "has_media": true,
    "review_id": "699011a68d61a0ec0064a973",
    "place_id": "2088073410",
-   "capture": "captures/naver-2088073410-47.webp"
+   "capture": "captures/naver-2088073410-47.webp",
+   "capture_w": 480,
+   "capture_h": 887
   },
   {
    "id": "naver-2088073410-48",
@@ -4515,7 +4867,9 @@
    "has_media": true,
    "review_id": "698f04a59a176cd02b7b5469",
    "place_id": "2088073410",
-   "capture": "captures/naver-2088073410-48.webp"
+   "capture": "captures/naver-2088073410-48.webp",
+   "capture_w": 480,
+   "capture_h": 903
   },
   {
    "id": "naver-2023820168-6",
@@ -4537,7 +4891,9 @@
    "has_media": true,
    "review_id": "6986f243abf6ba71cb0fa5a5",
    "place_id": "2023820168",
-   "capture": "captures/naver-2023820168-6.webp"
+   "capture": "captures/naver-2023820168-6.webp",
+   "capture_w": 480,
+   "capture_h": 899
   },
   {
    "id": "naver-1448715024-30",
@@ -4565,7 +4921,9 @@
    "has_media": true,
    "review_id": "696f79eb67e1128e2ef82866",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-30.webp"
+   "capture": "captures/naver-1448715024-30.webp",
+   "capture_w": 480,
+   "capture_h": 871
   },
   {
    "id": "naver-1448715024-31",
@@ -4593,7 +4951,9 @@
    "has_media": true,
    "review_id": "696736415b4ebee9d73b7f80",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-31.webp"
+   "capture": "captures/naver-1448715024-31.webp",
+   "capture_w": 480,
+   "capture_h": 905
   },
   {
    "id": "naver-1448715024-32",
@@ -4621,7 +4981,9 @@
    "has_media": true,
    "review_id": "6961f16d4f9b7503fef267ae",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-32.webp"
+   "capture": "captures/naver-1448715024-32.webp",
+   "capture_w": 480,
+   "capture_h": 955
   },
   {
    "id": "sssd-9",
@@ -4643,7 +5005,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-9.webp"
+   "capture": "captures/sssd-9.webp",
+   "capture_w": 480,
+   "capture_h": 593
   },
   {
    "id": "sssd-pc-18",
@@ -4665,7 +5029,9 @@
    "has_media": true,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-pc-18.webp"
+   "capture": "captures/sssd-pc-18.webp",
+   "capture_w": 480,
+   "capture_h": 651
   },
   {
    "id": "naver-1448715024-33",
@@ -4693,7 +5059,9 @@
    "has_media": true,
    "review_id": "696b2c839471659f9c4741f2",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-33.webp"
+   "capture": "captures/naver-1448715024-33.webp",
+   "capture_w": 480,
+   "capture_h": 965
   },
   {
    "id": "naver-1448715024-34",
@@ -4721,7 +5089,9 @@
    "has_media": true,
    "review_id": "692ff26e36da6d8a59bee277",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-34.webp"
+   "capture": "captures/naver-1448715024-34.webp",
+   "capture_w": 480,
+   "capture_h": 861
   },
   {
    "id": "naver-1448715024-35",
@@ -4749,7 +5119,9 @@
    "has_media": true,
    "review_id": "692a8a7f5afd1e8fbcddc296",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-35.webp"
+   "capture": "captures/naver-1448715024-35.webp",
+   "capture_w": 480,
+   "capture_h": 783
   },
   {
    "id": "naver-2023820168-7",
@@ -4771,7 +5143,9 @@
    "has_media": true,
    "review_id": "692ad302199c58a4e87757f6",
    "place_id": "2023820168",
-   "capture": "captures/naver-2023820168-7.webp"
+   "capture": "captures/naver-2023820168-7.webp",
+   "capture_w": 480,
+   "capture_h": 667
   },
   {
    "id": "sssd-10",
@@ -4793,7 +5167,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-10.webp"
+   "capture": "captures/sssd-10.webp",
+   "capture_w": 480,
+   "capture_h": 551
   },
   {
    "id": "naver-1448715024-36",
@@ -4821,7 +5197,9 @@
    "has_media": true,
    "review_id": "692848c24966568c9017f7ce",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-36.webp"
+   "capture": "captures/naver-1448715024-36.webp",
+   "capture_w": 480,
+   "capture_h": 1029
   },
   {
    "id": "naver-1448715024-37",
@@ -4849,7 +5227,9 @@
    "has_media": true,
    "review_id": "690ee5e788b354b7e2126a4b",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-37.webp"
+   "capture": "captures/naver-1448715024-37.webp",
+   "capture_w": 480,
+   "capture_h": 883
   },
   {
    "id": "naver-1448715024-38",
@@ -4877,7 +5257,9 @@
    "has_media": true,
    "review_id": "68ef803efafc34d8a14da4af",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-38.webp"
+   "capture": "captures/naver-1448715024-38.webp",
+   "capture_w": 480,
+   "capture_h": 883
   },
   {
    "id": "naver-1448715024-39",
@@ -4905,7 +5287,9 @@
    "has_media": true,
    "review_id": "68aeba79add9be703ebfee6a",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-39.webp"
+   "capture": "captures/naver-1448715024-39.webp",
+   "capture_w": 480,
+   "capture_h": 983
   },
   {
    "id": "naver-1448715024-40",
@@ -4933,7 +5317,9 @@
    "has_media": true,
    "review_id": "68a0401da6f6ba8ecadc98df",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-40.webp"
+   "capture": "captures/naver-1448715024-40.webp",
+   "capture_w": 480,
+   "capture_h": 865
   },
   {
    "id": "naver-1448715024-41",
@@ -4958,7 +5344,9 @@
    "has_media": true,
    "review_id": "68821d11359fe86e41f169fe",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-41.webp"
+   "capture": "captures/naver-1448715024-41.webp",
+   "capture_w": 480,
+   "capture_h": 691
   },
   {
    "id": "naver-1448715024-42",
@@ -4986,7 +5374,9 @@
    "has_media": true,
    "review_id": "687227c8dccaf8356c1b5266",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-42.webp"
+   "capture": "captures/naver-1448715024-42.webp",
+   "capture_w": 480,
+   "capture_h": 873
   },
   {
    "id": "naver-1448715024-43",
@@ -5014,7 +5404,9 @@
    "has_media": true,
    "review_id": "6861f22453343bfc937c2cfa",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-43.webp"
+   "capture": "captures/naver-1448715024-43.webp",
+   "capture_w": 480,
+   "capture_h": 817
   },
   {
    "id": "naver-1448715024-44",
@@ -5042,7 +5434,9 @@
    "has_media": true,
    "review_id": "685d24885379556581459377",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-44.webp"
+   "capture": "captures/naver-1448715024-44.webp",
+   "capture_w": 480,
+   "capture_h": 865
   },
   {
    "id": "naver-1448715024-45",
@@ -5070,7 +5464,9 @@
    "has_media": true,
    "review_id": "6854fa14dfc63a90b513efe2",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-45.webp"
+   "capture": "captures/naver-1448715024-45.webp",
+   "capture_w": 480,
+   "capture_h": 863
   },
   {
    "id": "naver-1448715024-46",
@@ -5097,7 +5493,9 @@
    "has_media": true,
    "review_id": "6854f52b11ec2622d480737d",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-46.webp"
+   "capture": "captures/naver-1448715024-46.webp",
+   "capture_w": 480,
+   "capture_h": 851
   },
   {
    "id": "naver-1448715024-47",
@@ -5124,7 +5522,9 @@
    "has_media": true,
    "review_id": "68523344e1c61d94b34fab23",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-47.webp"
+   "capture": "captures/naver-1448715024-47.webp",
+   "capture_w": 480,
+   "capture_h": 991
   },
   {
    "id": "naver-1448715024-48",
@@ -5152,7 +5552,9 @@
    "has_media": true,
    "review_id": "68516b295a6dd226a20e21b6",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-48.webp"
+   "capture": "captures/naver-1448715024-48.webp",
+   "capture_w": 480,
+   "capture_h": 1137
   },
   {
    "id": "naver-1448715024-49",
@@ -5180,7 +5582,9 @@
    "has_media": true,
    "review_id": "684d0d62110780f140033fa5",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-49.webp"
+   "capture": "captures/naver-1448715024-49.webp",
+   "capture_w": 480,
+   "capture_h": 815
   },
   {
    "id": "naver-1448715024-50",
@@ -5208,7 +5612,9 @@
    "has_media": true,
    "review_id": "6854c90164cf9132617474fc",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-50.webp"
+   "capture": "captures/naver-1448715024-50.webp",
+   "capture_w": 480,
+   "capture_h": 977
   },
   {
    "id": "sssd-11",
@@ -5230,7 +5636,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-11.webp"
+   "capture": "captures/sssd-11.webp",
+   "capture_w": 480,
+   "capture_h": 572
   },
   {
    "id": "naver-1448715024-51",
@@ -5258,7 +5666,9 @@
    "has_media": true,
    "review_id": "683169178a51326684e14f0b",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-51.webp"
+   "capture": "captures/naver-1448715024-51.webp",
+   "capture_w": 480,
+   "capture_h": 815
   },
   {
    "id": "naver-1448715024-52",
@@ -5286,7 +5696,9 @@
    "has_media": true,
    "review_id": "68315b43ccfc3bd4bfce8fa6",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-52.webp"
+   "capture": "captures/naver-1448715024-52.webp",
+   "capture_w": 480,
+   "capture_h": 817
   },
   {
    "id": "naver-1448715024-53",
@@ -5311,7 +5723,9 @@
    "has_media": true,
    "review_id": "68315669154af3a8bb80dbf2",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-53.webp"
+   "capture": "captures/naver-1448715024-53.webp",
+   "capture_w": 480,
+   "capture_h": 821
   },
   {
    "id": "naver-1448715024-54",
@@ -5339,7 +5753,9 @@
    "has_media": true,
    "review_id": "68300dd6dd36610eaa6de8dd",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-54.webp"
+   "capture": "captures/naver-1448715024-54.webp",
+   "capture_w": 480,
+   "capture_h": 891
   },
   {
    "id": "sssd-12",
@@ -5361,7 +5777,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-12.webp"
+   "capture": "captures/sssd-12.webp",
+   "capture_w": 480,
+   "capture_h": 551
   },
   {
    "id": "naver-1448715024-55",
@@ -5389,7 +5807,9 @@
    "has_media": true,
    "review_id": "68282642d48b57ebcc5b8d2a",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-55.webp"
+   "capture": "captures/naver-1448715024-55.webp",
+   "capture_w": 480,
+   "capture_h": 841
   },
   {
    "id": "naver-1448715024-56",
@@ -5417,7 +5837,9 @@
    "has_media": true,
    "review_id": "6828204fdf322e646590973c",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-56.webp"
+   "capture": "captures/naver-1448715024-56.webp",
+   "capture_w": 480,
+   "capture_h": 749
   },
   {
    "id": "naver-1448715024-57",
@@ -5444,7 +5866,9 @@
    "has_media": true,
    "review_id": "6825c4193fed0fb2a4d60a70",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-57.webp"
+   "capture": "captures/naver-1448715024-57.webp",
+   "capture_w": 480,
+   "capture_h": 845
   },
   {
    "id": "naver-1448715024-58",
@@ -5472,7 +5896,9 @@
    "has_media": true,
    "review_id": "681b49b2ca4ef3b13c796d50",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-58.webp"
+   "capture": "captures/naver-1448715024-58.webp",
+   "capture_w": 480,
+   "capture_h": 831
   },
   {
    "id": "naver-1448715024-59",
@@ -5500,7 +5926,9 @@
    "has_media": true,
    "review_id": "680c98828cbdf70fcad92f54",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-59.webp"
+   "capture": "captures/naver-1448715024-59.webp",
+   "capture_w": 480,
+   "capture_h": 725
   },
   {
    "id": "naver-1448715024-60",
@@ -5528,7 +5956,9 @@
    "has_media": true,
    "review_id": "680c975240cfbccaa798ceca",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-60.webp"
+   "capture": "captures/naver-1448715024-60.webp",
+   "capture_w": 480,
+   "capture_h": 752
   },
   {
    "id": "sssd-13",
@@ -5550,7 +5980,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-13.webp"
+   "capture": "captures/sssd-13.webp",
+   "capture_w": 480,
+   "capture_h": 550
   },
   {
    "id": "sssd-14",
@@ -5572,7 +6004,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-14.webp"
+   "capture": "captures/sssd-14.webp",
+   "capture_w": 480,
+   "capture_h": 634
   },
   {
    "id": "naver-1448715024-61",
@@ -5600,7 +6034,9 @@
    "has_media": true,
    "review_id": "680b2543639099441731bca7",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-61.webp"
+   "capture": "captures/naver-1448715024-61.webp",
+   "capture_w": 480,
+   "capture_h": 806
   },
   {
    "id": "naver-1448715024-62",
@@ -5628,7 +6064,9 @@
    "has_media": true,
    "review_id": "6803bace377a4a24b76a3801",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-62.webp"
+   "capture": "captures/naver-1448715024-62.webp",
+   "capture_w": 480,
+   "capture_h": 864
   },
   {
    "id": "naver-1448715024-63",
@@ -5654,7 +6092,9 @@
    "has_media": true,
    "review_id": "6803337801bf318f0f93b9cb",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-63.webp"
+   "capture": "captures/naver-1448715024-63.webp",
+   "capture_w": 480,
+   "capture_h": 792
   },
   {
    "id": "naver-1448715024-64",
@@ -5681,7 +6121,9 @@
    "has_media": true,
    "review_id": "68032ccdcd94a8d8b8d17a5f",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-64.webp"
+   "capture": "captures/naver-1448715024-64.webp",
+   "capture_w": 480,
+   "capture_h": 732
   },
   {
    "id": "naver-1448715024-65",
@@ -5709,7 +6151,9 @@
    "has_media": true,
    "review_id": "67f0b5476e9e5f4142fdcfa9",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-65.webp"
+   "capture": "captures/naver-1448715024-65.webp",
+   "capture_w": 480,
+   "capture_h": 798
   },
   {
    "id": "naver-1448715024-66",
@@ -5737,7 +6181,9 @@
    "has_media": true,
    "review_id": "680b81fb41e8df6d1d9cbc78",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-66.webp"
+   "capture": "captures/naver-1448715024-66.webp",
+   "capture_w": 480,
+   "capture_h": 912
   },
   {
    "id": "naver-1448715024-67",
@@ -5765,7 +6211,9 @@
    "has_media": true,
    "review_id": "6773a1fdde74f8886fc8eb5d",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-67.webp"
+   "capture": "captures/naver-1448715024-67.webp",
+   "capture_w": 480,
+   "capture_h": 844
   },
   {
    "id": "naver-1448715024-68",
@@ -5792,7 +6240,9 @@
    "has_media": true,
    "review_id": "67627a3be8c20f0c0debea66",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-68.webp"
+   "capture": "captures/naver-1448715024-68.webp",
+   "capture_w": 480,
+   "capture_h": 864
   },
   {
    "id": "naver-1448715024-69",
@@ -5819,7 +6269,9 @@
    "has_media": true,
    "review_id": "675d0806a3d39b23b2c4ae40",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-69.webp"
+   "capture": "captures/naver-1448715024-69.webp",
+   "capture_w": 480,
+   "capture_h": 1096
   },
   {
    "id": "naver-1448715024-70",
@@ -5847,7 +6299,9 @@
    "has_media": true,
    "review_id": "675ae1623678368100bbc552",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-70.webp"
+   "capture": "captures/naver-1448715024-70.webp",
+   "capture_w": 480,
+   "capture_h": 770
   },
   {
    "id": "naver-1448715024-71",
@@ -5875,7 +6329,9 @@
    "has_media": false,
    "review_id": "6753e0be5c0482042f7b40f0",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-71.webp"
+   "capture": "captures/naver-1448715024-71.webp",
+   "capture_w": 480,
+   "capture_h": 533
   },
   {
    "id": "naver-1448715024-72",
@@ -5903,7 +6359,9 @@
    "has_media": true,
    "review_id": "6746aeb4d177532a3f35d2cb",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-72.webp"
+   "capture": "captures/naver-1448715024-72.webp",
+   "capture_w": 480,
+   "capture_h": 718
   },
   {
    "id": "naver-1448715024-73",
@@ -5931,7 +6389,9 @@
    "has_media": true,
    "review_id": "670772d59ff446313dcebc4a",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-73.webp"
+   "capture": "captures/naver-1448715024-73.webp",
+   "capture_w": 480,
+   "capture_h": 796
   },
   {
    "id": "sssd-15",
@@ -5953,7 +6413,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-15.webp"
+   "capture": "captures/sssd-15.webp",
+   "capture_w": 480,
+   "capture_h": 512
   },
   {
    "id": "sssd-16",
@@ -5975,7 +6437,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-16.webp"
+   "capture": "captures/sssd-16.webp",
+   "capture_w": 480,
+   "capture_h": 533
   },
   {
    "id": "sssd-17",
@@ -5997,7 +6461,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-17.webp"
+   "capture": "captures/sssd-17.webp",
+   "capture_w": 480,
+   "capture_h": 491
   },
   {
    "id": "naver-1448715024-74",
@@ -6023,7 +6489,9 @@
    "has_media": true,
    "review_id": "66e552d10e151707a4cce1a8",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-74.webp"
+   "capture": "captures/naver-1448715024-74.webp",
+   "capture_w": 480,
+   "capture_h": 718
   },
   {
    "id": "naver-1448715024-75",
@@ -6048,7 +6516,9 @@
    "has_media": true,
    "review_id": "66e552938c8d07e64f7657db",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-75.webp"
+   "capture": "captures/naver-1448715024-75.webp",
+   "capture_w": 480,
+   "capture_h": 816
   },
   {
    "id": "sssd-18",
@@ -6070,7 +6540,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-18.webp"
+   "capture": "captures/sssd-18.webp",
+   "capture_w": 480,
+   "capture_h": 449
   },
   {
    "id": "sssd-19",
@@ -6092,7 +6564,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-19.webp"
+   "capture": "captures/sssd-19.webp",
+   "capture_w": 480,
+   "capture_h": 449
   },
   {
    "id": "sssd-20",
@@ -6114,7 +6588,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-20.webp"
+   "capture": "captures/sssd-20.webp",
+   "capture_w": 480,
+   "capture_h": 575
   },
   {
    "id": "naver-1448715024-76",
@@ -6142,7 +6618,9 @@
    "has_media": true,
    "review_id": "66d97e7308184cbcc591429f",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-76.webp"
+   "capture": "captures/naver-1448715024-76.webp",
+   "capture_w": 480,
+   "capture_h": 771
   },
   {
    "id": "naver-1448715024-77",
@@ -6170,7 +6648,9 @@
    "has_media": true,
    "review_id": "66d9445ee3c2d5b5ff8fbfeb",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-77.webp"
+   "capture": "captures/naver-1448715024-77.webp",
+   "capture_w": 480,
+   "capture_h": 795
   },
   {
    "id": "naver-1448715024-78",
@@ -6198,7 +6678,9 @@
    "has_media": true,
    "review_id": "66d93e1466892ec14d48f97e",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-78.webp"
+   "capture": "captures/naver-1448715024-78.webp",
+   "capture_w": 480,
+   "capture_h": 821
   },
   {
    "id": "naver-1448715024-79",
@@ -6226,7 +6708,9 @@
    "has_media": true,
    "review_id": "66d85c76ca3ff06e8e24707b",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-79.webp"
+   "capture": "captures/naver-1448715024-79.webp",
+   "capture_w": 480,
+   "capture_h": 841
   },
   {
    "id": "sssd-21",
@@ -6248,7 +6732,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-21.webp"
+   "capture": "captures/sssd-21.webp",
+   "capture_w": 480,
+   "capture_h": 491
   },
   {
    "id": "naver-1448715024-80",
@@ -6276,7 +6762,9 @@
    "has_media": true,
    "review_id": "66d2e223ba568a6831fbdeba",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-80.webp"
+   "capture": "captures/naver-1448715024-80.webp",
+   "capture_w": 480,
+   "capture_h": 508
   },
   {
    "id": "naver-1448715024-81",
@@ -6304,7 +6792,9 @@
    "has_media": true,
    "review_id": "66c589f11412da182639d30d",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-81.webp"
+   "capture": "captures/naver-1448715024-81.webp",
+   "capture_w": 480,
+   "capture_h": 913
   },
   {
    "id": "naver-1448715024-82",
@@ -6332,7 +6822,9 @@
    "has_media": true,
    "review_id": "66bda1f5f6131c589033f001",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-82.webp"
+   "capture": "captures/naver-1448715024-82.webp",
+   "capture_w": 480,
+   "capture_h": 532
   },
   {
    "id": "naver-1448715024-83",
@@ -6358,7 +6850,9 @@
    "has_media": true,
    "review_id": "66bd961846187c89c2f1c384",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-83.webp"
+   "capture": "captures/naver-1448715024-83.webp",
+   "capture_w": 480,
+   "capture_h": 763
   },
   {
    "id": "naver-1448715024-84",
@@ -6386,7 +6880,9 @@
    "has_media": true,
    "review_id": "66bca7f239ef0328e0fcc17f",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-84.webp"
+   "capture": "captures/naver-1448715024-84.webp",
+   "capture_w": 480,
+   "capture_h": 773
   },
   {
    "id": "naver-1448715024-85",
@@ -6414,7 +6910,9 @@
    "has_media": true,
    "review_id": "66bca679801aa57d4043631a",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-85.webp"
+   "capture": "captures/naver-1448715024-85.webp",
+   "capture_w": 480,
+   "capture_h": 915
   },
   {
    "id": "naver-1448715024-86",
@@ -6440,7 +6938,9 @@
    "has_media": true,
    "review_id": "66bafd23bf994319f394c44a",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-86.webp"
+   "capture": "captures/naver-1448715024-86.webp",
+   "capture_w": 480,
+   "capture_h": 739
   },
   {
    "id": "sssd-22",
@@ -6462,7 +6962,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-22.webp"
+   "capture": "captures/sssd-22.webp",
+   "capture_w": 480,
+   "capture_h": 552
   },
   {
    "id": "naver-1448715024-87",
@@ -6490,7 +6992,9 @@
    "has_media": true,
    "review_id": "66b46416c5188cbf59bcfb26",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-87.webp"
+   "capture": "captures/naver-1448715024-87.webp",
+   "capture_w": 480,
+   "capture_h": 749
   },
   {
    "id": "sssd-23",
@@ -6512,7 +7016,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-23.webp"
+   "capture": "captures/sssd-23.webp",
+   "capture_w": 480,
+   "capture_h": 594
   },
   {
    "id": "naver-1448715024-88",
@@ -6540,7 +7046,9 @@
    "has_media": true,
    "review_id": "66adf70f14198a262586e97b",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-88.webp"
+   "capture": "captures/naver-1448715024-88.webp",
+   "capture_w": 480,
+   "capture_h": 486
   },
   {
    "id": "naver-1448715024-89",
@@ -6568,7 +7076,9 @@
    "has_media": true,
    "review_id": "66addfc9e4d7ffc6032de70b",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-89.webp"
+   "capture": "captures/naver-1448715024-89.webp",
+   "capture_w": 480,
+   "capture_h": 771
   },
   {
    "id": "sssd-24",
@@ -6590,7 +7100,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-24.webp"
+   "capture": "captures/sssd-24.webp",
+   "capture_w": 480,
+   "capture_h": 491
   },
   {
    "id": "sssd-25",
@@ -6612,7 +7124,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-25.webp"
+   "capture": "captures/sssd-25.webp",
+   "capture_w": 480,
+   "capture_h": 658
   },
   {
    "id": "sssd-26",
@@ -6634,7 +7148,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-26.webp"
+   "capture": "captures/sssd-26.webp",
+   "capture_w": 480,
+   "capture_h": 512
   },
   {
    "id": "sssd-27",
@@ -6656,7 +7172,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-27.webp"
+   "capture": "captures/sssd-27.webp",
+   "capture_w": 480,
+   "capture_h": 658
   },
   {
    "id": "sssd-28",
@@ -6678,7 +7196,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-28.webp"
+   "capture": "captures/sssd-28.webp",
+   "capture_w": 480,
+   "capture_h": 492
   },
   {
    "id": "sssd-29",
@@ -6700,7 +7220,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-29.webp"
+   "capture": "captures/sssd-29.webp",
+   "capture_w": 480,
+   "capture_h": 492
   },
   {
    "id": "sssd-30",
@@ -6722,7 +7244,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-30.webp"
+   "capture": "captures/sssd-30.webp",
+   "capture_w": 480,
+   "capture_h": 471
   },
   {
    "id": "sssd-31",
@@ -6744,7 +7268,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-31.webp"
+   "capture": "captures/sssd-31.webp",
+   "capture_w": 480,
+   "capture_h": 514
   },
   {
    "id": "sssd-32",
@@ -6766,7 +7292,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-32.webp"
+   "capture": "captures/sssd-32.webp",
+   "capture_w": 480,
+   "capture_h": 471
   },
   {
    "id": "sssd-33",
@@ -6788,7 +7316,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-33.webp"
+   "capture": "captures/sssd-33.webp",
+   "capture_w": 480,
+   "capture_h": 576
   },
   {
    "id": "sssd-34",
@@ -6810,7 +7340,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-34.webp"
+   "capture": "captures/sssd-34.webp",
+   "capture_w": 480,
+   "capture_h": 471
   },
   {
    "id": "naver-1448715024-90",
@@ -6835,7 +7367,9 @@
    "has_media": true,
    "review_id": "66878eca619eb26c65a82d8d",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-90.webp"
+   "capture": "captures/naver-1448715024-90.webp",
+   "capture_w": 480,
+   "capture_h": 685
   },
   {
    "id": "naver-1448715024-91",
@@ -6863,7 +7397,9 @@
    "has_media": true,
    "review_id": "66853fda84bee9658cc551af",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-91.webp"
+   "capture": "captures/naver-1448715024-91.webp",
+   "capture_w": 480,
+   "capture_h": 727
   },
   {
    "id": "sssd-35",
@@ -6885,7 +7421,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-35.webp"
+   "capture": "captures/sssd-35.webp",
+   "capture_w": 480,
+   "capture_h": 513
   },
   {
    "id": "naver-1448715024-92",
@@ -6913,7 +7451,9 @@
    "has_media": true,
    "review_id": "667fa590fdb988965bf84e3b",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-92.webp"
+   "capture": "captures/naver-1448715024-92.webp",
+   "capture_w": 480,
+   "capture_h": 488
   },
   {
    "id": "naver-1448715024-93",
@@ -6941,7 +7481,9 @@
    "has_media": true,
    "review_id": "667ced841aacdeb77688b459",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-93.webp"
+   "capture": "captures/naver-1448715024-93.webp",
+   "capture_w": 480,
+   "capture_h": 765
   },
   {
    "id": "sssd-36",
@@ -6963,7 +7505,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-36.webp"
+   "capture": "captures/sssd-36.webp",
+   "capture_w": 480,
+   "capture_h": 430
   },
   {
    "id": "naver-1448715024-94",
@@ -6991,7 +7535,9 @@
    "has_media": true,
    "review_id": "66766f7ecda206e5dbd514aa",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-94.webp"
+   "capture": "captures/naver-1448715024-94.webp",
+   "capture_w": 480,
+   "capture_h": 969
   },
   {
    "id": "naver-1448715024-95",
@@ -7019,7 +7565,9 @@
    "has_media": true,
    "review_id": "66766df4dddc008e835b72c3",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-95.webp"
+   "capture": "captures/naver-1448715024-95.webp",
+   "capture_w": 480,
+   "capture_h": 727
   },
   {
    "id": "sssd-37",
@@ -7041,7 +7589,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-37.webp"
+   "capture": "captures/sssd-37.webp",
+   "capture_w": 480,
+   "capture_h": 534
   },
   {
    "id": "naver-1448715024-96",
@@ -7069,7 +7619,9 @@
    "has_media": true,
    "review_id": "668548fee085b07c910dd203",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-96.webp"
+   "capture": "captures/naver-1448715024-96.webp",
+   "capture_w": 480,
+   "capture_h": 727
   },
   {
    "id": "naver-1448715024-97",
@@ -7097,7 +7649,9 @@
    "has_media": true,
    "review_id": "667429590141fbb6ed529ab0",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-97.webp"
+   "capture": "captures/naver-1448715024-97.webp",
+   "capture_w": 480,
+   "capture_h": 751
   },
   {
    "id": "naver-1448715024-98",
@@ -7125,7 +7679,9 @@
    "has_media": true,
    "review_id": "6646ce2f05cd35a816f8f742",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-98.webp"
+   "capture": "captures/naver-1448715024-98.webp",
+   "capture_w": 480,
+   "capture_h": 799
   },
   {
    "id": "naver-1448715024-99",
@@ -7153,7 +7709,9 @@
    "has_media": true,
    "review_id": "663f2d06ea3895847ddf8f48",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-99.webp"
+   "capture": "captures/naver-1448715024-99.webp",
+   "capture_w": 480,
+   "capture_h": 536
   },
   {
    "id": "naver-1448715024-100",
@@ -7181,7 +7739,9 @@
    "has_media": true,
    "review_id": "663f09586ef39da237ea6c48",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-100.webp"
+   "capture": "captures/naver-1448715024-100.webp",
+   "capture_w": 480,
+   "capture_h": 751
   },
   {
    "id": "naver-1448715024-101",
@@ -7209,7 +7769,9 @@
    "has_media": true,
    "review_id": "663880c2838455de50b891b0",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-101.webp"
+   "capture": "captures/naver-1448715024-101.webp",
+   "capture_w": 480,
+   "capture_h": 703
   },
   {
    "id": "naver-1448715024-102",
@@ -7235,7 +7797,9 @@
    "has_media": true,
    "review_id": "66387dd71a9bed37cbe2668c",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-102.webp"
+   "capture": "captures/naver-1448715024-102.webp",
+   "capture_w": 480,
+   "capture_h": 410
   },
   {
    "id": "naver-1448715024-103",
@@ -7263,7 +7827,9 @@
    "has_media": true,
    "review_id": "662f2d5e1a63b661c6e53808",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-103.webp"
+   "capture": "captures/naver-1448715024-103.webp",
+   "capture_w": 480,
+   "capture_h": 741
   },
   {
    "id": "naver-1448715024-104",
@@ -7291,7 +7857,9 @@
    "has_media": true,
    "review_id": "665abde5792500683148da8b",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-104.webp"
+   "capture": "captures/naver-1448715024-104.webp",
+   "capture_w": 480,
+   "capture_h": 775
   },
   {
    "id": "naver-1448715024-105",
@@ -7319,7 +7887,9 @@
    "has_media": true,
    "review_id": "662a20f8dee8256257fbecd2",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-105.webp"
+   "capture": "captures/naver-1448715024-105.webp",
+   "capture_w": 480,
+   "capture_h": 749
   },
   {
    "id": "naver-1448715024-106",
@@ -7347,7 +7917,9 @@
    "has_media": true,
    "review_id": "662756800b3187f39e4b9999",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-106.webp"
+   "capture": "captures/naver-1448715024-106.webp",
+   "capture_w": 480,
+   "capture_h": 797
   },
   {
    "id": "naver-1448715024-107",
@@ -7375,7 +7947,9 @@
    "has_media": true,
    "review_id": "6610eee4037c387bf178cb3d",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-107.webp"
+   "capture": "captures/naver-1448715024-107.webp",
+   "capture_w": 480,
+   "capture_h": 717
   },
   {
    "id": "naver-1448715024-108",
@@ -7400,7 +7974,9 @@
    "has_media": true,
    "review_id": "660a53407b064bb9269a2ee0",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-108.webp"
+   "capture": "captures/naver-1448715024-108.webp",
+   "capture_w": 480,
+   "capture_h": 661
   },
   {
    "id": "naver-1448715024-109",
@@ -7426,7 +8002,9 @@
    "has_media": true,
    "review_id": "66052bb6d476f6c37d75555c",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-109.webp"
+   "capture": "captures/naver-1448715024-109.webp",
+   "capture_w": 480,
+   "capture_h": 434
   },
   {
    "id": "naver-1448715024-110",
@@ -7454,7 +8032,9 @@
    "has_media": true,
    "review_id": "660560f56d1af673a4738e7c",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-110.webp"
+   "capture": "captures/naver-1448715024-110.webp",
+   "capture_w": 480,
+   "capture_h": 703
   },
   {
    "id": "naver-1448715024-111",
@@ -7481,7 +8061,9 @@
    "has_media": true,
    "review_id": "65fe700532860a20b97e97be",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-111.webp"
+   "capture": "captures/naver-1448715024-111.webp",
+   "capture_w": 480,
+   "capture_h": 719
   },
   {
    "id": "sssd-38",
@@ -7503,7 +8085,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-38.webp"
+   "capture": "captures/sssd-38.webp",
+   "capture_w": 480,
+   "capture_h": 492
   },
   {
    "id": "sssd-39",
@@ -7525,7 +8109,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-39.webp"
+   "capture": "captures/sssd-39.webp",
+   "capture_w": 480,
+   "capture_h": 471
   },
   {
    "id": "naver-1448715024-112",
@@ -7553,7 +8139,9 @@
    "has_media": true,
    "review_id": "65f2921136cac36772321b20",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-112.webp"
+   "capture": "captures/naver-1448715024-112.webp",
+   "capture_w": 480,
+   "capture_h": 943
   },
   {
    "id": "naver-1448715024-113",
@@ -7581,7 +8169,9 @@
    "has_media": true,
    "review_id": "65ead10c9e33f2c61d4786bc",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-113.webp"
+   "capture": "captures/naver-1448715024-113.webp",
+   "capture_w": 480,
+   "capture_h": 801
   },
   {
    "id": "naver-1448715024-114",
@@ -7609,7 +8199,9 @@
    "has_media": true,
    "review_id": "65e6c28113758c1aa0be21f3",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-114.webp"
+   "capture": "captures/naver-1448715024-114.webp",
+   "capture_w": 480,
+   "capture_h": 705
   },
   {
    "id": "naver-1448715024-115",
@@ -7637,7 +8229,9 @@
    "has_media": true,
    "review_id": "65e18f2a8c4706181f3a570b",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-115.webp"
+   "capture": "captures/naver-1448715024-115.webp",
+   "capture_w": 480,
+   "capture_h": 801
   },
   {
    "id": "naver-1448715024-116",
@@ -7665,7 +8259,9 @@
    "has_media": true,
    "review_id": "65d822558b0f51682e713150",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-116.webp"
+   "capture": "captures/naver-1448715024-116.webp",
+   "capture_w": 480,
+   "capture_h": 418
   },
   {
    "id": "naver-1448715024-117",
@@ -7693,7 +8289,9 @@
    "has_media": true,
    "review_id": "65d6eb6f2017e398bc41f5b2",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-117.webp"
+   "capture": "captures/naver-1448715024-117.webp",
+   "capture_w": 480,
+   "capture_h": 322
   },
   {
    "id": "sssd-40",
@@ -7715,7 +8313,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-40.webp"
+   "capture": "captures/sssd-40.webp",
+   "capture_w": 480,
+   "capture_h": 325
   },
   {
    "id": "naver-1448715024-118",
@@ -7743,7 +8343,9 @@
    "has_media": true,
    "review_id": "65d04aa5f6e6f325ffb0ea4f",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-118.webp"
+   "capture": "captures/naver-1448715024-118.webp",
+   "capture_w": 480,
+   "capture_h": 346
   },
   {
    "id": "naver-1448715024-119",
@@ -7771,7 +8373,9 @@
    "has_media": true,
    "review_id": "65d04a3cba00c666c2d085e0",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-119.webp"
+   "capture": "captures/naver-1448715024-119.webp",
+   "capture_w": 480,
+   "capture_h": 298
   },
   {
    "id": "naver-1448715024-120",
@@ -7799,7 +8403,9 @@
    "has_media": true,
    "review_id": "65d0492351a6c3d5075abd1a",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-120.webp"
+   "capture": "captures/naver-1448715024-120.webp",
+   "capture_w": 480,
+   "capture_h": 488
   },
   {
    "id": "naver-1448715024-121",
@@ -7827,7 +8433,9 @@
    "has_media": true,
    "review_id": "65cf40fb73354b9766b9d1a8",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-121.webp"
+   "capture": "captures/naver-1448715024-121.webp",
+   "capture_w": 480,
+   "capture_h": 322
   },
   {
    "id": "naver-1448715024-122",
@@ -7855,7 +8463,9 @@
    "has_media": true,
    "review_id": "65cf27b395b3feb9514a859b",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-122.webp"
+   "capture": "captures/naver-1448715024-122.webp",
+   "capture_w": 480,
+   "capture_h": 346
   },
   {
    "id": "naver-1448715024-123",
@@ -7883,7 +8493,9 @@
    "has_media": true,
    "review_id": "65cf21b1acc3b99615be59e9",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-123.webp"
+   "capture": "captures/naver-1448715024-123.webp",
+   "capture_w": 480,
+   "capture_h": 274
   },
   {
    "id": "naver-1448715024-124",
@@ -7911,7 +8523,9 @@
    "has_media": true,
    "review_id": "65ccb7e9161f1cd2ba87257c",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-124.webp"
+   "capture": "captures/naver-1448715024-124.webp",
+   "capture_w": 480,
+   "capture_h": 633
   },
   {
    "id": "naver-1448715024-125",
@@ -7939,7 +8553,9 @@
    "has_media": true,
    "review_id": "65e6c8b1cd293fa961e279d1",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-125.webp"
+   "capture": "captures/naver-1448715024-125.webp",
+   "capture_w": 480,
+   "capture_h": 703
   },
   {
    "id": "sssd-41",
@@ -7961,7 +8577,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-41.webp"
+   "capture": "captures/sssd-41.webp",
+   "capture_w": 480,
+   "capture_h": 534
   },
   {
    "id": "naver-1448715024-126",
@@ -7989,7 +8607,9 @@
    "has_media": true,
    "review_id": "65c45f3ddff69a2d83afe67a",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-126.webp"
+   "capture": "captures/naver-1448715024-126.webp",
+   "capture_w": 480,
+   "capture_h": 585
   },
   {
    "id": "naver-1448715024-127",
@@ -8017,7 +8637,9 @@
    "has_media": true,
    "review_id": "65c36e795575f93e19a114fb",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-127.webp"
+   "capture": "captures/naver-1448715024-127.webp",
+   "capture_w": 480,
+   "capture_h": 561
   },
   {
    "id": "naver-1448715024-128",
@@ -8045,7 +8667,9 @@
    "has_media": true,
    "review_id": "65b39cb1b47b7b66fbbea9c6",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-128.webp"
+   "capture": "captures/naver-1448715024-128.webp",
+   "capture_w": 480,
+   "capture_h": 659
   },
   {
    "id": "naver-1448715024-129",
@@ -8073,7 +8697,9 @@
    "has_media": true,
    "review_id": "65b3900fa3b5bb34e99c3c24",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-129.webp"
+   "capture": "captures/naver-1448715024-129.webp",
+   "capture_w": 480,
+   "capture_h": 609
   },
   {
    "id": "naver-1448715024-130",
@@ -8101,7 +8727,9 @@
    "has_media": true,
    "review_id": "65a905f4173fa127dba2b786",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-130.webp"
+   "capture": "captures/naver-1448715024-130.webp",
+   "capture_w": 480,
+   "capture_h": 561
   },
   {
    "id": "naver-1448715024-131",
@@ -8128,7 +8756,9 @@
    "has_media": true,
    "review_id": "65a5fde1a89c21f920fc58ac",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-131.webp"
+   "capture": "captures/naver-1448715024-131.webp",
+   "capture_w": 480,
+   "capture_h": 537
   },
   {
    "id": "naver-1448715024-132",
@@ -8156,7 +8786,9 @@
    "has_media": true,
    "review_id": "65a49abbeb38db27e47cd678",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-132.webp"
+   "capture": "captures/naver-1448715024-132.webp",
+   "capture_w": 480,
+   "capture_h": 537
   },
   {
    "id": "naver-1448715024-133",
@@ -8183,7 +8815,9 @@
    "has_media": true,
    "review_id": "65a3c66082a41a2fdb28723a",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-133.webp"
+   "capture": "captures/naver-1448715024-133.webp",
+   "capture_w": 480,
+   "capture_h": 513
   },
   {
    "id": "naver-1448715024-134",
@@ -8211,7 +8845,9 @@
    "has_media": true,
    "review_id": "65a2294356886632c8cce36f",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-134.webp"
+   "capture": "captures/naver-1448715024-134.webp",
+   "capture_w": 480,
+   "capture_h": 659
   },
   {
    "id": "naver-1448715024-135",
@@ -8239,7 +8875,9 @@
    "has_media": true,
    "review_id": "6598f325e1b5da486a5393ff",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-135.webp"
+   "capture": "captures/naver-1448715024-135.webp",
+   "capture_w": 480,
+   "capture_h": 537
   },
   {
    "id": "naver-1448715024-136",
@@ -8267,7 +8905,9 @@
    "has_media": true,
    "review_id": "65965439b4a129a86d4de131",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-136.webp"
+   "capture": "captures/naver-1448715024-136.webp",
+   "capture_w": 480,
+   "capture_h": 659
   },
   {
    "id": "naver-1448715024-137",
@@ -8295,7 +8935,9 @@
    "has_media": true,
    "review_id": "6598edf1f5e82516d364f14e",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-137.webp"
+   "capture": "captures/naver-1448715024-137.webp",
+   "capture_w": 480,
+   "capture_h": 683
   },
   {
    "id": "naver-1448715024-138",
@@ -8323,7 +8965,9 @@
    "has_media": true,
    "review_id": "658fa916f9c73e48e9acacd0",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-138.webp"
+   "capture": "captures/naver-1448715024-138.webp",
+   "capture_w": 480,
+   "capture_h": 607
   },
   {
    "id": "sssd-42",
@@ -8345,7 +8989,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-42.webp"
+   "capture": "captures/sssd-42.webp",
+   "capture_w": 480,
+   "capture_h": 430
   },
   {
    "id": "naver-1448715024-139",
@@ -8373,7 +9019,9 @@
    "has_media": true,
    "review_id": "65892ec1097fce3d05c5b2c1",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-139.webp"
+   "capture": "captures/naver-1448715024-139.webp",
+   "capture_w": 480,
+   "capture_h": 537
   },
   {
    "id": "naver-1448715024-140",
@@ -8401,7 +9049,9 @@
    "has_media": true,
    "review_id": "658912249707c4256b84283b",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-140.webp"
+   "capture": "captures/naver-1448715024-140.webp",
+   "capture_w": 480,
+   "capture_h": 623
   },
   {
    "id": "naver-1448715024-141",
@@ -8429,7 +9079,9 @@
    "has_media": true,
    "review_id": "6586bb26882ee984c8663f82",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-141.webp"
+   "capture": "captures/naver-1448715024-141.webp",
+   "capture_w": 480,
+   "capture_h": 537
   },
   {
    "id": "naver-1448715024-142",
@@ -8457,7 +9109,9 @@
    "has_media": true,
    "review_id": "6586a4f328ecd7c5193c7fb0",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-142.webp"
+   "capture": "captures/naver-1448715024-142.webp",
+   "capture_w": 480,
+   "capture_h": 585
   },
   {
    "id": "naver-1448715024-143",
@@ -8485,7 +9139,9 @@
    "has_media": true,
    "review_id": "6583d733686d62c59d7d8b3f",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-143.webp"
+   "capture": "captures/naver-1448715024-143.webp",
+   "capture_w": 480,
+   "capture_h": 657
   },
   {
    "id": "naver-1448715024-144",
@@ -8513,7 +9169,9 @@
    "has_media": true,
    "review_id": "6582d943f0bf47a3525b37b0",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-144.webp"
+   "capture": "captures/naver-1448715024-144.webp",
+   "capture_w": 480,
+   "capture_h": 609
   },
   {
    "id": "naver-1448715024-145",
@@ -8541,7 +9199,9 @@
    "has_media": true,
    "review_id": "6582cfe4c85a4de9b55bed78",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-145.webp"
+   "capture": "captures/naver-1448715024-145.webp",
+   "capture_w": 480,
+   "capture_h": 647
   },
   {
    "id": "naver-1448715024-146",
@@ -8569,7 +9229,9 @@
    "has_media": true,
    "review_id": "658033430b7a904066215b25",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-146.webp"
+   "capture": "captures/naver-1448715024-146.webp",
+   "capture_w": 480,
+   "capture_h": 561
   },
   {
    "id": "naver-1448715024-147",
@@ -8596,7 +9258,9 @@
    "has_media": true,
    "review_id": "657d583a1611d39beefc21bb",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-147.webp"
+   "capture": "captures/naver-1448715024-147.webp",
+   "capture_w": 480,
+   "capture_h": 659
   },
   {
    "id": "naver-1448715024-148",
@@ -8623,7 +9287,9 @@
    "has_media": true,
    "review_id": "657d4269aad92891bcc8d631",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-148.webp"
+   "capture": "captures/naver-1448715024-148.webp",
+   "capture_w": 480,
+   "capture_h": 551
   },
   {
    "id": "naver-1448715024-149",
@@ -8651,7 +9317,9 @@
    "has_media": true,
    "review_id": "657a9ab69bb990ce4c0c53bc",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-149.webp"
+   "capture": "captures/naver-1448715024-149.webp",
+   "capture_w": 480,
+   "capture_h": 561
   },
   {
    "id": "naver-1448715024-150",
@@ -8678,7 +9346,9 @@
    "has_media": true,
    "review_id": "657a95efcd81c71f88e4509c",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-150.webp"
+   "capture": "captures/naver-1448715024-150.webp",
+   "capture_w": 480,
+   "capture_h": 585
   },
   {
    "id": "naver-1448715024-151",
@@ -8706,7 +9376,9 @@
    "has_media": true,
    "review_id": "657980c3b43745cf5b2b0afa",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-151.webp"
+   "capture": "captures/naver-1448715024-151.webp",
+   "capture_w": 480,
+   "capture_h": 561
   },
   {
    "id": "naver-1448715024-152",
@@ -8734,7 +9406,9 @@
    "has_media": true,
    "review_id": "6574017aee5d8b4c197fd373",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-152.webp"
+   "capture": "captures/naver-1448715024-152.webp",
+   "capture_w": 480,
+   "capture_h": 609
   },
   {
    "id": "naver-1448715024-153",
@@ -8762,7 +9436,9 @@
    "has_media": true,
    "review_id": "657408ca4caaeef5d6454bf4",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-153.webp"
+   "capture": "captures/naver-1448715024-153.webp",
+   "capture_w": 480,
+   "capture_h": 585
   },
   {
    "id": "naver-1448715024-154",
@@ -8790,7 +9466,9 @@
    "has_media": true,
    "review_id": "657405e92faab3f634161e6b",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-154.webp"
+   "capture": "captures/naver-1448715024-154.webp",
+   "capture_w": 480,
+   "capture_h": 585
   },
   {
    "id": "naver-1448715024-155",
@@ -8818,7 +9496,9 @@
    "has_media": true,
    "review_id": "657150e480af1aa0fbbe12af",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-155.webp"
+   "capture": "captures/naver-1448715024-155.webp",
+   "capture_w": 480,
+   "capture_h": 585
   },
   {
    "id": "naver-1448715024-156",
@@ -8846,7 +9526,9 @@
    "has_media": true,
    "review_id": "657027f2772219ad09c82022",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-156.webp"
+   "capture": "captures/naver-1448715024-156.webp",
+   "capture_w": 480,
+   "capture_h": 585
   },
   {
    "id": "naver-1448715024-157",
@@ -8874,7 +9556,9 @@
    "has_media": true,
    "review_id": "656d8bd1438000f7d9119281",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-157.webp"
+   "capture": "captures/naver-1448715024-157.webp",
+   "capture_w": 480,
+   "capture_h": 647
   },
   {
    "id": "sssd-43",
@@ -8896,7 +9580,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-43.webp"
+   "capture": "captures/sssd-43.webp",
+   "capture_w": 480,
+   "capture_h": 430
   },
   {
    "id": "naver-1448715024-158",
@@ -8924,7 +9610,9 @@
    "has_media": true,
    "review_id": "657fbca01d6688cc70e43210",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-158.webp"
+   "capture": "captures/naver-1448715024-158.webp",
+   "capture_w": 480,
+   "capture_h": 537
   },
   {
    "id": "naver-1448715024-159",
@@ -8952,7 +9640,9 @@
    "has_media": true,
    "review_id": "656abee818d5273a655ed45d",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-159.webp"
+   "capture": "captures/naver-1448715024-159.webp",
+   "capture_w": 480,
+   "capture_h": 609
   },
   {
    "id": "sssd-44",
@@ -8974,7 +9664,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-44.webp"
+   "capture": "captures/sssd-44.webp",
+   "capture_w": 480,
+   "capture_h": 471
   },
   {
    "id": "naver-1448715024-160",
@@ -9002,7 +9694,9 @@
    "has_media": true,
    "review_id": "6576a855a90f43e5e45214e7",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-160.webp"
+   "capture": "captures/naver-1448715024-160.webp",
+   "capture_w": 480,
+   "capture_h": 657
   },
   {
    "id": "naver-1448715024-161",
@@ -9030,7 +9724,9 @@
    "has_media": true,
    "review_id": "6576a6f4ceb4aea39d1767ed",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-161.webp"
+   "capture": "captures/naver-1448715024-161.webp",
+   "capture_w": 480,
+   "capture_h": 609
   },
   {
    "id": "sssd-45",
@@ -9052,7 +9748,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-45.webp"
+   "capture": "captures/sssd-45.webp",
+   "capture_w": 480,
+   "capture_h": 472
   },
   {
    "id": "naver-1448715024-162",
@@ -9080,7 +9778,9 @@
    "has_media": true,
    "review_id": "655f2fab25ea54b0999170d7",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-162.webp"
+   "capture": "captures/naver-1448715024-162.webp",
+   "capture_w": 480,
+   "capture_h": 609
   },
   {
    "id": "sssd-46",
@@ -9102,7 +9802,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-46.webp"
+   "capture": "captures/sssd-46.webp",
+   "capture_w": 480,
+   "capture_h": 535
   },
   {
    "id": "naver-1448715024-163",
@@ -9130,7 +9832,9 @@
    "has_media": true,
    "review_id": "65557d8d5a7fcd49183f9933",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-163.webp"
+   "capture": "captures/naver-1448715024-163.webp",
+   "capture_w": 480,
+   "capture_h": 657
   },
   {
    "id": "sssd-47",
@@ -9152,7 +9856,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-47.webp"
+   "capture": "captures/sssd-47.webp",
+   "capture_w": 480,
+   "capture_h": 492
   },
   {
    "id": "naver-1448715024-164",
@@ -9180,7 +9886,9 @@
    "has_media": true,
    "review_id": "6545de136faa576c5d0db995",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-164.webp"
+   "capture": "captures/naver-1448715024-164.webp",
+   "capture_w": 480,
+   "capture_h": 537
   },
   {
    "id": "sssd-48",
@@ -9202,7 +9910,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-48.webp"
+   "capture": "captures/sssd-48.webp",
+   "capture_w": 480,
+   "capture_h": 618
   },
   {
    "id": "naver-1448715024-165",
@@ -9230,7 +9940,9 @@
    "has_media": true,
    "review_id": "65460200bed663db48c730c1",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-165.webp"
+   "capture": "captures/naver-1448715024-165.webp",
+   "capture_w": 480,
+   "capture_h": 585
   },
   {
    "id": "naver-1448715024-166",
@@ -9258,7 +9970,9 @@
    "has_media": true,
    "review_id": "65433c1c425ec2180a572fe3",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-166.webp"
+   "capture": "captures/naver-1448715024-166.webp",
+   "capture_w": 480,
+   "capture_h": 681
   },
   {
    "id": "sssd-49",
@@ -9280,7 +9994,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-49.webp"
+   "capture": "captures/sssd-49.webp",
+   "capture_w": 480,
+   "capture_h": 533
   },
   {
    "id": "naver-1448715024-167",
@@ -9308,7 +10024,9 @@
    "has_media": true,
    "review_id": "653d30770752408b878f1acd",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-167.webp"
+   "capture": "captures/naver-1448715024-167.webp",
+   "capture_w": 480,
+   "capture_h": 657
   },
   {
    "id": "naver-1448715024-168",
@@ -9336,7 +10054,9 @@
    "has_media": true,
    "review_id": "6539cf8f32cbce6e92925a5b",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-168.webp"
+   "capture": "captures/naver-1448715024-168.webp",
+   "capture_w": 480,
+   "capture_h": 585
   },
   {
    "id": "naver-1448715024-169",
@@ -9364,7 +10084,9 @@
    "has_media": true,
    "review_id": "65377b3aea0cd862f741542f",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-169.webp"
+   "capture": "captures/naver-1448715024-169.webp",
+   "capture_w": 480,
+   "capture_h": 609
   },
   {
    "id": "sssd-50",
@@ -9386,7 +10108,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-50.webp"
+   "capture": "captures/sssd-50.webp",
+   "capture_w": 480,
+   "capture_h": 492
   },
   {
    "id": "sssd-51",
@@ -9408,7 +10132,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-51.webp"
+   "capture": "captures/sssd-51.webp",
+   "capture_w": 480,
+   "capture_h": 472
   },
   {
    "id": "naver-1448715024-170",
@@ -9436,7 +10162,9 @@
    "has_media": true,
    "review_id": "652b6230c54e498e7b1a9c2e",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-170.webp"
+   "capture": "captures/naver-1448715024-170.webp",
+   "capture_w": 480,
+   "capture_h": 683
   },
   {
    "id": "naver-1448715024-171",
@@ -9464,7 +10192,9 @@
    "has_media": true,
    "review_id": "65290e0c6c543d78281f58c2",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-171.webp"
+   "capture": "captures/naver-1448715024-171.webp",
+   "capture_w": 480,
+   "capture_h": 635
   },
   {
    "id": "naver-1448715024-172",
@@ -9492,7 +10222,9 @@
    "has_media": true,
    "review_id": "65216fa455a37e6b0302f266",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-172.webp"
+   "capture": "captures/naver-1448715024-172.webp",
+   "capture_w": 480,
+   "capture_h": 585
   },
   {
    "id": "naver-1448715024-173",
@@ -9520,7 +10252,9 @@
    "has_media": true,
    "review_id": "6520edc8da0763d298650368",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-173.webp"
+   "capture": "captures/naver-1448715024-173.webp",
+   "capture_w": 480,
+   "capture_h": 513
   },
   {
    "id": "naver-1448715024-174",
@@ -9548,7 +10282,9 @@
    "has_media": true,
    "review_id": "6517d9ac3b30a8835e0aa634",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-174.webp"
+   "capture": "captures/naver-1448715024-174.webp",
+   "capture_w": 480,
+   "capture_h": 585
   },
   {
    "id": "naver-1448715024-175",
@@ -9572,7 +10308,9 @@
    "has_media": true,
    "review_id": "6514fff84705e30a7a82b16e",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-175.webp"
+   "capture": "captures/naver-1448715024-175.webp",
+   "capture_w": 480,
+   "capture_h": 519
   },
   {
    "id": "naver-1448715024-176",
@@ -9600,7 +10338,9 @@
    "has_media": true,
    "review_id": "65125117ca0db380b23718d6",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-176.webp"
+   "capture": "captures/naver-1448715024-176.webp",
+   "capture_w": 480,
+   "capture_h": 561
   },
   {
    "id": "naver-1448715024-177",
@@ -9628,7 +10368,9 @@
    "has_media": true,
    "review_id": "65216d1fdfd8832e5f5c74d4",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-177.webp"
+   "capture": "captures/naver-1448715024-177.webp",
+   "capture_w": 480,
+   "capture_h": 561
   },
   {
    "id": "naver-1448715024-178",
@@ -9656,7 +10398,9 @@
    "has_media": true,
    "review_id": "65104dcc31d33af43d3e17ae",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-178.webp"
+   "capture": "captures/naver-1448715024-178.webp",
+   "capture_w": 480,
+   "capture_h": 609
   },
   {
    "id": "naver-1448715024-179",
@@ -9684,7 +10428,9 @@
    "has_media": true,
    "review_id": "651281e951117fb1b36517f7",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-179.webp"
+   "capture": "captures/naver-1448715024-179.webp",
+   "capture_w": 480,
+   "capture_h": 537
   },
   {
    "id": "naver-1448715024-180",
@@ -9712,7 +10458,9 @@
    "has_media": true,
    "review_id": "65054d66e7ce83321f26d164",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-180.webp"
+   "capture": "captures/naver-1448715024-180.webp",
+   "capture_w": 480,
+   "capture_h": 585
   },
   {
    "id": "naver-1448715024-181",
@@ -9738,7 +10486,9 @@
    "has_media": true,
    "review_id": "6503fe5a75ff72da51589359",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-181.webp"
+   "capture": "captures/naver-1448715024-181.webp",
+   "capture_w": 480,
+   "capture_h": 673
   },
   {
    "id": "naver-1448715024-182",
@@ -9766,7 +10516,9 @@
    "has_media": true,
    "review_id": "6502d98662773bab286d06a7",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-182.webp"
+   "capture": "captures/naver-1448715024-182.webp",
+   "capture_w": 480,
+   "capture_h": 561
   },
   {
    "id": "naver-1448715024-183",
@@ -9794,7 +10546,9 @@
    "has_media": true,
    "review_id": "650178e515feef646a02be84",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-183.webp"
+   "capture": "captures/naver-1448715024-183.webp",
+   "capture_w": 480,
+   "capture_h": 561
   },
   {
    "id": "naver-1448715024-184",
@@ -9822,7 +10576,9 @@
    "has_media": true,
    "review_id": "6503af4e3b85cad4bf3c9dfc",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-184.webp"
+   "capture": "captures/naver-1448715024-184.webp",
+   "capture_w": 480,
+   "capture_h": 585
   },
   {
    "id": "naver-1448715024-185",
@@ -9849,7 +10605,9 @@
    "has_media": true,
    "review_id": "64f7e466a8b051b127f2187b",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-185.webp"
+   "capture": "captures/naver-1448715024-185.webp",
+   "capture_w": 480,
+   "capture_h": 489
   },
   {
    "id": "naver-1448715024-186",
@@ -9877,7 +10635,9 @@
    "has_media": true,
    "review_id": "64f307388133b711e4088ea8",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-186.webp"
+   "capture": "captures/naver-1448715024-186.webp",
+   "capture_w": 480,
+   "capture_h": 561
   },
   {
    "id": "naver-1448715024-187",
@@ -9905,7 +10665,9 @@
    "has_media": true,
    "review_id": "64f1ac48063d6777c074196c",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-187.webp"
+   "capture": "captures/naver-1448715024-187.webp",
+   "capture_w": 480,
+   "capture_h": 611
   },
   {
    "id": "naver-1448715024-188",
@@ -9933,7 +10695,9 @@
    "has_media": true,
    "review_id": "64f47fa9504979c372e02ac3",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-188.webp"
+   "capture": "captures/naver-1448715024-188.webp",
+   "capture_w": 480,
+   "capture_h": 611
   },
   {
    "id": "naver-1448715024-189",
@@ -9961,7 +10725,9 @@
    "has_media": true,
    "review_id": "64e9c8d8ad9e89f69fe18e5d",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-189.webp"
+   "capture": "captures/naver-1448715024-189.webp",
+   "capture_w": 480,
+   "capture_h": 561
   },
   {
    "id": "naver-1448715024-190",
@@ -9989,7 +10755,9 @@
    "has_media": true,
    "review_id": "64e98faa5fb9a1b097efd8ca",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-190.webp"
+   "capture": "captures/naver-1448715024-190.webp",
+   "capture_w": 480,
+   "capture_h": 585
   },
   {
    "id": "naver-1448715024-191",
@@ -10017,7 +10785,9 @@
    "has_media": true,
    "review_id": "64f2bd9553d5a2f549e6ed67",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-191.webp"
+   "capture": "captures/naver-1448715024-191.webp",
+   "capture_w": 480,
+   "capture_h": 513
   },
   {
    "id": "naver-1448715024-192",
@@ -10045,7 +10815,9 @@
    "has_media": true,
    "review_id": "64d9f06df2298dae33b59ee8",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-192.webp"
+   "capture": "captures/naver-1448715024-192.webp",
+   "capture_w": 480,
+   "capture_h": 657
   },
   {
    "id": "sssd-52",
@@ -10067,7 +10839,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-52.webp"
+   "capture": "captures/sssd-52.webp",
+   "capture_w": 480,
+   "capture_h": 492
   },
   {
    "id": "naver-1448715024-193",
@@ -10095,7 +10869,9 @@
    "has_media": true,
    "review_id": "64d759529907483b91ec9224",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-193.webp"
+   "capture": "captures/naver-1448715024-193.webp",
+   "capture_w": 480,
+   "capture_h": 609
   },
   {
    "id": "naver-1448715024-194",
@@ -10121,7 +10897,9 @@
    "has_media": true,
    "review_id": "64d724c3290c1d3df2f78f3a",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-194.webp"
+   "capture": "captures/naver-1448715024-194.webp",
+   "capture_w": 480,
+   "capture_h": 627
   },
   {
    "id": "naver-1448715024-195",
@@ -10149,7 +10927,9 @@
    "has_media": true,
    "review_id": "64d7282496cbeabd215c742b",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-195.webp"
+   "capture": "captures/naver-1448715024-195.webp",
+   "capture_w": 480,
+   "capture_h": 609
   },
   {
    "id": "naver-1448715024-196",
@@ -10177,7 +10957,9 @@
    "has_media": true,
    "review_id": "64d4c815dac9b92bf25c2e7a",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-196.webp"
+   "capture": "captures/naver-1448715024-196.webp",
+   "capture_w": 480,
+   "capture_h": 561
   },
   {
    "id": "naver-1448715024-197",
@@ -10204,7 +10986,9 @@
    "has_media": true,
    "review_id": "64d34b2e7701ef24347cb613",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-197.webp"
+   "capture": "captures/naver-1448715024-197.webp",
+   "capture_w": 480,
+   "capture_h": 561
   },
   {
    "id": "naver-1448715024-198",
@@ -10232,7 +11016,9 @@
    "has_media": true,
    "review_id": "64ce092593c7e9d291da6dc8",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-198.webp"
+   "capture": "captures/naver-1448715024-198.webp",
+   "capture_w": 480,
+   "capture_h": 707
   },
   {
    "id": "naver-1448715024-199",
@@ -10260,7 +11046,9 @@
    "has_media": true,
    "review_id": "64c8c1f4e4a00c14163239b4",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-199.webp"
+   "capture": "captures/naver-1448715024-199.webp",
+   "capture_w": 480,
+   "capture_h": 633
   },
   {
    "id": "naver-1448715024-200",
@@ -10288,7 +11076,9 @@
    "has_media": true,
    "review_id": "64c64ce90e05cc49c07f3c80",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-200.webp"
+   "capture": "captures/naver-1448715024-200.webp",
+   "capture_w": 480,
+   "capture_h": 537
   },
   {
    "id": "naver-1448715024-201",
@@ -10316,7 +11106,9 @@
    "has_media": true,
    "review_id": "64c4c727392b3768a56f3e3b",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-201.webp"
+   "capture": "captures/naver-1448715024-201.webp",
+   "capture_w": 480,
+   "capture_h": 659
   },
   {
    "id": "naver-1448715024-202",
@@ -10344,7 +11136,9 @@
    "has_media": true,
    "review_id": "64c49b5aeac0cac678ef28b6",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-202.webp"
+   "capture": "captures/naver-1448715024-202.webp",
+   "capture_w": 480,
+   "capture_h": 537
   },
   {
    "id": "sssd-53",
@@ -10366,7 +11160,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-53.webp"
+   "capture": "captures/sssd-53.webp",
+   "capture_w": 480,
+   "capture_h": 514
   },
   {
    "id": "naver-1448715024-203",
@@ -10394,7 +11190,9 @@
    "has_media": true,
    "review_id": "64c0aaa6fa7a46972339a3b5",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-203.webp"
+   "capture": "captures/naver-1448715024-203.webp",
+   "capture_w": 480,
+   "capture_h": 659
   },
   {
    "id": "naver-1448715024-204",
@@ -10422,7 +11220,9 @@
    "has_media": true,
    "review_id": "64be6f307cfc9e7ecb6f6ac1",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-204.webp"
+   "capture": "captures/naver-1448715024-204.webp",
+   "capture_w": 480,
+   "capture_h": 585
   },
   {
    "id": "naver-1448715024-205",
@@ -10450,7 +11250,9 @@
    "has_media": true,
    "review_id": "64bb6bc762af1cb8f670c31a",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-205.webp"
+   "capture": "captures/naver-1448715024-205.webp",
+   "capture_w": 480,
+   "capture_h": 585
   },
   {
    "id": "naver-1448715024-206",
@@ -10478,7 +11280,9 @@
    "has_media": true,
    "review_id": "64b799cb7b26e65a0578dcb9",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-206.webp"
+   "capture": "captures/naver-1448715024-206.webp",
+   "capture_w": 480,
+   "capture_h": 585
   },
   {
    "id": "naver-1448715024-207",
@@ -10506,7 +11310,9 @@
    "has_media": true,
    "review_id": "64b7996c153fb3a0580d6f5b",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-207.webp"
+   "capture": "captures/naver-1448715024-207.webp",
+   "capture_w": 480,
+   "capture_h": 585
   },
   {
    "id": "naver-1448715024-208",
@@ -10532,7 +11338,9 @@
    "has_media": false,
    "review_id": "64b7e1e0e74f8cdf4fceb407",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-208.webp"
+   "capture": "captures/naver-1448715024-208.webp",
+   "capture_w": 480,
+   "capture_h": 314
   },
   {
    "id": "naver-1448715024-209",
@@ -10560,7 +11368,9 @@
    "has_media": true,
    "review_id": "64b65e87386e7bc9440e1ab0",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-209.webp"
+   "capture": "captures/naver-1448715024-209.webp",
+   "capture_w": 480,
+   "capture_h": 585
   },
   {
    "id": "naver-1448715024-210",
@@ -10588,7 +11398,9 @@
    "has_media": true,
    "review_id": "64b28643d1848218cd8d229f",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-210.webp"
+   "capture": "captures/naver-1448715024-210.webp",
+   "capture_w": 480,
+   "capture_h": 561
   },
   {
    "id": "naver-1448715024-211",
@@ -10616,7 +11428,9 @@
    "has_media": true,
    "review_id": "64b22a658925071b12529bda",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-211.webp"
+   "capture": "captures/naver-1448715024-211.webp",
+   "capture_w": 480,
+   "capture_h": 609
   },
   {
    "id": "naver-1448715024-212",
@@ -10643,7 +11457,9 @@
    "has_media": true,
    "review_id": "64ae60e90ddc4c317ec20e4f",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-212.webp"
+   "capture": "captures/naver-1448715024-212.webp",
+   "capture_w": 480,
+   "capture_h": 647
   },
   {
    "id": "sssd-54",
@@ -10665,7 +11481,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-54.webp"
+   "capture": "captures/sssd-54.webp",
+   "capture_w": 480,
+   "capture_h": 556
   },
   {
    "id": "sssd-55",
@@ -10687,7 +11505,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-55.webp"
+   "capture": "captures/sssd-55.webp",
+   "capture_w": 480,
+   "capture_h": 534
   },
   {
    "id": "naver-1448715024-213",
@@ -10715,7 +11535,9 @@
    "has_media": true,
    "review_id": "64a92b357e826d0cedf81a74",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-213.webp"
+   "capture": "captures/naver-1448715024-213.webp",
+   "capture_w": 480,
+   "capture_h": 585
   },
   {
    "id": "naver-1448715024-214",
@@ -10743,7 +11565,9 @@
    "has_media": true,
    "review_id": "64a8f33814cf123389c67761",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-214.webp"
+   "capture": "captures/naver-1448715024-214.webp",
+   "capture_w": 480,
+   "capture_h": 561
   },
   {
    "id": "sssd-56",
@@ -10765,7 +11589,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-56.webp"
+   "capture": "captures/sssd-56.webp",
+   "capture_w": 480,
+   "capture_h": 514
   },
   {
    "id": "naver-1448715024-215",
@@ -10793,7 +11619,9 @@
    "has_media": true,
    "review_id": "64a7f683afc934013856126d",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-215.webp"
+   "capture": "captures/naver-1448715024-215.webp",
+   "capture_w": 480,
+   "capture_h": 561
   },
   {
    "id": "naver-1448715024-216",
@@ -10821,7 +11649,9 @@
    "has_media": true,
    "review_id": "64a67b0029c2f3d94c6c2be4",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-216.webp"
+   "capture": "captures/naver-1448715024-216.webp",
+   "capture_w": 480,
+   "capture_h": 609
   },
   {
    "id": "naver-1448715024-217",
@@ -10848,7 +11678,9 @@
    "has_media": true,
    "review_id": "649fe29ea3c68bb6a86d558e",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-217.webp"
+   "capture": "captures/naver-1448715024-217.webp",
+   "capture_w": 480,
+   "capture_h": 551
   },
   {
    "id": "naver-1448715024-218",
@@ -10876,7 +11708,9 @@
    "has_media": true,
    "review_id": "649e71f80cd962b7b6187f6b",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-218.webp"
+   "capture": "captures/naver-1448715024-218.webp",
+   "capture_w": 480,
+   "capture_h": 609
   },
   {
    "id": "naver-1448715024-219",
@@ -10904,7 +11738,9 @@
    "has_media": true,
    "review_id": "649d47d868b97a8c10d915ae",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-219.webp"
+   "capture": "captures/naver-1448715024-219.webp",
+   "capture_w": 480,
+   "capture_h": 585
   },
   {
    "id": "naver-1448715024-220",
@@ -10932,7 +11768,9 @@
    "has_media": true,
    "review_id": "64a190ff9e433667288b90c5",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-220.webp"
+   "capture": "captures/naver-1448715024-220.webp",
+   "capture_w": 480,
+   "capture_h": 585
   },
   {
    "id": "naver-1448715024-221",
@@ -10960,7 +11798,9 @@
    "has_media": true,
    "review_id": "649bf88cf9892ba72a3c85ab",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-221.webp"
+   "capture": "captures/naver-1448715024-221.webp",
+   "capture_w": 480,
+   "capture_h": 561
   },
   {
    "id": "naver-1448715024-222",
@@ -10987,7 +11827,9 @@
    "has_media": true,
    "review_id": "6496aa77375c41f5b2a49791",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-222.webp"
+   "capture": "captures/naver-1448715024-222.webp",
+   "capture_w": 480,
+   "capture_h": 537
   },
   {
    "id": "sssd-57",
@@ -11009,7 +11851,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-57.webp"
+   "capture": "captures/sssd-57.webp",
+   "capture_w": 480,
+   "capture_h": 430
   },
   {
    "id": "sssd-58",
@@ -11031,7 +11875,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-58.webp"
+   "capture": "captures/sssd-58.webp",
+   "capture_w": 480,
+   "capture_h": 471
   },
   {
    "id": "naver-1448715024-223",
@@ -11059,7 +11905,9 @@
    "has_media": true,
    "review_id": "649597458cb7a78d9dad745b",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-223.webp"
+   "capture": "captures/naver-1448715024-223.webp",
+   "capture_w": 480,
+   "capture_h": 609
   },
   {
    "id": "naver-1448715024-224",
@@ -11087,7 +11935,9 @@
    "has_media": true,
    "review_id": "64952f0bc234e26057cefefb",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-224.webp"
+   "capture": "captures/naver-1448715024-224.webp",
+   "capture_w": 480,
+   "capture_h": 609
   },
   {
    "id": "naver-1448715024-225",
@@ -11115,7 +11965,9 @@
    "has_media": true,
    "review_id": "6493ed9b367f66fa8bd4b5d2",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-225.webp"
+   "capture": "captures/naver-1448715024-225.webp",
+   "capture_w": 480,
+   "capture_h": 561
   },
   {
    "id": "naver-1448715024-226",
@@ -11143,7 +11995,9 @@
    "has_media": true,
    "review_id": "6492f3cb3d4a1b0e9776901f",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-226.webp"
+   "capture": "captures/naver-1448715024-226.webp",
+   "capture_w": 480,
+   "capture_h": 729
   },
   {
    "id": "naver-1448715024-227",
@@ -11171,7 +12025,9 @@
    "has_media": false,
    "review_id": "648974f7ae82921847be17c1",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-227.webp"
+   "capture": "captures/naver-1448715024-227.webp",
+   "capture_w": 480,
+   "capture_h": 274
   },
   {
    "id": "naver-1448715024-228",
@@ -11199,7 +12055,9 @@
    "has_media": true,
    "review_id": "648957452028d141e0184293",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-228.webp"
+   "capture": "captures/naver-1448715024-228.webp",
+   "capture_w": 480,
+   "capture_h": 657
   },
   {
    "id": "naver-1448715024-229",
@@ -11227,7 +12085,9 @@
    "has_media": true,
    "review_id": "64830b4657d9011e757c708d",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-229.webp"
+   "capture": "captures/naver-1448715024-229.webp",
+   "capture_w": 480,
+   "capture_h": 609
   },
   {
    "id": "naver-1448715024-230",
@@ -11255,7 +12115,9 @@
    "has_media": true,
    "review_id": "647c7d7512521d0512786b24",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-230.webp"
+   "capture": "captures/naver-1448715024-230.webp",
+   "capture_w": 480,
+   "capture_h": 635
   },
   {
    "id": "naver-1448715024-231",
@@ -11283,7 +12145,9 @@
    "has_media": true,
    "review_id": "6479a68b338e3504f16b8b2c",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-231.webp"
+   "capture": "captures/naver-1448715024-231.webp",
+   "capture_w": 480,
+   "capture_h": 683
   },
   {
    "id": "naver-1448715024-232",
@@ -11310,7 +12174,9 @@
    "has_media": true,
    "review_id": "64782fc3d22de87e34cd7359",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-232.webp"
+   "capture": "captures/naver-1448715024-232.webp",
+   "capture_w": 480,
+   "capture_h": 513
   },
   {
    "id": "naver-1448715024-233",
@@ -11338,7 +12204,9 @@
    "has_media": true,
    "review_id": "647724e037f91bc88a28d3a7",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-233.webp"
+   "capture": "captures/naver-1448715024-233.webp",
+   "capture_w": 480,
+   "capture_h": 633
   },
   {
    "id": "naver-1448715024-234",
@@ -11366,7 +12234,9 @@
    "has_media": true,
    "review_id": "647071f4f46c5282939bbdcc",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-234.webp"
+   "capture": "captures/naver-1448715024-234.webp",
+   "capture_w": 480,
+   "capture_h": 599
   },
   {
    "id": "naver-1448715024-235",
@@ -11394,7 +12264,9 @@
    "has_media": true,
    "review_id": "64703f5a88030ecd552bac04",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-235.webp"
+   "capture": "captures/naver-1448715024-235.webp",
+   "capture_w": 480,
+   "capture_h": 609
   },
   {
    "id": "naver-1448715024-236",
@@ -11421,7 +12293,9 @@
    "has_media": true,
    "review_id": "646f3f1172563edfb69d82db",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-236.webp"
+   "capture": "captures/naver-1448715024-236.webp",
+   "capture_w": 480,
+   "capture_h": 683
   },
   {
    "id": "naver-1448715024-237",
@@ -11449,7 +12323,9 @@
    "has_media": true,
    "review_id": "647134cc8131467cc7360cd6",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-237.webp"
+   "capture": "captures/naver-1448715024-237.webp",
+   "capture_w": 480,
+   "capture_h": 585
   },
   {
    "id": "naver-1448715024-238",
@@ -11476,7 +12352,9 @@
    "has_media": true,
    "review_id": "646ef2ea933411556d4f1aa4",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-238.webp"
+   "capture": "captures/naver-1448715024-238.webp",
+   "capture_w": 480,
+   "capture_h": 561
   },
   {
    "id": "naver-1448715024-239",
@@ -11504,7 +12382,9 @@
    "has_media": true,
    "review_id": "64686bdbea58ab00acba18ff",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-239.webp"
+   "capture": "captures/naver-1448715024-239.webp",
+   "capture_w": 480,
+   "capture_h": 585
   },
   {
    "id": "naver-1448715024-240",
@@ -11529,7 +12409,9 @@
    "has_media": true,
    "review_id": "64675ba25a578bbc94152151",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-240.webp"
+   "capture": "captures/naver-1448715024-240.webp",
+   "capture_w": 480,
+   "capture_h": 529
   },
   {
    "id": "naver-1448715024-241",
@@ -11557,7 +12439,9 @@
    "has_media": true,
    "review_id": "645f4d934d6183614bc7cdd2",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-241.webp"
+   "capture": "captures/naver-1448715024-241.webp",
+   "capture_w": 480,
+   "capture_h": 633
   },
   {
    "id": "naver-1448715024-242",
@@ -11584,7 +12468,9 @@
    "has_media": true,
    "review_id": "64561e5416e4999eaa4d78bb",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-242.webp"
+   "capture": "captures/naver-1448715024-242.webp",
+   "capture_w": 480,
+   "capture_h": 561
   },
   {
    "id": "naver-1448715024-243",
@@ -11612,7 +12498,9 @@
    "has_media": true,
    "review_id": "644cd49a16e4999eaa8622d6",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-243.webp"
+   "capture": "captures/naver-1448715024-243.webp",
+   "capture_w": 480,
+   "capture_h": 561
   },
   {
    "id": "naver-1448715024-244",
@@ -11640,7 +12528,9 @@
    "has_media": true,
    "review_id": "644cb03fe715cdcab1198ab7",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-244.webp"
+   "capture": "captures/naver-1448715024-244.webp",
+   "capture_w": 480,
+   "capture_h": 633
   },
   {
    "id": "naver-1448715024-245",
@@ -11668,7 +12558,9 @@
    "has_media": true,
    "review_id": "644fbde6c3450b0d3478efb1",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-245.webp"
+   "capture": "captures/naver-1448715024-245.webp",
+   "capture_w": 480,
+   "capture_h": 561
   },
   {
    "id": "naver-1448715024-246",
@@ -11696,7 +12588,9 @@
    "has_media": true,
    "review_id": "644a10f84080c36ed631109e",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-246.webp"
+   "capture": "captures/naver-1448715024-246.webp",
+   "capture_w": 480,
+   "capture_h": 611
   },
   {
    "id": "naver-1448715024-247",
@@ -11724,7 +12618,9 @@
    "has_media": true,
    "review_id": "6441261109b05f3697073c8b",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-247.webp"
+   "capture": "captures/naver-1448715024-247.webp",
+   "capture_w": 480,
+   "capture_h": 657
   },
   {
    "id": "naver-1448715024-248",
@@ -11752,7 +12648,9 @@
    "has_media": true,
    "review_id": "6437ba4c74132214200c88e3",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-248.webp"
+   "capture": "captures/naver-1448715024-248.webp",
+   "capture_w": 480,
+   "capture_h": 561
   },
   {
    "id": "naver-1448715024-249",
@@ -11780,7 +12678,9 @@
    "has_media": true,
    "review_id": "643794d2d387a79c84b14e0d",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-249.webp"
+   "capture": "captures/naver-1448715024-249.webp",
+   "capture_w": 480,
+   "capture_h": 585
   },
   {
    "id": "naver-1448715024-250",
@@ -11808,7 +12708,9 @@
    "has_media": true,
    "review_id": "643699abed7540d8fc55f097",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-250.webp"
+   "capture": "captures/naver-1448715024-250.webp",
+   "capture_w": 480,
+   "capture_h": 609
   },
   {
    "id": "naver-1448715024-251",
@@ -11836,7 +12738,9 @@
    "has_media": true,
    "review_id": "64363ffc0f10c00783e5414f",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-251.webp"
+   "capture": "captures/naver-1448715024-251.webp",
+   "capture_w": 480,
+   "capture_h": 561
   },
   {
    "id": "naver-1448715024-252",
@@ -11864,7 +12768,9 @@
    "has_media": true,
    "review_id": "64355c44c2c3df53b66ca790",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-252.webp"
+   "capture": "captures/naver-1448715024-252.webp",
+   "capture_w": 480,
+   "capture_h": 561
   },
   {
    "id": "naver-1448715024-253",
@@ -11892,7 +12798,9 @@
    "has_media": true,
    "review_id": "6433b56662516f44ff5e8186",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-253.webp"
+   "capture": "captures/naver-1448715024-253.webp",
+   "capture_w": 480,
+   "capture_h": 585
   },
   {
    "id": "sssd-59",
@@ -11914,7 +12822,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-59.webp"
+   "capture": "captures/sssd-59.webp",
+   "capture_w": 480,
+   "capture_h": 493
   },
   {
    "id": "naver-1448715024-254",
@@ -11942,7 +12852,9 @@
    "has_media": true,
    "review_id": "64312d8fe591ca85ffcbc38c",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-254.webp"
+   "capture": "captures/naver-1448715024-254.webp",
+   "capture_w": 480,
+   "capture_h": 561
   },
   {
    "id": "naver-1448715024-255",
@@ -11970,7 +12882,9 @@
    "has_media": true,
    "review_id": "642fac97aa20a790612249be",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-255.webp"
+   "capture": "captures/naver-1448715024-255.webp",
+   "capture_w": 480,
+   "capture_h": 561
   },
   {
    "id": "naver-1448715024-256",
@@ -11998,7 +12912,9 @@
    "has_media": true,
    "review_id": "642e5bc118f5925f2dac47b6",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-256.webp"
+   "capture": "captures/naver-1448715024-256.webp",
+   "capture_w": 480,
+   "capture_h": 609
   },
   {
    "id": "naver-1448715024-257",
@@ -12026,7 +12942,9 @@
    "has_media": true,
    "review_id": "642d5cca7b181b38163efdc7",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-257.webp"
+   "capture": "captures/naver-1448715024-257.webp",
+   "capture_w": 480,
+   "capture_h": 551
   },
   {
    "id": "naver-1448715024-258",
@@ -12053,7 +12971,9 @@
    "has_media": true,
    "review_id": "642d088f1166c544dcaa4468",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-258.webp"
+   "capture": "captures/naver-1448715024-258.webp",
+   "capture_w": 480,
+   "capture_h": 633
   },
   {
    "id": "sssd-60",
@@ -12075,7 +12995,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-60.webp"
+   "capture": "captures/sssd-60.webp",
+   "capture_w": 480,
+   "capture_h": 346
   },
   {
    "id": "naver-1448715024-259",
@@ -12103,7 +13025,9 @@
    "has_media": true,
    "review_id": "642c3fa90b4aaa07447e8ea3",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-259.webp"
+   "capture": "captures/naver-1448715024-259.webp",
+   "capture_w": 480,
+   "capture_h": 561
   },
   {
    "id": "sssd-61",
@@ -12125,7 +13049,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-61.webp"
+   "capture": "captures/sssd-61.webp",
+   "capture_w": 480,
+   "capture_h": 472
   },
   {
    "id": "sssd-62",
@@ -12147,7 +13073,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-62.webp"
+   "capture": "captures/sssd-62.webp",
+   "capture_w": 480,
+   "capture_h": 597
   },
   {
    "id": "naver-1448715024-260",
@@ -12174,7 +13102,9 @@
    "has_media": true,
    "review_id": "641abd192d6974b86cdcb3e9",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-260.webp"
+   "capture": "captures/naver-1448715024-260.webp",
+   "capture_w": 480,
+   "capture_h": 681
   },
   {
    "id": "naver-1448715024-261",
@@ -12202,7 +13132,9 @@
    "has_media": true,
    "review_id": "64083033505a1a4e4072224f",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-261.webp"
+   "capture": "captures/naver-1448715024-261.webp",
+   "capture_w": 480,
+   "capture_h": 585
   },
   {
    "id": "sssd-63",
@@ -12224,7 +13156,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-63.webp"
+   "capture": "captures/sssd-63.webp",
+   "capture_w": 480,
+   "capture_h": 430
   },
   {
    "id": "naver-1448715024-262",
@@ -12252,7 +13186,9 @@
    "has_media": true,
    "review_id": "63f5ca37c68f381bbdc7af89",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-262.webp"
+   "capture": "captures/naver-1448715024-262.webp",
+   "capture_w": 480,
+   "capture_h": 609
   },
   {
    "id": "sssd-64",
@@ -12274,7 +13210,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-64.webp"
+   "capture": "captures/sssd-64.webp",
+   "capture_w": 480,
+   "capture_h": 660
   },
   {
    "id": "naver-1448715024-263",
@@ -12302,7 +13240,9 @@
    "has_media": true,
    "review_id": "63e4bbec8cb0cc1e97ebcc10",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-263.webp"
+   "capture": "captures/naver-1448715024-263.webp",
+   "capture_w": 480,
+   "capture_h": 513
   },
   {
    "id": "naver-1448715024-264",
@@ -12330,7 +13270,9 @@
    "has_media": true,
    "review_id": "63e21b00fdc72b95696fccbe",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-264.webp"
+   "capture": "captures/naver-1448715024-264.webp",
+   "capture_w": 480,
+   "capture_h": 633
   },
   {
    "id": "naver-1448715024-265",
@@ -12358,7 +13300,9 @@
    "has_media": true,
    "review_id": "63de30ca23bacd59400d11ec",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-265.webp"
+   "capture": "captures/naver-1448715024-265.webp",
+   "capture_w": 480,
+   "capture_h": 611
   },
   {
    "id": "sssd-65",
@@ -12380,7 +13324,9 @@
    "has_media": null,
    "review_id": null,
    "place_id": null,
-   "capture": "captures/sssd-65.webp"
+   "capture": "captures/sssd-65.webp",
+   "capture_w": 480,
+   "capture_h": 471
   },
   {
    "id": "naver-1448715024-266",
@@ -12408,7 +13354,9 @@
    "has_media": false,
    "review_id": "63c6d305429ff0819c6d654d",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-266.webp"
+   "capture": "captures/naver-1448715024-266.webp",
+   "capture_w": 480,
+   "capture_h": 298
   },
   {
    "id": "naver-1448715024-267",
@@ -12436,7 +13384,9 @@
    "has_media": false,
    "review_id": "63b8fd7ef23fddb0644d7312",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-267.webp"
+   "capture": "captures/naver-1448715024-267.webp",
+   "capture_w": 480,
+   "capture_h": 418
   },
   {
    "id": "naver-1448715024-268",
@@ -12464,7 +13414,9 @@
    "has_media": true,
    "review_id": "6381da58709428fc404abd67",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-268.webp"
+   "capture": "captures/naver-1448715024-268.webp",
+   "capture_w": 480,
+   "capture_h": 647
   },
   {
    "id": "naver-1448715024-269",
@@ -12492,7 +13444,9 @@
    "has_media": true,
    "review_id": "6381da17b02ec65c711d8f6b",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-269.webp"
+   "capture": "captures/naver-1448715024-269.webp",
+   "capture_w": 480,
+   "capture_h": 585
   },
   {
    "id": "naver-1448715024-270",
@@ -12520,7 +13474,9 @@
    "has_media": true,
    "review_id": "6381d9b077da22f9d8efdd0f",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-270.webp"
+   "capture": "captures/naver-1448715024-270.webp",
+   "capture_w": 480,
+   "capture_h": 561
   },
   {
    "id": "naver-1448715024-271",
@@ -12548,7 +13504,9 @@
    "has_media": true,
    "review_id": "638f5bc7bf6a81a6f6255b5b",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-271.webp"
+   "capture": "captures/naver-1448715024-271.webp",
+   "capture_w": 480,
+   "capture_h": 777
   },
   {
    "id": "naver-1448715024-272",
@@ -12576,7 +13534,9 @@
    "has_media": false,
    "review_id": "637d828473bf5f5ec54b188b",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-272.webp"
+   "capture": "captures/naver-1448715024-272.webp",
+   "capture_w": 480,
+   "capture_h": 298
   },
   {
    "id": "naver-1448715024-273",
@@ -12604,7 +13564,9 @@
    "has_media": true,
    "review_id": "637c489703a33d0762a7fb0c",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-273.webp"
+   "capture": "captures/naver-1448715024-273.webp",
+   "capture_w": 480,
+   "capture_h": 635
   },
   {
    "id": "naver-1448715024-274",
@@ -12632,7 +13594,9 @@
    "has_media": true,
    "review_id": "637c4122dc17e75c5f067731",
    "place_id": "1448715024",
-   "capture": "captures/naver-1448715024-274.webp"
+   "capture": "captures/naver-1448715024-274.webp",
+   "capture_w": 480,
+   "capture_h": 1049
   }
  ]
 }
