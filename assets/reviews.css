@@ -182,32 +182,28 @@ img { max-width: 100%; }
 .reserve a.primary { background: var(--ink); border-color: var(--ink); color: #fff; }
 .reserve a.primary:hover { background: #000; border-color: #000; }
 
-/* 후기 페이지 이동 */
+/* 후기 페이지 이동 — 필터 칩과 구분되는 담백한 텍스트 탭 */
 .crossnav { border-bottom: 1px solid var(--line); }
 .crossnav .shell {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 8px;
+  align-items: center;
+  gap: 2px 20px;
   padding-top: 16px;
   padding-bottom: 16px;
 }
 .crossnav a {
-  padding: 9px 18px;
-  border: 1px solid var(--line-2);
-  border-radius: var(--radius);
-  background: var(--white);
-  color: var(--sub);
-  font-size: 12px;
+  padding: 3px 0;
+  border-bottom: 1px solid transparent;
+  color: var(--mute);
+  font-size: 12.5px;
   font-weight: 600;
+  letter-spacing: 0.01em;
   transition: color 0.15s ease, border-color 0.15s ease;
 }
-.crossnav a:hover { color: var(--ink); border-color: var(--ink); }
-.crossnav a[aria-current='page'] {
-  background: var(--ink);
-  border-color: var(--ink);
-  color: #fff;
-}
+.crossnav a:hover { color: var(--ink); }
+.crossnav a[aria-current='page'] { color: var(--ink); border-bottom-color: var(--ink); }
 
 /* ------------------------------------------------------------------ 필터 */
 .controls { padding: 30px 0 0; }
@@ -473,8 +469,8 @@ img { max-width: 100%; }
   .stat dt { font-size: 10px; letter-spacing: 0.12em; }
   .reserve { gap: 7px; margin-top: 26px; }
   .reserve a { flex: 1 1 calc(50% - 7px); min-height: 44px; padding: 0 10px; font-size: 12px; }
-  .crossnav .shell { padding-top: 12px; padding-bottom: 12px; gap: 6px; }
-  .crossnav a { padding: 8px 13px; font-size: 11.5px; }
+  .crossnav .shell { padding-top: 13px; padding-bottom: 13px; gap: 2px 14px; }
+  .crossnav a { font-size: 12px; }
   .controls { padding-top: 24px; }
   .card-top { padding: 12px 13px 11px; }
   .who { max-width: 54%; }
