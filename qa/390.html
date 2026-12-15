@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>QA · 모바일 뷰포트 미리보기</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #e9e9e6; }
+  #f { display: block; border: 0; background: #fff; }
+</style>
+</head>
+<body>
+<iframe id="f" title="미리보기"></iframe>
+<script>
+  // 사용: /qa/390.html?p=art/index.html&w=390&h=844&y=0&qs=material%3D오일파스텔
+  var q = new URLSearchParams(location.search);
+  var page = q.get('p') || 'art/index.html';
+  var w = parseInt(q.get('w') || '390', 10);
+  var h = parseInt(q.get('h') || '844', 10);
+  var y = parseInt(q.get('y') || '0', 10);
+  var extra = q.get('qs') ? '&' + q.get('qs') : '';
+  var v = q.get('v') || '1';
+
+  var f = document.getElementById('f');
+  f.width = w;
+  f.height = h;
+  f.src = '../' + page + '?qa=' + v + extra;
+
+  f.addEventListener('load', function () {
+    try {
+      var d = f.contentDocument;
+      var st = d.createElement('style');
+      // 모바일처럼 스크롤바 폭을 빼지 않는다 (데스크톱 스크롤바로 15px 손실 방지)
+      st.textContent = 'html{scrollbar-width:none;}html::-webkit-scrollbar,body::-webkit-scrollbar{width:0;height:0;}';
+      d.head.appendChild(st);
+      f.contentWindow.scrollTo(0, y);
+    } catch (e) {}
+  });
+
+  // 진단값: 부모 창에서 window.qaDiag() 로 읽는다
+  window.qaDiag = function () {
+    try {
+      var d = f.contentDocument, W = f.contentWindow;
+      var de = d.documentElement;
+      var chips = Array.prototype.map.call(d.querySelectorAll('[data-filter="material"] .chip'), function (c) {
+        var r = c.getBoundingClientRect();
+        return { label: c.textContent.trim(), left: Math.round(r.left), right: Math.round(r.right), top: Math.round(r.top + W.scrollY), w: Math.round(r.width) };
+      });
+      var over = Array.prototype.filter.call(d.querySelectorAll('main *'), function (el) {
+        var r = el.getBoundingClientRect();
+        return r.right > de.clientWidth + 1 || r.left < -1;
+      }).slice(0, 8).map(function (el) { return el.tagName + '.' + (el.className || '') + ' right=' + Math.round(el.getBoundingClientRect().right); });
+      return {
+        innerWidth: W.innerWidth, innerHeight: W.innerHeight,
+        clientWidth: de.clientWidth, scrollWidth: de.scrollWidth,
+        overflowX: de.scrollWidth - de.clientWidth, overflowing: over,
+        count: (d.getElementById('resultCount') || {}).textContent,
+        hint: (d.getElementById('filterHint') || {}).textContent,
+        chips: chips
+      };
+    } catch (e) { return { error: String(e) }; }
+  };
+</script>
+</body>
+</html>
