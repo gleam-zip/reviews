@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "그림꽃집 전체 리뷰 아카이브",
-  "generated_at": "2026-12-15T13:25:23+09:00",
-  "source_note": "네이버 플레이스 방문자 리뷰(GraphQL visitorReviews, after 커서 페이지네이션) + 솜씨당 작가 홈 후기(야탑/죽전/일산 클래스) + 인스타그램 보관 스토리에서 복원한 삭제 후기 12건. 네이버 블로그·카페 리뷰는 별도 영역이라 제외.",
-  "total": 495,
-  "total_reviews": 495
+  "generated_at": "2026-12-15T17:17:25+09:00",
+  "source_note": "네이버 플레이스 방문자 리뷰(GraphQL visitorReviews, after 커서 페이지네이션) + 솜씨당 작가 홈 후기(야탑/죽전/일산 클래스) + 인스타그램 보관 스토리·카카오톡 예약하기 화면에서 복원한 후기 13건. 네이버 블로그·카페 리뷰는 별도 영역이라 제외.",
+  "total": 496,
+  "total_reviews": 496
  },
  "stats": {
   "야탑/미술/네이버 플레이스": {
@@ -129,6 +129,14 @@
    "keyword_top": [],
    "date_from": "2023-02-02",
    "date_to": "2025-04-26"
+  },
+  "일산/미술/타 플랫폼": {
+   "count": 1,
+   "with_reply": 0,
+   "with_text": 1,
+   "keyword_top": [],
+   "date_from": "2024-03-25",
+   "date_to": "2024-03-25"
   },
   "죽전/미술/네이버 플레이스": {
    "count": 281,
@@ -265,9 +273,9 @@
    "date_from": "2023-12-30",
    "date_to": "2023-12-30"
   },
-  "total": 495,
+  "total": 496,
   "color": 99,
-  "art": 396
+  "art": 397
  },
  "reviews": [
   {
@@ -8428,6 +8436,31 @@
    "capture": "captures/naver-1448715024-109.webp",
    "capture_w": 480,
    "capture_h": 434
+  },
+  {
+   "id": "arch-2024-ssunny",
+   "branch": "일산",
+   "category": "미술",
+   "platform": "타 플랫폼",
+   "author": "써니***",
+   "date": "2024-03-25",
+   "date_label": "24.03.25.월",
+   "text": "백드롭페인팅 작업을 처음 경험해보게 됐는데\n이쁜 선생님이 너무 친절하고 자세하게 설명해주시고\n알려주셔서 부담없이 편안하게 작업해볼수 있었어요\n\n그림그리는거에 대해 두려움 있으신 분들\n꼭 여기 이용해보세요~~\n선생님이 새로운 경험을 선물해주실거에요",
+   "keywords": [],
+   "tags": null,
+   "reply": null,
+   "reply_date": null,
+   "reply_author": null,
+   "visit_count": null,
+   "visit_type": null,
+   "item": "아크릴화 원데이클래스/ 음료, 다과 제공",
+   "has_media": true,
+   "review_id": null,
+   "place_id": null,
+   "capture": "captures/arch-2024-ssunny.webp",
+   "capture_w": 480,
+   "capture_h": 487,
+   "note": "카카오톡 채널 예약하기 후기 — 다다님이 보내준 화면 캡처 원본(1080px)에서 확인·전사 (2026-12-15)"
   },
   {
    "id": "naver-1448715024-111",
