@@ -462,13 +462,36 @@ img { max-width: 100%; }
   .crossnav .shell { padding-top: 13px; padding-bottom: 13px; gap: 2px 14px; }
   .crossnav a { font-size: 12px; }
   .controls { padding-top: 24px; }
-  .material-group { gap: 6px; }
-  .material-group .filter-title { flex: 1 0 100%; margin: 0 0 1px; }
-  .material-group .chip { padding: 8px 12px; font-size: 12px; }
   .card-top { padding: 12px 13px 11px; }
   .who { max-width: 54%; }
   .reply { padding: 13px 13px 15px; }
   .card-body { padding: 0 13px 14px; }
+}
+
+/* 수업·재료 필터: 좁은 화면에서는 라벨을 위에 두고 3열 × 2줄로 반듯하게 */
+@media (max-width: 600px) {
+  .material-group {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px;
+    width: 100%;
+    align-items: stretch;
+  }
+  .material-group .filter-title {
+    grid-column: 1 / -1;
+    margin: 0 0 2px;
+  }
+  .material-group .chip {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 9px 4px;
+    font-size: 12px;
+    letter-spacing: -0.02em;
+    text-align: center;
+    white-space: nowrap;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
