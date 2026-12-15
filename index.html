@@ -5,484 +5,134 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>그림꽃집 실제 방문 후기 모음 | 분당 야탑점 · 용인 죽전점</title>
   <meta name="description" content="그림꽃집 미술공방(성인취미미술 정규·원데이)과 퍼스널컬러 1:1 정밀진단을 경험하신 실제 고객님들의 후기 모음입니다." />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" />
+  <link rel="icon" href="assets/favicon.ico" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
   <link rel="preconnect" href="https://cdn.jsdelivr.net" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&display=swap" rel="stylesheet" />
-  <style>
-    :root {
-      --bg: #faf6f0;
-      --surface: #ffffff;
-      --surface-soft: #f5efe6;
-      --border: #e8ded1;
-      --text: #362820;
-      --text-sub: #78675b;
-      --text-muted: #9e8e82;
-      --pink: #d44675;
-      --pink-soft: #fdf0f4;
-      --pink-border: #f3c8d7;
-      --art: #8d6346;
-      --art-soft: #f7efe8;
-      --color: #b4476e;
-      --color-soft: #fdf0f5;
-      --shadow: 0 4px 20px rgba(54, 40, 32, 0.05);
-      --radius: 16px;
-    }
-
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    .wrap {
-      max-width: 960px;
-      margin: 0 auto;
-      padding: 28px 18px 64px;
-    }
-
-    /* Hero */
-    .hero {
-      background: linear-gradient(135deg, #fffdf9 0%, #fcf4ec 100%);
-      border: 1px solid var(--border);
-      border-radius: 24px;
-      padding: 32px 26px;
-      box-shadow: var(--shadow);
-      margin-bottom: 20px;
-      text-align: center;
-    }
-    .brand-tag {
-      display: inline-block;
-      font-size: 12px;
-      font-weight: 600;
-      letter-spacing: 0.04em;
-      color: var(--pink);
-      background: var(--pink-soft);
-      border: 1px solid var(--pink-border);
-      padding: 4px 12px;
-      border-radius: 999px;
-      margin-bottom: 12px;
-    }
-    .hero h1 {
-      font-family: 'Noto Serif KR', serif;
-      font-size: clamp(24px, 4.5vw, 32px);
-      line-height: 1.25;
-      margin: 0 0 2px;
-      font-weight: 700;
-      color: var(--text);
-      letter-spacing: -0.02em;
-    }
-    .hero-sub {
-      font-size: 13.5px;
-      font-weight: 500;
-      color: var(--text-sub);
-      margin: 0 0 14px;
-    }
-    .hero p {
-      margin: 0 auto 20px;
-      max-width: 560px;
-      font-size: 14.5px;
-      color: var(--text-sub);
-    }
-
-    .stats-row {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 10px;
-      margin-bottom: 22px;
-    }
-    .stat-box {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 12px 8px;
-    }
-    .stat-num {
-      font-size: 20px;
-      font-weight: 700;
-      color: var(--text);
-      line-height: 1.2;
-    }
-    .stat-label {
-      font-size: 12px;
-      color: var(--text-sub);
-      margin-top: 3px;
-    }
-
-    .reserve-bar {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 8px;
-    }
-    .reserve-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 9px 14px;
-      border-radius: 999px;
-      font-size: 13px;
-      font-weight: 600;
-      text-decoration: none;
-      color: var(--text);
-      background: var(--surface);
-      border: 1px solid var(--border);
-      transition: all 0.15s ease;
-    }
-    .reserve-btn:hover {
-      border-color: var(--pink);
-      color: var(--pink);
-      transform: translateY(-1px);
-    }
-    .reserve-btn.primary {
-      background: var(--pink);
-      border-color: var(--pink);
-      color: #fff;
-    }
-    .reserve-btn.primary:hover {
-      background: #be3764;
-      color: #fff;
-    }
-
-    /* Controls */
-    .controls {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 16px;
-      margin-bottom: 18px;
-      box-shadow: var(--shadow);
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-    .filter-groups {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px 16px;
-      align-items: center;
-    }
-    .filter-group {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 6px;
-    }
-    .filter-title {
-      font-size: 12px;
-      font-weight: 600;
-      color: var(--text-muted);
-      margin-right: 2px;
-    }
-    .chip {
-      border: 1px solid var(--border);
-      background: var(--surface-soft);
-      color: var(--text-sub);
-      font-family: inherit;
-      font-size: 13px;
-      font-weight: 500;
-      padding: 6px 12px;
-      border-radius: 999px;
-      cursor: pointer;
-      transition: all 0.15s ease;
-    }
-    .chip:hover {
-      border-color: var(--pink-border);
-      color: var(--text);
-    }
-    .chip.active {
-      background: var(--text);
-      border-color: var(--text);
-      color: #fff;
-    }
-
-    .search-row {
-      display: flex;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-    .search-input {
-      flex: 1;
-      min-width: 200px;
-      padding: 10px 14px;
-      border-radius: 12px;
-      border: 1px solid var(--border);
-      background: var(--bg);
-      font-family: inherit;
-      font-size: 14px;
-      color: var(--text);
-      outline: none;
-    }
-    .search-input:focus {
-      border-color: var(--pink);
-      background: #fff;
-    }
-    .sort-select {
-      padding: 10px 12px;
-      border-radius: 12px;
-      border: 1px solid var(--border);
-      background: var(--bg);
-      font-family: inherit;
-      font-size: 13.5px;
-      color: var(--text);
-      outline: none;
-    }
-
-    .result-meta {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-size: 13px;
-      color: var(--text-sub);
-      padding: 0 4px 10px;
-    }
-
-    /* Review Cards */
-    .review-list {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 14px;
-    }
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 20px;
-      box-shadow: var(--shadow);
-    }
-    .card-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 10px;
-      flex-wrap: wrap;
-      margin-bottom: 10px;
-    }
-    .badges {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      align-items: center;
-    }
-    .badge {
-      font-size: 11.5px;
-      font-weight: 600;
-      padding: 3px 9px;
-      border-radius: 999px;
-    }
-    .badge-art { background: var(--art-soft); color: var(--art); }
-    .badge-color { background: var(--color-soft); color: var(--color); }
-    .badge-branch { background: var(--surface-soft); color: var(--text); }
-    .badge-platform { background: #eef6f0; color: #2b7a4b; }
-    .badge-platform.sssd { background: #fff4e5; color: #b25e09; }
-
-    .author-line {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      font-size: 13px;
-      color: var(--text-sub);
-    }
-    .author-name {
-      font-weight: 700;
-      color: var(--text);
-    }
-
-    .review-text {
-      font-size: 15px;
-      color: var(--text);
-      white-space: pre-line;
-      margin: 0 0 12px;
-      word-break: keep-all;
-    }
-
-    .keywords {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      margin-bottom: 10px;
-    }
-    .kw {
-      font-size: 12px;
-      color: var(--text-sub);
-      background: var(--bg);
-      border: 1px solid var(--border);
-      padding: 3px 9px;
-      border-radius: 8px;
-    }
-
-    .reply-box {
-      margin-top: 12px;
-      background: var(--surface-soft);
-      border-left: 3px solid var(--pink);
-      border-radius: 10px;
-      padding: 12px 14px;
-      font-size: 13.5px;
-      color: var(--text);
-    }
-    .reply-title {
-      font-size: 12px;
-      font-weight: 700;
-      color: var(--pink);
-      margin-bottom: 4px;
-    }
-    .reply-text {
-      white-space: pre-line;
-      margin: 0;
-      color: var(--text-sub);
-    }
-
-    .capture-wrap {
-      display: block;
-      margin: 4px auto 10px;
-      max-width: 472px;
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      overflow: hidden;
-      background: #fff;
-      line-height: 0;
-    }
-    .capture-img {
-      display: block;
-      width: 100%;
-      height: auto;
-    }
-    .capture-source {
-      display: inline-block;
-      margin-top: 2px;
-      font-size: 12px;
-      color: var(--text-muted);
-      text-decoration: none;
-    }
-    .capture-source:hover { color: var(--pink); }
-
-    .load-more-wrap {
-      text-align: center;
-      margin-top: 24px;
-    }
-    .load-more-btn {
-      padding: 12px 28px;
-      border-radius: 999px;
-      border: 1px solid var(--border);
-      background: var(--surface);
-      font-family: inherit;
-      font-size: 14px;
-      font-weight: 600;
-      color: var(--text);
-      cursor: pointer;
-      box-shadow: var(--shadow);
-      transition: all 0.15s ease;
-    }
-    .load-more-btn:hover {
-      border-color: var(--pink);
-      color: var(--pink);
-    }
-
-    .empty {
-      text-align: center;
-      padding: 48px 20px;
-      color: var(--text-sub);
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-    }
-
-    footer {
-      text-align: center;
-      margin-top: 40px;
-      font-size: 12.5px;
-      color: var(--text-muted);
-    }
-
-    @media (max-width: 640px) {
-      .stats-row { grid-template-columns: repeat(2, 1fr); }
-      .hero { padding: 24px 16px; }
-      .card { padding: 16px; }
-    }
-  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/reviews.css?v=20261215b" />
 </head>
 <body>
-  <div class="wrap">
-    <header class="hero">
-      <div class="brand-tag">그림꽃집 · 분당 야탑점 &amp; 용인 죽전점</div>
-      <h1>고객 후기 모음</h1>
-      <div class="hero-sub">(네이버 방문자 후기 등)</div>
-      <p>100% 이아 원장이 수업한<br>그림꽃집 미술공방 · 퍼스널컬러 후기</p>
+  <header class="site-head">
+    <div class="shell headrow">
+      <a class="brand" href="https://gleam-zip.github.io/" aria-label="그림꽃집 공식 홈페이지로 이동">
+        <img class="brand-mark" src="assets/logo-mark.png" alt="" width="29" height="32" />
+        <span class="brand-text">
+          <strong>그림꽃집</strong>
+          <small>ART &amp; COLOR STUDIO</small>
+        </span>
+      </a>
+      <a class="head-back" href="https://gleam-zip.github.io/">← 그림꽃집 홈으로</a>
+    </div>
+  </header>
 
-      <div class="stats-row">
-        <div class="stat-box">
-          <div class="stat-num" id="stat-total">-</div>
-          <div class="stat-label">모인 전체 후기</div>
-        </div>
-        <div class="stat-box">
-          <div class="stat-num" id="stat-art">-</div>
-          <div class="stat-label">미술공방 후기</div>
-        </div>
-        <div class="stat-box">
-          <div class="stat-num" id="stat-color">-</div>
-          <div class="stat-label">퍼스널컬러 후기</div>
-        </div>
-        <div class="stat-box">
-          <div class="stat-num" id="stat-updated">-</div>
-          <div class="stat-label">최근 업데이트</div>
-        </div>
-      </div>
+  <main>
+    <section class="hero">
+      <div class="shell">
+        <p class="eyebrow">REAL REVIEWS</p>
+        <h1>고객 후기 모음</h1>
+        <p class="hero-sub">(네이버 방문자 후기 등)</p>
+        <p class="hero-lead">100% 이아 원장이 수업한<br />그림꽃집 미술공방 · 퍼스널컬러 후기</p>
 
-      <div class="reserve-bar">
-        <a class="reserve-btn primary" href="https://m.booking.naver.com/booking/6/bizes/1586284" target="_blank" rel="noopener">야탑 미술공방 예약</a>
-        <a class="reserve-btn primary" href="https://m.booking.naver.com/booking/6/bizes/795256" target="_blank" rel="noopener">죽전 미술공방 예약</a>
-        <a class="reserve-btn" href="https://m.booking.naver.com/booking/6/bizes/1617825" target="_blank" rel="noopener">야탑 퍼스널컬러 예약</a>
-        <a class="reserve-btn" href="https://m.booking.naver.com/booking/6/bizes/1491328" target="_blank" rel="noopener">죽전 퍼스널컬러 예약</a>
-      </div>
-    </header>
+        <dl class="stats">
+          <div class="stat">
+            <dd id="stat-total">-</dd>
+            <dt>모인 전체 후기</dt>
+          </div>
+          <div class="stat">
+            <dd id="stat-art">-</dd>
+            <dt>미술공방 후기</dt>
+          </div>
+          <div class="stat">
+            <dd id="stat-color">-</dd>
+            <dt>퍼스널컬러 후기</dt>
+          </div>
+          <div class="stat">
+            <dd id="stat-updated">-</dd>
+            <dt>최근 업데이트</dt>
+          </div>
+        </dl>
 
-    <section class="controls" aria-label="후기 필터 및 검색">
-      <div class="filter-groups">
-        <div class="filter-group" data-filter="category">
-          <span class="filter-title">분야</span>
-          <button class="chip active" data-val="all">전체</button>
-          <button class="chip" data-val="미술">미술공방</button>
-          <button class="chip" data-val="퍼스널컬러">퍼스널컬러</button>
+        <div class="reserve">
+          <a class="primary" href="https://m.booking.naver.com/booking/6/bizes/1586284" target="_blank" rel="noopener">야탑 미술공방 예약</a>
+          <a class="primary" href="https://m.booking.naver.com/booking/6/bizes/795256" target="_blank" rel="noopener">죽전 미술공방 예약</a>
+          <a href="https://m.booking.naver.com/booking/6/bizes/1617825" target="_blank" rel="noopener">야탑 퍼스널컬러 예약</a>
+          <a href="https://m.booking.naver.com/booking/6/bizes/1491328" target="_blank" rel="noopener">죽전 퍼스널컬러 예약</a>
         </div>
-      </div>
-      <div class="search-row">
-        <input id="searchInput" class="search-input" type="search" placeholder="예: 원데이, 커플, 친절, 아크릴, 립..." />
-        <select id="sortSelect" class="sort-select" aria-label="정렬">
-          <option value="newest">최신순</option>
-          <option value="replied">원장님 답글 포함 우선</option>
-        </select>
       </div>
     </section>
 
-    <div class="result-meta">
-      <span id="resultCount">불러오는 중...</span>
-      <span id="filterHint"></span>
+    <nav class="crossnav" aria-label="후기 페이지 이동">
+      <div class="shell">
+        <a href="index.html" aria-current="page">전체 후기</a>
+        <a href="art/index.html">미술공방 후기</a>
+        <a href="color/index.html">퍼스널컬러 후기</a>
+      </div>
+    </nav>
+
+    <div class="shell">
+      <section class="controls" aria-label="후기 필터 및 검색">
+        <div class="filter-groups">
+          <div class="filter-group" data-filter="category">
+            <span class="filter-title">분야</span>
+            <button class="chip active" type="button" data-val="all">전체</button>
+            <button class="chip" type="button" data-val="미술">미술공방</button>
+            <button class="chip" type="button" data-val="퍼스널컬러">퍼스널컬러</button>
+          </div>
+        </div>
+        <div class="search-row">
+          <input id="searchInput" class="search-input" type="search" placeholder="예: 원데이, 커플, 친절, 아크릴, 립..." aria-label="후기 검색" />
+          <select id="sortSelect" class="sort-select" aria-label="정렬">
+            <option value="newest">최신순</option>
+            <option value="replied">원장님 답글 포함 우선</option>
+          </select>
+        </div>
+      </section>
+
+      <div class="result-meta">
+        <span id="resultCount">불러오는 중...</span>
+        <span id="filterHint"></span>
+      </div>
+
+      <div id="reviewList" class="gallery"></div>
+
+      <div class="load-more" id="loadMoreWrap" style="display:none;">
+        <button id="loadMoreBtn" type="button">후기 더 보기</button>
+      </div>
     </div>
+  </main>
 
-    <main id="reviewList" class="review-list"></main>
-
-    <div class="load-more-wrap" id="loadMoreWrap" style="display:none;">
-      <button class="load-more-btn" id="loadMoreBtn">후기 더 보기</button>
+  <footer class="foot">
+    <div class="shell">
+      <strong>그림꽃집</strong>
+      미술공방 · 퍼스널컬러 | 분당 야탑점 · 용인 죽전점
+      <div class="foot-links">
+        <a href="https://gleam-zip.github.io/">홈으로</a>
+        <a href="index.html">전체 후기</a>
+        <a href="art/index.html">미술공방 후기</a>
+        <a href="color/index.html">퍼스널컬러 후기</a>
+      </div>
     </div>
-
-    <footer>
-      그림꽃집 미술공방 · 퍼스널컬러 | 분당 야탑점 · 용인 죽전점
-    </footer>
-  </div>
+  </footer>
 
   <script>
+    const CFG = {
+      assetPrefix: '',
+      dataPath: 'data/reviews.json',
+      fixedCategory: null,   // null 이면 전체
+      hasCategoryFilter: true,
+      statTotalFrom: 'all'   // 'all' | '미술' | '퍼스널컬러'
+    };
     const PAGE_SIZE = 15;
     let allReviews = [];
     let filtered = [];
     let shown = PAGE_SIZE;
 
     const state = {
-      category: 'all',
+      category: CFG.fixedCategory || 'all',
       query: '',
       sort: 'newest'
     };
@@ -495,8 +145,7 @@
         .replace(/"/g, '&quot;');
     }
 
-    // ?category=미술 · ?category=퍼스널컬러 · ?category=art · ?category=color
-    // ?type=art · ?type=color 로 들어오면 해당 분야 탭이 기본 선택된다.
+    // ?category=미술 · ?category=퍼스널컬러 · ?type=art · ?type=color
     function categoryFromQuery() {
       const params = new URLSearchParams(location.search);
       const raw = (params.get('category') || params.get('type') || '')
@@ -520,7 +169,11 @@
     function applyFilters() {
       const q = state.query.trim().toLowerCase();
       filtered = allReviews.filter(r => {
-        if (state.category !== 'all' && r.category !== state.category) return false;
+        if (CFG.fixedCategory) {
+          if (r.category !== CFG.fixedCategory) return false;
+        } else if (state.category !== 'all' && r.category !== state.category) {
+          return false;
+        }
         if (q) {
           const hay = [r.text, r.author, r.reply, (r.keywords || []).join(' '), r.category].join(' ').toLowerCase();
           if (!hay.includes(q)) return false;
@@ -541,83 +194,71 @@
       render();
     }
 
+    function cardHtml(r) {
+      const catLabel = r.category === '미술' ? '#미술공방' : '#퍼스널컬러';
+      const platLabel = r.platform === '네이버 플레이스' ? '네이버 방문자 후기' : '타 플랫폼';
+      const visit = r.visit_count ? ' · ' + escapeHtml(r.visit_count) + '번째 방문' : '';
+      const author = escapeHtml(r.author || '방문자');
+
+      const head = '<div class="card-top">'
+        + '<div class="meta">'
+        + '<span class="meta-cat">' + catLabel + '</span>'
+        + '<span class="meta-plat">' + platLabel + '</span>'
+        + '</div>'
+        + '<div class="who"><strong>' + author + '</strong>'
+        + '<span>' + escapeHtml(r.date || '') + visit + '</span></div>'
+        + '</div>';
+
+      const reply = (r.id === 'ably-1' && r.reply)
+        ? '<div class="reply"><div class="reply-title">이아 원장님 답글</div>'
+          + '<p class="reply-text">' + escapeHtml(r.reply) + '</p></div>'
+        : '';
+
+      if (r.capture) {
+        const img = '<img src="' + CFG.assetPrefix + escapeHtml(r.capture) + '" loading="lazy" alt="실제 리뷰 화면 캡처 - ' + author + '" />';
+        const url = r.place_id
+          ? 'https://m.place.naver.com/place/' + encodeURIComponent(r.place_id) + '/review/visitor'
+          : '';
+        const cap = url
+          ? '<a class="capture" href="' + url + '" target="_blank" rel="noopener" title="네이버에서 후기 원문 보기">' + img + '</a>'
+          : '<div class="capture">' + img + '</div>';
+        return '<article class="card">' + head + cap + reply + '</article>';
+      }
+
+      const itemLine = r.item ? '<div class="item-line">' + escapeHtml(r.item) + '</div>' : '';
+      const textHtml = r.text
+        ? '<p class="review-text">' + escapeHtml(r.text) + '</p>'
+        : '<p class="review-text" style="color:var(--mute);font-size:13px;">(키워드·방문 인증 리뷰)</p>';
+      const kws = (r.keywords || []).slice(0, 4)
+        .map(k => '<span class="kw">' + escapeHtml(k) + '</span>').join('');
+      const kwHtml = kws ? '<div class="keywords">' + kws + '</div>' : '';
+
+      return '<article class="card">' + head
+        + '<div class="card-body">' + itemLine + textHtml + kwHtml + '</div>'
+        + reply + '</article>';
+    }
+
     function render() {
       const list = document.getElementById('reviewList');
       const countEl = document.getElementById('resultCount');
+      const hintEl = document.getElementById('filterHint');
       const loadWrap = document.getElementById('loadMoreWrap');
 
-      countEl.textContent = `총 ${filtered.length.toLocaleString()}건의 후기`;
+      countEl.innerHTML = '총 <strong>' + filtered.length.toLocaleString() + '</strong>건의 후기';
+      hintEl.textContent = state.query.trim() ? '‘' + state.query.trim() + '’ 검색 결과' : '';
 
       if (!filtered.length) {
-        list.innerHTML = `<div class="empty">조건에 맞는 후기가 아직 없어요. 필터를 초기화해 보세요.</div>`;
+        list.innerHTML = '<div class="empty">조건에 맞는 후기가 아직 없어요. 검색어를 지우거나 필터를 초기화해 보세요.</div>';
         loadWrap.style.display = 'none';
         return;
       }
 
       const slice = filtered.slice(0, shown);
-      list.innerHTML = slice.map(r => {
-        const catClass = r.category === '미술' ? 'badge-art' : 'badge-color';
-        const platClass = r.platform === '솜씨당' ? 'badge-platform sssd' : 'badge-platform';
-        const visit = r.visit_count ? ` · ${escapeHtml(r.visit_count)}번째 방문` : '';
-        const kws = (r.keywords || []).slice(0, 4).map(k => `<span class="kw">${escapeHtml(k)}</span>`).join('');
-        const itemLine = r.item ? `<div style="font-size:12px;color:var(--text-muted);margin-bottom:8px;">${escapeHtml(r.item)}</div>` : '';
-        const textHtml = r.text ? `<p class="review-text">${escapeHtml(r.text)}</p>` : `<p class="review-text" style="color:var(--text-muted);font-size:13.5px;">(키워드·방문 인증 리뷰)</p>`;
-        const replyHtml = r.reply ? `
-          <div class="reply-box">
-            <div class="reply-title">이아 원장님 답글</div>
-            <p class="reply-text">${escapeHtml(r.reply)}</p>
-          </div>` : '';
-
-        if (r.capture) {
-          const reviewUrl = r.place_id
-            ? `https://m.place.naver.com/place/${escapeHtml(r.place_id)}/review/visitor`
-            : '';
-          const platBadge = r.platform === '네이버 플레이스'
-            ? `<span class="badge ${platClass}">네이버 플레이스</span>`
-            : `<span class="badge badge-platform">타 플랫폼</span>`;
-          const captureEl = reviewUrl
-            ? `<a class="capture-wrap" href="${reviewUrl}" target="_blank" rel="noopener"><img class="capture-img" src="${escapeHtml(r.capture)}" loading="lazy" alt="실제 리뷰 화면 캡처 - ${escapeHtml(r.author || '방문자')}" width="472" /></a>`
-            : `<div class="capture-wrap"><img class="capture-img" src="${escapeHtml(r.capture)}" loading="lazy" alt="실제 리뷰 화면 캡처 - ${escapeHtml(r.author || '방문자')}" width="472" /></div>`;
-          return `
-          <article class="card">
-            <div class="card-head">
-              <div class="badges">
-                <span class="badge ${catClass}">${escapeHtml(r.category)}</span>
-                ${platBadge}
-              </div>
-              <div class="author-line">
-                <span class="author-name">${escapeHtml(r.author || '방문자')}</span>
-                <span>${escapeHtml(r.date || '')}${visit}</span>
-              </div>
-            </div>
-            ${captureEl}
-            ${r.id === 'ably-1' ? replyHtml : ''}
-          </article>`;
-        }
-
-        return `
-          <article class="card">
-            <div class="card-head">
-              <div class="badges">
-                <span class="badge ${catClass}">${escapeHtml(r.category)}</span>
-                ${branchBadge}
-                <span class="badge ${platClass}">${escapeHtml(r.platform)}</span>
-              </div>
-              <div class="author-line">
-                <span class="author-name">${escapeHtml(r.author || '방문자')}</span>
-                <span>${escapeHtml(r.date || '')}${visit}</span>
-              </div>
-            </div>
-            ${itemLine}
-            ${textHtml}
-            ${kws ? `<div class="keywords">${kws}</div>` : ''}
-            ${replyHtml}
-          </article>`;
-      }).join('');
+      list.innerHTML = slice.map(cardHtml).join('');
 
       if (shown < filtered.length) {
         loadWrap.style.display = 'block';
-        document.getElementById('loadMoreBtn').textContent = `후기 더 보기 (${shown}/${filtered.length})`;
+        document.getElementById('loadMoreBtn').textContent = '후기 더 보기 (' + shown + '/' + filtered.length + ')';
       } else {
         loadWrap.style.display = 'none';
       }
@@ -625,58 +266,68 @@
 
     async function init() {
       try {
-        const res = await fetch('data/reviews.json?v=' + Date.now());
+        const res = await fetch(CFG.dataPath + '?v=' + Date.now());
         const payload = await res.json();
         allReviews = Array.isArray(payload) ? payload : (payload.reviews || []);
         const rawUpdated = (payload.meta && payload.meta.generated_at) || payload.updated_at || (allReviews[0] && allReviews[0].date) || '-';
         const updatedAt = String(rawUpdated).slice(0, 10);
 
-        document.getElementById('stat-total').textContent = allReviews.length.toLocaleString() + '건';
-        document.getElementById('stat-art').textContent = allReviews.filter(r => r.category === '미술').length.toLocaleString() + '건';
-        document.getElementById('stat-color').textContent = allReviews.filter(r => r.category === '퍼스널컬러').length.toLocaleString() + '건';
-        document.getElementById('stat-updated').textContent = updatedAt;
+        const totalEl = document.getElementById('stat-total');
+        if (totalEl) {
+          const base = CFG.statTotalFrom === 'all'
+            ? allReviews
+            : allReviews.filter(r => r.category === CFG.statTotalFrom);
+          totalEl.textContent = base.length.toLocaleString() + '건';
+        }
+        const artEl = document.getElementById('stat-art');
+        if (artEl) artEl.textContent = allReviews.filter(r => r.category === '미술').length.toLocaleString() + '건';
+        const colorEl = document.getElementById('stat-color');
+        if (colorEl) colorEl.textContent = allReviews.filter(r => r.category === '퍼스널컬러').length.toLocaleString() + '건';
+        const updEl = document.getElementById('stat-updated');
+        if (updEl) updEl.textContent = updatedAt;
 
-        const presetCategory = categoryFromQuery();
-        if (presetCategory) {
-          state.category = presetCategory;
-          document.querySelectorAll('[data-filter="category"] .chip').forEach(c => {
-            c.classList.toggle('active', c.dataset.val === presetCategory);
+        if (CFG.hasCategoryFilter) {
+          const preset = categoryFromQuery();
+          if (preset) {
+            state.category = preset;
+            document.querySelectorAll('[data-filter="category"] .chip').forEach(c => {
+              c.classList.toggle('active', c.dataset.val === preset);
+            });
+          }
+          document.querySelectorAll('.filter-group').forEach(group => {
+            const key = group.dataset.filter;
+            group.addEventListener('click', e => {
+              const btn = e.target.closest('.chip');
+              if (!btn) return;
+              group.querySelectorAll('.chip').forEach(c => c.classList.remove('active'));
+              btn.classList.add('active');
+              state[key] = btn.dataset.val;
+              if (key === 'category') syncCategoryUrl(btn.dataset.val);
+              applyFilters();
+            });
           });
         }
 
+        document.getElementById('searchInput').addEventListener('input', e => {
+          state.query = e.target.value;
+          applyFilters();
+        });
+
+        document.getElementById('sortSelect').addEventListener('change', e => {
+          state.sort = e.target.value;
+          applyFilters();
+        });
+
+        document.getElementById('loadMoreBtn').addEventListener('click', () => {
+          shown += PAGE_SIZE;
+          render();
+        });
+
         applyFilters();
       } catch (e) {
-        document.getElementById('reviewList').innerHTML = `<div class="empty">후기를 불러오는 중 문제가 생겼어요. 잠시 후 새로고침해 주세요.</div>`;
+        document.getElementById('reviewList').innerHTML = '<div class="empty">후기를 불러오는 중 문제가 생겼어요. 잠시 후 새로고침해 주세요.</div>';
       }
     }
-
-    document.querySelectorAll('.filter-group').forEach(group => {
-      const key = group.dataset.filter;
-      group.addEventListener('click', e => {
-        const btn = e.target.closest('.chip');
-        if (!btn) return;
-        group.querySelectorAll('.chip').forEach(c => c.classList.remove('active'));
-        btn.classList.add('active');
-        state[key] = btn.dataset.val;
-        if (key === 'category') syncCategoryUrl(btn.dataset.val);
-        applyFilters();
-      });
-    });
-
-    document.getElementById('searchInput').addEventListener('input', e => {
-      state.query = e.target.value;
-      applyFilters();
-    });
-
-    document.getElementById('sortSelect').addEventListener('change', e => {
-      state.sort = e.target.value;
-      applyFilters();
-    });
-
-    document.getElementById('loadMoreBtn').addEventListener('click', () => {
-      shown += PAGE_SIZE;
-      render();
-    });
 
     init();
   </script>
