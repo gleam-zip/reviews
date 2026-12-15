@@ -125,7 +125,8 @@ img { max-width: 100%; }
 .stats.two { grid-template-columns: repeat(2, 1fr); max-width: 520px; }
 .stat { padding: 20px 10px 18px; border-left: 1px solid var(--line); }
 .stat:first-child { border-left: 0; }
-.stat dd {
+.stat-num {
+  display: block;
   margin: 0 0 6px;
   font-family: var(--serif);
   font-size: 23px;
@@ -134,11 +135,39 @@ img { max-width: 100%; }
   letter-spacing: -0.02em;
   color: var(--ink);
 }
-.stat dt {
+.stat-label {
+  display: block;
   font-size: 10.5px;
   letter-spacing: 0.16em;
   color: var(--mute);
   font-weight: 600;
+  transition: color 0.18s ease;
+}
+
+/* 통계 칸 링크 — 미술공방·퍼스널컬러 후기 숫자를 누르면 전용 페이지로,
+   전체 후기 숫자를 누르면 아래 목록으로 내려간다. */
+a.stat-link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
+  transition: background 0.18s ease;
+}
+a.stat-link:hover,
+a.stat-link:focus-visible { background: var(--soft); }
+a.stat-link:hover .stat-label,
+a.stat-link:focus-visible .stat-label { color: var(--ink); }
+a.stat-link:hover .stat-go,
+a.stat-link:focus-visible .stat-go { opacity: 0.9; transform: translate(1px, -1px); }
+a.stat-link:focus-visible { outline: 1px solid var(--line-2); outline-offset: -3px; }
+.stat-go {
+  display: inline-block;
+  margin-left: 4px;
+  font-size: 9px;
+  line-height: 1;
+  color: var(--mute);
+  opacity: 0.42;
+  transition: opacity 0.18s ease, transform 0.18s ease;
 }
 
 /* 예약 버튼 */
@@ -192,7 +221,7 @@ img { max-width: 100%; }
 .crossnav a[aria-current='page'] { color: var(--ink); border-bottom-color: var(--ink); }
 
 /* ------------------------------------------------------------------ 필터 */
-.controls { padding: 30px 0 0; }
+.controls { padding: 30px 0 0; scroll-margin-top: 72px; }
 .filter-groups { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
 .filter-title {
   margin-right: 6px;
@@ -455,8 +484,8 @@ img { max-width: 100%; }
   .stat:nth-child(odd) { border-left: 0; }
   .stat:nth-child(n + 3) { border-top: 1px solid var(--line); }
   .stats.two .stat:nth-child(n + 3) { border-top: 0; }
-  .stat dd { font-size: 20px; }
-  .stat dt { font-size: 10px; letter-spacing: 0.12em; }
+  .stat-num { font-size: 20px; }
+  .stat-label { font-size: 10px; letter-spacing: 0.12em; }
   .reserve { gap: 7px; margin-top: 26px; }
   .reserve a { flex: 1 1 calc(50% - 7px); min-height: 44px; padding: 0 10px; font-size: 12px; }
   .crossnav .shell { padding-top: 13px; padding-bottom: 13px; gap: 2px 14px; }

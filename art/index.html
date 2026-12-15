@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../assets/reviews.css?v=20261215e" />
+  <link rel="stylesheet" href="../assets/reviews.css?v=20261215f" />
 </head>
 <body>
   <header class="site-head">
@@ -36,16 +36,16 @@
         <p class="hero-sub">(네이버 방문자 후기 등)</p>
         <p class="hero-lead">100% 이아 원장 직강<br />성인취미미술 (정규 · 원데이)</p>
 
-        <dl class="stats two">
+        <div class="stats two">
           <div class="stat">
-            <dd id="stat-total">-</dd>
-            <dt>미술공방 후기</dt>
+            <span class="stat-num" id="stat-total">-</span>
+            <span class="stat-label">미술공방 후기</span>
           </div>
           <div class="stat">
-            <dd id="stat-updated">-</dd>
-            <dt>최근 업데이트</dt>
+            <span class="stat-num" id="stat-updated">-</span>
+            <span class="stat-label">최근 업데이트</span>
           </div>
-        </dl>
+        </div>
 
         <div class="reserve">
           <a class="primary" href="https://m.booking.naver.com/booking/6/bizes/1586284" target="_blank" rel="noopener">야탑 미술공방 예약</a>
@@ -63,7 +63,7 @@
     </nav>
 
     <div class="shell">
-      <section class="controls" aria-label="후기 필터 및 검색">
+      <section class="controls" id="controls" aria-label="후기 필터 및 검색">
         <div class="filter-groups">
           <div class="filter-group material-group" data-filter="material" role="group" aria-label="수업·재료별 후기 보기">
             <span class="filter-title">수업·재료</span>
